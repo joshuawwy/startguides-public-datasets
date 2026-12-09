@@ -1,0 +1,62 @@
+country,jurisdiction,guide_type,name,url
+AU,Australia,state-pension-claim,"Age Pension Deeming and the Income Test: Deeming Rates, the Work Bonus and Account-Based Pensions",https://pensionstartguide.com/au/age-pension-deeming-income-test/
+AU,Australia,state-pension-claim,"Claiming the Age Pension: Eligibility, the Online Claim and What to Do if It Is Rejected",https://pensionstartguide.com/au/age-pension-claim/
+AU,Australia,state-pension-claim,"The Age Pension Assets Test and Gifting Rules: What Counts, Deprived Assets and Challenging a Valuation",https://pensionstartguide.com/au/age-pension-assets-test-gifting/
+AU,Australia,pension-abroad,"The Australian Age Pension Overseas: Portability, the 35-Year Rule and International Agreements",https://pensionstartguide.com/au/age-pension-overseas/
+CA,Canada,state-pension-claim,"CPP Retirement Pension: Applying, Start Dates From 60 to 70 and the Post-Retirement Benefit",https://pensionstartguide.com/ca/cpp-retirement/
+CA,Canada,state-pension-claim,"Deferring Old Age Security to 70: The Increase, Automatic Enrolment and Cancelling a Start",https://pensionstartguide.com/ca/oas-deferral/
+CA,Canada,state-pension-claim,"GIS Stopped or Not Renewed: Tax Filing, Income Estimates and Getting Payments Back",https://pensionstartguide.com/ca/gis-stopped-or-not-renewed/
+CA,Canada,pension-appeal,OAS and GIS Decisions: Asking for Reconsideration and Appealing to the Social Security Tribunal,https://pensionstartguide.com/ca/oas-gis-reconsideration-appeal/
+CA,Canada,pension-abroad,"OAS, GIS and CPP When You Live Outside Canada: The 20-Year Rule, Non-Resident Tax and Agreements",https://pensionstartguide.com/ca/oas-gis-living-abroad/
+CA,Canada,state-pension-claim,"Old Age Security: Applying, the Residence Rules and Partial OAS",https://pensionstartguide.com/ca/oas-application-residency/
+CA,Canada,state-pension-claim,The Allowance and the Allowance for the Survivor: OAS Money for 60 to 64-Year-Olds,https://pensionstartguide.com/ca/oas-allowance-60-64/
+CA,Canada,state-pension-claim,"The OAS Recovery Tax (Clawback): Thresholds, Monthly Withholding and Asking for a Reduction",https://pensionstartguide.com/ca/oas-recovery-tax/
+IE,Ireland,pension-appeal,"Appealing an Irish State Pension Decision: Reviews, the Social Welfare Appeals Office and Oral Hearings",https://pensionstartguide.com/ie/state-pension-appeal/
+IE,Ireland,state-pension-claim,Deferring Ireland's State Pension (Contributory) to 70: How It Works and What It Adds,https://pensionstartguide.com/ie/state-pension-deferral/
+IE,Ireland,contribution-record,HomeCaring Periods and the Homemaker's Scheme: Filling Caring Gaps in Your Irish State Pension Record,https://pensionstartguide.com/ie/homecaring-periods/
+IE,Ireland,state-pension-claim,"Ireland's State Pension (Contributory): Claiming, How the Rate Is Worked Out and Refusals",https://pensionstartguide.com/ie/state-pension-contributory/
+IE,Ireland,state-pension-claim,"Ireland's State Pension (Non-Contributory): The Means Test, Property and Refusals",https://pensionstartguide.com/ie/state-pension-non-contributory/
+IE,Ireland,pension-abroad,"Irish Pro-Rata State Pension With Contributions Abroad: The UK, EU and Bilateral Agreements",https://pensionstartguide.com/ie/pro-rata-state-pension/
+IE,Ireland,contribution-record,"Voluntary PRSI Contributions in Ireland: Who Can Pay, the 12-Month Deadline and What They Count For",https://pensionstartguide.com/ie/voluntary-prsi-contributions/
+NZ,New Zealand,state-pension-claim,"NZ Super Residency Rules: The Rising 20-Year Test, Overseas Years and Applying",https://pensionstartguide.com/nz/super-residency/
+NZ,New Zealand,pension-abroad,"NZ Super When You Leave New Zealand: The 26-Week Rule, Pacific Portability and Agreement Countries",https://pensionstartguide.com/nz/super-living-abroad/
+NZ,New Zealand,pension-abroad,"NZ Super and Overseas Pensions: The Direct Deduction Rule, What Counts and Asking for a Review",https://pensionstartguide.com/nz/super-overseas-pension-deduction/
+UK,United Kingdom,pension-appeal,"Challenging a State Pension or NI Record Decision: DWP Reconsideration, HMRC Review and Tribunal Appeals",https://pensionstartguide.com/uk/state-pension-decision-challenge/
+UK,United Kingdom,pension-abroad,"Claiming the UK State Pension From Abroad: The International Pension Centre, Documents and Payment",https://pensionstartguide.com/uk/state-pension-claim-from-abroad/
+UK,United Kingdom,state-pension-claim,"Deferring the UK State Pension: The Extra Pension, Old-System Lump Sums and the Effect on Other Benefits",https://pensionstartguide.com/uk/state-pension-deferral/
+UK,United Kingdom,contribution-record,Home Responsibilities Protection Gaps: Claiming Missing Years for Raising Children or Caring Before 2010,https://pensionstartguide.com/uk/home-responsibilities-protection/
+UK,United Kingdom,state-pension-claim,Inherited State Pension After a Spouse or Civil Partner Dies: What Passes On and How to Claim It,https://pensionstartguide.com/uk/inherited-state-pension/
+UK,United Kingdom,public-sector-scheme,"NHS Pension Scheme Retirement Guide: 1995, 2008 & 2015 Sections, Partial Retirement and Applying",https://pensionstartguide.com/uk/nhs-pension-retirement/
+UK,United Kingdom,contribution-record,NI Credits for Grandparents and Relatives Who Look After a Child: Specified Adult Childcare Credits,https://pensionstartguide.com/uk/specified-adult-childcare-credits/
+UK,United Kingdom,pension-abroad,"Paying Voluntary UK National Insurance From Abroad: Eligibility, Form CF83 and the 2026 Changes",https://pensionstartguide.com/uk/voluntary-ni-from-abroad/
+UK,United Kingdom,pension-appeal,"Pension Credit Overpayments: Checking the Claim, Challenging Recoverability and Repaying",https://pensionstartguide.com/uk/pension-credit-overpayment/
+UK,United Kingdom,pension-appeal,"Pension Credit Refused: Checking the Decision, Mandatory Reconsideration and Appeal",https://pensionstartguide.com/uk/pension-credit-refused/
+UK,United Kingdom,state-pension-claim,"Pension Credit: Checking Entitlement, Claiming and the 3-Month Backdating",https://pensionstartguide.com/uk/pension-credit-claim/
+UK,United Kingdom,contribution-record,State Pension Shortfall: Filling NI Gaps With Credits and Voluntary Class 3 Contributions,https://pensionstartguide.com/uk/state-pension-ni-gaps/
+UK,United Kingdom,pension-appeal,"State Pension Underpayments for Married Women, Widows and Over-80s: Checking and Claiming Arrears",https://pensionstartguide.com/uk/state-pension-underpayments/
+UK,United Kingdom,pension-abroad,"The Frozen UK State Pension Abroad: Which Countries, Visits Back, Returning and What You Can Still Do",https://pensionstartguide.com/uk/frozen-state-pension-abroad/
+US,California,retirement-application,"The CalPERS Service Retirement Guide: Application, Allowance Options & First Check",https://pensionstartguide.com/us/california/calpers-retirement/
+US,California,survivor-benefits,The CalPERS Survivor & Death Benefits Guide: Claiming After a Member or Retiree Dies,https://pensionstartguide.com/us/california/calpers-survivor-benefits/
+US,California,retirement-application,"The CalSTRS Service Retirement Guide: Application, Benefit Options & First Payment",https://pensionstartguide.com/us/california/calstrs-retirement/
+US,California,survivor-benefits,The CalSTRS Survivor Benefits Guide: Claiming After a Member or Retiree Dies,https://pensionstartguide.com/us/california/calstrs-survivor-benefits/
+US,Florida,retirement-application,"The Florida FRS Retirement Guide: Pension Plan vs Investment Plan, DROP & Application",https://pensionstartguide.com/us/florida/frs-retirement/
+US,Florida,survivor-benefits,The Florida FRS Survivor Benefits Guide: Claiming After a Member or Retiree Dies,https://pensionstartguide.com/us/florida/frs-survivor-benefits/
+US,Georgia,retirement-application,"The Georgia TRS Retirement Guide: Application, Payment Plans & Return-to-Work Rules",https://pensionstartguide.com/us/georgia/trs-retirement/
+US,Illinois,retirement-application,"The TRS Illinois Retirement Guide: Tier 1 & Tier 2 Application, Service Credit & TRIP",https://pensionstartguide.com/us/illinois/trs-retirement/
+US,Illinois,survivor-benefits,The TRS Illinois Survivor Benefits Guide: Claiming After a Member or Retiree Dies,https://pensionstartguide.com/us/illinois/trs-survivor-benefits/
+US,Michigan,retirement-application,"The Michigan MPSERS Retirement Guide: Application, Pension Options & Health Care Choices",https://pensionstartguide.com/us/michigan/mpsers-retirement/
+US,New Jersey,retirement-application,"The New Jersey PERS & TPAF Retirement Guide: Tiers, Application & Payout Options",https://pensionstartguide.com/us/new-jersey/pers-tpaf-retirement/
+US,New York,retirement-application,"The NYC TRS Retirement Guide: Application, Payout Options & TDA Distribution Paperwork",https://pensionstartguide.com/us/new-york/nyc-trs-retirement/
+US,New York,retirement-application,"The NYSLRS Retirement Guide: Tiers, Application & Payment Options (ERS & PFRS)",https://pensionstartguide.com/us/new-york/nyslrs-retirement/
+US,New York,survivor-benefits,The NYSLRS Survivor & Death Benefits Guide: Claiming After a Member or Retiree Dies,https://pensionstartguide.com/us/new-york/nyslrs-survivor-benefits/
+US,New York,retirement-application,"The NYSTRS Retirement Guide: Tiers, Application & Benefit Options for New York Teachers",https://pensionstartguide.com/us/new-york/nystrs-retirement/
+US,North Carolina,retirement-application,"The North Carolina TSERS Retirement Guide: Application, Payment Options & Health Plan Transition",https://pensionstartguide.com/us/north-carolina/tsers-retirement/
+US,North Carolina,survivor-benefits,The North Carolina TSERS Survivor Benefits Guide: Claiming After a Member or Retiree Dies,https://pensionstartguide.com/us/north-carolina/tsers-survivor-benefits/
+US,Ohio,retirement-application,"The Ohio OPERS Retirement Guide: Application, Plan of Payment & Health Care Transition",https://pensionstartguide.com/us/ohio/opers-retirement/
+US,Ohio,retirement-application,"The STRS Ohio Retirement Guide: Application, Plan of Payment & PLOP",https://pensionstartguide.com/us/ohio/strs-retirement/
+US,Ohio,survivor-benefits,The STRS Ohio Survivor Benefits Guide: Claiming After a Member or Retiree Dies,https://pensionstartguide.com/us/ohio/strs-survivor-benefits/
+US,Pennsylvania,retirement-application,"The Pennsylvania PSERS Retirement Guide: Application, Payment Options & Membership Classes",https://pensionstartguide.com/us/pennsylvania/psers-retirement/
+US,Texas,retirement-application,"The Texas TRS Retirement Guide: Application, Annuity Options & First Payment",https://pensionstartguide.com/us/texas/trs-retirement/
+US,Texas,survivor-benefits,The Texas TRS Survivor Benefits Guide: Claiming After a Member or Retiree Dies,https://pensionstartguide.com/us/texas/trs-survivor-benefits/
+US,Virginia,retirement-application,"The Virginia VRS Retirement Guide: Plan 1, Plan 2 & Hybrid Application and Payout Options",https://pensionstartguide.com/us/virginia/vrs-retirement/
+US,Washington,retirement-application,"The Washington DRS Retirement Guide: PERS & TRS Plans 1, 2 & 3 Application and Benefit Options",https://pensionstartguide.com/us/washington/drs-retirement/

@@ -1,0 +1,1327 @@
+{
+  "umbrella": "kinship",
+  "site_name": "Kinship Start Guide",
+  "domain": "kinshipstartguide.com",
+  "canonical_directory": "https://kinshipstartguide.com/blog/kinship-care-laws-and-support-reference-directory-2026",
+  "updated": "2026-12-09",
+  "license": "CC-BY-4.0",
+  "record_count": 188,
+  "records": [
+    {
+      "country": "AU",
+      "jurisdiction": "Australia",
+      "guide_type": "financial-help",
+      "name": "Centrelink Payments for Grandparents Raising Grandchildren in Australia",
+      "url": "https://kinshipstartguide.com/au/centrelink-grandparent-carers/"
+    },
+    {
+      "country": "AU",
+      "jurisdiction": "Australia",
+      "guide_type": "guardianship-custody",
+      "name": "Parenting Orders for Grandparents and Relatives in Australia: Court Process Guide",
+      "url": "https://kinshipstartguide.com/au/parenting-orders/"
+    },
+    {
+      "country": "AU",
+      "jurisdiction": "Australian Capital Territory",
+      "guide_type": "financial-help",
+      "name": "Support for Grandparents and Kinship Carers in the ACT: Payments, Programs and Paperwork",
+      "url": "https://kinshipstartguide.com/au/australian-capital-territory/kinship-carer-support/"
+    },
+    {
+      "country": "AU",
+      "jurisdiction": "New South Wales",
+      "guide_type": "financial-help",
+      "name": "Support for Grandparents and Kinship Carers in NSW: Payments, Programs and Paperwork",
+      "url": "https://kinshipstartguide.com/au/new-south-wales/kinship-carer-support/"
+    },
+    {
+      "country": "AU",
+      "jurisdiction": "Northern Territory",
+      "guide_type": "financial-help",
+      "name": "Support for Grandparents and Kinship Carers in the Northern Territory: Payments and Paperwork",
+      "url": "https://kinshipstartguide.com/au/northern-territory/kinship-carer-support/"
+    },
+    {
+      "country": "AU",
+      "jurisdiction": "Queensland",
+      "guide_type": "financial-help",
+      "name": "Support for Grandparents and Kinship Carers in Queensland: Payments, Programs and Paperwork",
+      "url": "https://kinshipstartguide.com/au/queensland/kinship-carer-support/"
+    },
+    {
+      "country": "AU",
+      "jurisdiction": "South Australia",
+      "guide_type": "financial-help",
+      "name": "Support for Grandparents and Kinship Carers in South Australia: Payments, Programs and Paperwork",
+      "url": "https://kinshipstartguide.com/au/south-australia/kinship-carer-support/"
+    },
+    {
+      "country": "AU",
+      "jurisdiction": "Tasmania",
+      "guide_type": "financial-help",
+      "name": "Support for Grandparents and Kinship Carers in Tasmania: Payments, Programs and Paperwork",
+      "url": "https://kinshipstartguide.com/au/tasmania/kinship-carer-support/"
+    },
+    {
+      "country": "AU",
+      "jurisdiction": "Victoria",
+      "guide_type": "financial-help",
+      "name": "Support for Grandparents and Kinship Carers in Victoria: Payments, Programs and Paperwork",
+      "url": "https://kinshipstartguide.com/au/victoria/kinship-carer-support/"
+    },
+    {
+      "country": "AU",
+      "jurisdiction": "Western Australia",
+      "guide_type": "financial-help",
+      "name": "Support for Grandparents and Kinship Carers in Western Australia: Payments, Programs and Paperwork",
+      "url": "https://kinshipstartguide.com/au/western-australia/kinship-carer-support/"
+    },
+    {
+      "country": "CA",
+      "jurisdiction": "Alberta",
+      "guide_type": "financial-help",
+      "name": "Money for Grandparents and Relatives Raising a Child in Alberta",
+      "url": "https://kinshipstartguide.com/ca/alberta/kinship-financial-help/"
+    },
+    {
+      "country": "CA",
+      "jurisdiction": "Alberta",
+      "guide_type": "guardianship-custody",
+      "name": "Private Guardianship for Grandparents and Relatives in Alberta: Court Process Guide",
+      "url": "https://kinshipstartguide.com/ca/alberta/private-guardianship/"
+    },
+    {
+      "country": "CA",
+      "jurisdiction": "British Columbia",
+      "guide_type": "guardianship-custody",
+      "name": "Guardianship for Grandparents and Relatives in British Columbia: Court Process Guide",
+      "url": "https://kinshipstartguide.com/ca/british-columbia/guardianship/"
+    },
+    {
+      "country": "CA",
+      "jurisdiction": "British Columbia",
+      "guide_type": "financial-help",
+      "name": "Money for Grandparents and Relatives Raising a Child in British Columbia",
+      "url": "https://kinshipstartguide.com/ca/british-columbia/kinship-financial-help/"
+    },
+    {
+      "country": "CA",
+      "jurisdiction": "Canada",
+      "guide_type": "financial-help",
+      "name": "Canada Child Benefit and Federal Help When You're Raising a Grandchild",
+      "url": "https://kinshipstartguide.com/ca/canada-child-benefit-kinship/"
+    },
+    {
+      "country": "CA",
+      "jurisdiction": "Manitoba",
+      "guide_type": "financial-help",
+      "name": "Money and Support for Grandparents and Relatives Raising a Child in Manitoba",
+      "url": "https://kinshipstartguide.com/ca/manitoba/kinship-financial-help/"
+    },
+    {
+      "country": "CA",
+      "jurisdiction": "Nova Scotia",
+      "guide_type": "financial-help",
+      "name": "Money and Support for Grandparents and Relatives Raising a Child in Nova Scotia",
+      "url": "https://kinshipstartguide.com/ca/nova-scotia/kinship-financial-help/"
+    },
+    {
+      "country": "CA",
+      "jurisdiction": "Ontario",
+      "guide_type": "financial-help",
+      "name": "Money for Grandparents and Relatives Raising a Child in Ontario: Temporary Care Assistance and More",
+      "url": "https://kinshipstartguide.com/ca/ontario/kinship-financial-help/"
+    },
+    {
+      "country": "CA",
+      "jurisdiction": "Ontario",
+      "guide_type": "guardianship-custody",
+      "name": "Parenting and Decision-Making Orders for Grandparents and Relatives in Ontario: Court Process",
+      "url": "https://kinshipstartguide.com/ca/ontario/decision-making-order/"
+    },
+    {
+      "country": "CA",
+      "jurisdiction": "Quebec",
+      "guide_type": "guardianship-custody",
+      "name": "Raising a Grandchild in Quebec: Tutorship, Family Allowance and Support",
+      "url": "https://kinshipstartguide.com/ca/quebec/tutorship-kinship/"
+    },
+    {
+      "country": "CA",
+      "jurisdiction": "Saskatchewan",
+      "guide_type": "financial-help",
+      "name": "Money and Support for Grandparents and Relatives Raising a Child in Saskatchewan",
+      "url": "https://kinshipstartguide.com/ca/saskatchewan/kinship-financial-help/"
+    },
+    {
+      "country": "NZ",
+      "jurisdiction": "New Zealand",
+      "guide_type": "guardianship-custody",
+      "name": "Parenting Orders and Guardianship for Grandparents in New Zealand: Family Court Process",
+      "url": "https://kinshipstartguide.com/nz/parenting-guardianship-orders/"
+    },
+    {
+      "country": "NZ",
+      "jurisdiction": "New Zealand",
+      "guide_type": "financial-help",
+      "name": "Unsupported Child's Benefit and Orphan's Benefit in New Zealand: A Guide for Relative Caregivers",
+      "url": "https://kinshipstartguide.com/nz/unsupported-childs-benefit/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "England",
+      "guide_type": "school-medical-authority",
+      "name": "Caring for a Relative's Child in England Without a Court Order: School, GP and Consent",
+      "url": "https://kinshipstartguide.com/uk/england/kinship-school-medical-consent/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "England",
+      "guide_type": "financial-help",
+      "name": "Money for Kinship Carers in England: Allowances, Child Benefit and Universal Credit",
+      "url": "https://kinshipstartguide.com/uk/england/kinship-financial-help/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "England",
+      "guide_type": "guardianship-custody",
+      "name": "Special Guardianship Orders in England: A Process Guide for Grandparents and Relatives",
+      "url": "https://kinshipstartguide.com/uk/england/special-guardianship-order/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "England and Wales",
+      "guide_type": "guardianship-custody",
+      "name": "Child Arrangements Orders for Grandparents and Relatives in England and Wales: Process Guide",
+      "url": "https://kinshipstartguide.com/uk/england-wales/child-arrangements-order/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "Northern Ireland",
+      "guide_type": "guardianship-custody",
+      "name": "Kinship Care in Northern Ireland: Residence Orders, Allowances and Support",
+      "url": "https://kinshipstartguide.com/uk/northern-ireland/kinship-care/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "Scotland",
+      "guide_type": "financial-help",
+      "name": "Kinship Care Allowance and Money for Kinship Carers in Scotland",
+      "url": "https://kinshipstartguide.com/uk/scotland/kinship-financial-help/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "Scotland",
+      "guide_type": "guardianship-custody",
+      "name": "Kinship Care Orders in Scotland: A Process Guide for Grandparents and Relatives",
+      "url": "https://kinshipstartguide.com/uk/scotland/kinship-care-order/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "United Kingdom",
+      "guide_type": "financial-help",
+      "name": "Guardian's Allowance: Claiming for a Child Whose Parents Have Died or Cannot Be Found",
+      "url": "https://kinshipstartguide.com/uk/guardians-allowance/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "Wales",
+      "guide_type": "guardianship-custody",
+      "name": "Kinship Care in Wales: Special Guardianship Orders, Allowances and Support",
+      "url": "https://kinshipstartguide.com/uk/wales/kinship-care/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Alabama",
+      "guide_type": "financial-help",
+      "name": "Financial Help for Grandparents and Relatives Raising a Child in Alabama",
+      "url": "https://kinshipstartguide.com/us/alabama/financial-help/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Alabama",
+      "guide_type": "guardianship-custody",
+      "name": "Guardianship and Custody for Grandparents and Relatives in Alabama: Court Process Guide",
+      "url": "https://kinshipstartguide.com/us/alabama/guardianship-custody/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Alabama",
+      "guide_type": "school-medical-authority",
+      "name": "School and Medical Consent for Grandparents and Relatives in Alabama",
+      "url": "https://kinshipstartguide.com/us/alabama/school-medical-consent/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Alaska",
+      "guide_type": "financial-help",
+      "name": "Financial Help for Grandparents and Relatives Raising a Child in Alaska",
+      "url": "https://kinshipstartguide.com/us/alaska/financial-help/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Alaska",
+      "guide_type": "guardianship-custody",
+      "name": "Guardianship and Custody for Grandparents and Relatives in Alaska: Court Process Guide",
+      "url": "https://kinshipstartguide.com/us/alaska/guardianship-custody/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Alaska",
+      "guide_type": "school-medical-authority",
+      "name": "School and Medical Consent for Grandparents and Relatives in Alaska",
+      "url": "https://kinshipstartguide.com/us/alaska/school-medical-consent/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Arizona",
+      "guide_type": "financial-help",
+      "name": "Financial Help for Grandparents and Relatives Raising a Child in Arizona",
+      "url": "https://kinshipstartguide.com/us/arizona/financial-help/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Arizona",
+      "guide_type": "guardianship-custody",
+      "name": "Guardianship and Custody for Grandparents and Relatives in Arizona: Court Process Guide",
+      "url": "https://kinshipstartguide.com/us/arizona/guardianship-custody/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Arizona",
+      "guide_type": "school-medical-authority",
+      "name": "School and Medical Consent for Grandparents and Relatives in Arizona",
+      "url": "https://kinshipstartguide.com/us/arizona/school-medical-consent/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Arkansas",
+      "guide_type": "financial-help",
+      "name": "Financial Help for Grandparents and Relatives Raising a Child in Arkansas",
+      "url": "https://kinshipstartguide.com/us/arkansas/financial-help/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Arkansas",
+      "guide_type": "guardianship-custody",
+      "name": "Guardianship and Custody for Grandparents and Relatives in Arkansas: Court Process Guide",
+      "url": "https://kinshipstartguide.com/us/arkansas/guardianship-custody/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Arkansas",
+      "guide_type": "school-medical-authority",
+      "name": "School and Medical Consent for Grandparents and Relatives in Arkansas",
+      "url": "https://kinshipstartguide.com/us/arkansas/school-medical-consent/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "California",
+      "guide_type": "financial-help",
+      "name": "Financial Help for Grandparents and Relatives Raising a Child in California",
+      "url": "https://kinshipstartguide.com/us/california/financial-help/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "California",
+      "guide_type": "guardianship-custody",
+      "name": "Guardianship and Custody for Grandparents and Relatives in California: Court Process Guide",
+      "url": "https://kinshipstartguide.com/us/california/guardianship-custody/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "California",
+      "guide_type": "school-medical-authority",
+      "name": "School and Medical Consent for Grandparents and Relatives in California",
+      "url": "https://kinshipstartguide.com/us/california/school-medical-consent/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Colorado",
+      "guide_type": "financial-help",
+      "name": "Financial Help for Grandparents and Relatives Raising a Child in Colorado",
+      "url": "https://kinshipstartguide.com/us/colorado/financial-help/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Colorado",
+      "guide_type": "guardianship-custody",
+      "name": "Guardianship and Custody for Grandparents and Relatives in Colorado: Court Process Guide",
+      "url": "https://kinshipstartguide.com/us/colorado/guardianship-custody/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Colorado",
+      "guide_type": "school-medical-authority",
+      "name": "School and Medical Consent for Grandparents and Relatives in Colorado",
+      "url": "https://kinshipstartguide.com/us/colorado/school-medical-consent/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Connecticut",
+      "guide_type": "financial-help",
+      "name": "Financial Help for Grandparents and Relatives Raising a Child in Connecticut",
+      "url": "https://kinshipstartguide.com/us/connecticut/financial-help/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Connecticut",
+      "guide_type": "guardianship-custody",
+      "name": "Guardianship and Custody for Grandparents and Relatives in Connecticut: Court Process Guide",
+      "url": "https://kinshipstartguide.com/us/connecticut/guardianship-custody/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Connecticut",
+      "guide_type": "school-medical-authority",
+      "name": "School and Medical Consent for Grandparents and Relatives in Connecticut",
+      "url": "https://kinshipstartguide.com/us/connecticut/school-medical-consent/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Delaware",
+      "guide_type": "financial-help",
+      "name": "Financial Help for Grandparents and Relatives Raising a Child in Delaware",
+      "url": "https://kinshipstartguide.com/us/delaware/financial-help/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Delaware",
+      "guide_type": "guardianship-custody",
+      "name": "Guardianship and Custody for Grandparents and Relatives in Delaware: Court Process Guide",
+      "url": "https://kinshipstartguide.com/us/delaware/guardianship-custody/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Delaware",
+      "guide_type": "school-medical-authority",
+      "name": "School and Medical Consent for Grandparents and Relatives in Delaware",
+      "url": "https://kinshipstartguide.com/us/delaware/school-medical-consent/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "District of Columbia",
+      "guide_type": "financial-help",
+      "name": "Financial Help for Grandparents and Relatives Raising a Child in District of Columbia",
+      "url": "https://kinshipstartguide.com/us/district-of-columbia/financial-help/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "District of Columbia",
+      "guide_type": "guardianship-custody",
+      "name": "Guardianship and Custody for Grandparents and Relatives in District of Columbia: Court Process Guide",
+      "url": "https://kinshipstartguide.com/us/district-of-columbia/guardianship-custody/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "District of Columbia",
+      "guide_type": "school-medical-authority",
+      "name": "School and Medical Consent for Grandparents and Relatives in District of Columbia",
+      "url": "https://kinshipstartguide.com/us/district-of-columbia/school-medical-consent/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Florida",
+      "guide_type": "financial-help",
+      "name": "Financial Help for Grandparents and Relatives Raising a Child in Florida",
+      "url": "https://kinshipstartguide.com/us/florida/financial-help/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Florida",
+      "guide_type": "guardianship-custody",
+      "name": "Guardianship and Custody for Grandparents and Relatives in Florida: Court Process Guide",
+      "url": "https://kinshipstartguide.com/us/florida/guardianship-custody/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Florida",
+      "guide_type": "school-medical-authority",
+      "name": "School and Medical Consent for Grandparents and Relatives in Florida",
+      "url": "https://kinshipstartguide.com/us/florida/school-medical-consent/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Georgia",
+      "guide_type": "financial-help",
+      "name": "Financial Help for Grandparents and Relatives Raising a Child in Georgia",
+      "url": "https://kinshipstartguide.com/us/georgia/financial-help/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Georgia",
+      "guide_type": "guardianship-custody",
+      "name": "Guardianship and Custody for Grandparents and Relatives in Georgia: Court Process Guide",
+      "url": "https://kinshipstartguide.com/us/georgia/guardianship-custody/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Georgia",
+      "guide_type": "school-medical-authority",
+      "name": "School and Medical Consent for Grandparents and Relatives in Georgia",
+      "url": "https://kinshipstartguide.com/us/georgia/school-medical-consent/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Hawaii",
+      "guide_type": "financial-help",
+      "name": "Financial Help for Grandparents and Relatives Raising a Child in Hawaii",
+      "url": "https://kinshipstartguide.com/us/hawaii/financial-help/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Hawaii",
+      "guide_type": "guardianship-custody",
+      "name": "Guardianship and Custody for Grandparents and Relatives in Hawaii: Court Process Guide",
+      "url": "https://kinshipstartguide.com/us/hawaii/guardianship-custody/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Hawaii",
+      "guide_type": "school-medical-authority",
+      "name": "School and Medical Consent for Grandparents and Relatives in Hawaii",
+      "url": "https://kinshipstartguide.com/us/hawaii/school-medical-consent/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Idaho",
+      "guide_type": "financial-help",
+      "name": "Financial Help for Grandparents and Relatives Raising a Child in Idaho",
+      "url": "https://kinshipstartguide.com/us/idaho/financial-help/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Idaho",
+      "guide_type": "guardianship-custody",
+      "name": "Guardianship and Custody for Grandparents and Relatives in Idaho: Court Process Guide",
+      "url": "https://kinshipstartguide.com/us/idaho/guardianship-custody/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Idaho",
+      "guide_type": "school-medical-authority",
+      "name": "School and Medical Consent for Grandparents and Relatives in Idaho",
+      "url": "https://kinshipstartguide.com/us/idaho/school-medical-consent/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Illinois",
+      "guide_type": "financial-help",
+      "name": "Financial Help for Grandparents and Relatives Raising a Child in Illinois",
+      "url": "https://kinshipstartguide.com/us/illinois/financial-help/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Illinois",
+      "guide_type": "guardianship-custody",
+      "name": "Guardianship and Custody for Grandparents and Relatives in Illinois: Court Process Guide",
+      "url": "https://kinshipstartguide.com/us/illinois/guardianship-custody/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Illinois",
+      "guide_type": "school-medical-authority",
+      "name": "School and Medical Consent for Grandparents and Relatives in Illinois",
+      "url": "https://kinshipstartguide.com/us/illinois/school-medical-consent/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Indiana",
+      "guide_type": "financial-help",
+      "name": "Financial Help for Grandparents and Relatives Raising a Child in Indiana",
+      "url": "https://kinshipstartguide.com/us/indiana/financial-help/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Indiana",
+      "guide_type": "guardianship-custody",
+      "name": "Guardianship and Custody for Grandparents and Relatives in Indiana: Court Process Guide",
+      "url": "https://kinshipstartguide.com/us/indiana/guardianship-custody/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Indiana",
+      "guide_type": "school-medical-authority",
+      "name": "School and Medical Consent for Grandparents and Relatives in Indiana",
+      "url": "https://kinshipstartguide.com/us/indiana/school-medical-consent/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Iowa",
+      "guide_type": "financial-help",
+      "name": "Financial Help for Grandparents and Relatives Raising a Child in Iowa",
+      "url": "https://kinshipstartguide.com/us/iowa/financial-help/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Iowa",
+      "guide_type": "guardianship-custody",
+      "name": "Guardianship and Custody for Grandparents and Relatives in Iowa: Court Process Guide",
+      "url": "https://kinshipstartguide.com/us/iowa/guardianship-custody/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Iowa",
+      "guide_type": "school-medical-authority",
+      "name": "School and Medical Consent for Grandparents and Relatives in Iowa",
+      "url": "https://kinshipstartguide.com/us/iowa/school-medical-consent/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Kansas",
+      "guide_type": "financial-help",
+      "name": "Financial Help for Grandparents and Relatives Raising a Child in Kansas",
+      "url": "https://kinshipstartguide.com/us/kansas/financial-help/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Kansas",
+      "guide_type": "guardianship-custody",
+      "name": "Guardianship and Custody for Grandparents and Relatives in Kansas: Court Process Guide",
+      "url": "https://kinshipstartguide.com/us/kansas/guardianship-custody/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Kansas",
+      "guide_type": "school-medical-authority",
+      "name": "School and Medical Consent for Grandparents and Relatives in Kansas",
+      "url": "https://kinshipstartguide.com/us/kansas/school-medical-consent/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Kentucky",
+      "guide_type": "financial-help",
+      "name": "Financial Help for Grandparents and Relatives Raising a Child in Kentucky",
+      "url": "https://kinshipstartguide.com/us/kentucky/financial-help/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Kentucky",
+      "guide_type": "guardianship-custody",
+      "name": "Guardianship and Custody for Grandparents and Relatives in Kentucky: Court Process Guide",
+      "url": "https://kinshipstartguide.com/us/kentucky/guardianship-custody/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Kentucky",
+      "guide_type": "school-medical-authority",
+      "name": "School and Medical Consent for Grandparents and Relatives in Kentucky",
+      "url": "https://kinshipstartguide.com/us/kentucky/school-medical-consent/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Louisiana",
+      "guide_type": "financial-help",
+      "name": "Financial Help for Grandparents and Relatives Raising a Child in Louisiana",
+      "url": "https://kinshipstartguide.com/us/louisiana/financial-help/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Louisiana",
+      "guide_type": "guardianship-custody",
+      "name": "Guardianship and Custody for Grandparents and Relatives in Louisiana: Court Process Guide",
+      "url": "https://kinshipstartguide.com/us/louisiana/guardianship-custody/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Louisiana",
+      "guide_type": "school-medical-authority",
+      "name": "School and Medical Consent for Grandparents and Relatives in Louisiana",
+      "url": "https://kinshipstartguide.com/us/louisiana/school-medical-consent/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Maine",
+      "guide_type": "financial-help",
+      "name": "Financial Help for Grandparents and Relatives Raising a Child in Maine",
+      "url": "https://kinshipstartguide.com/us/maine/financial-help/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Maine",
+      "guide_type": "guardianship-custody",
+      "name": "Guardianship and Custody for Grandparents and Relatives in Maine: Court Process Guide",
+      "url": "https://kinshipstartguide.com/us/maine/guardianship-custody/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Maine",
+      "guide_type": "school-medical-authority",
+      "name": "School and Medical Consent for Grandparents and Relatives in Maine",
+      "url": "https://kinshipstartguide.com/us/maine/school-medical-consent/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Maryland",
+      "guide_type": "financial-help",
+      "name": "Financial Help for Grandparents and Relatives Raising a Child in Maryland",
+      "url": "https://kinshipstartguide.com/us/maryland/financial-help/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Maryland",
+      "guide_type": "guardianship-custody",
+      "name": "Guardianship and Custody for Grandparents and Relatives in Maryland: Court Process Guide",
+      "url": "https://kinshipstartguide.com/us/maryland/guardianship-custody/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Maryland",
+      "guide_type": "school-medical-authority",
+      "name": "School and Medical Consent for Grandparents and Relatives in Maryland",
+      "url": "https://kinshipstartguide.com/us/maryland/school-medical-consent/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Massachusetts",
+      "guide_type": "financial-help",
+      "name": "Financial Help for Grandparents and Relatives Raising a Child in Massachusetts",
+      "url": "https://kinshipstartguide.com/us/massachusetts/financial-help/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Massachusetts",
+      "guide_type": "guardianship-custody",
+      "name": "Guardianship and Custody for Grandparents and Relatives in Massachusetts: Court Process Guide",
+      "url": "https://kinshipstartguide.com/us/massachusetts/guardianship-custody/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Massachusetts",
+      "guide_type": "school-medical-authority",
+      "name": "School and Medical Consent for Grandparents and Relatives in Massachusetts",
+      "url": "https://kinshipstartguide.com/us/massachusetts/school-medical-consent/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Michigan",
+      "guide_type": "financial-help",
+      "name": "Financial Help for Grandparents and Relatives Raising a Child in Michigan",
+      "url": "https://kinshipstartguide.com/us/michigan/financial-help/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Michigan",
+      "guide_type": "guardianship-custody",
+      "name": "Guardianship and Custody for Grandparents and Relatives in Michigan: Court Process Guide",
+      "url": "https://kinshipstartguide.com/us/michigan/guardianship-custody/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Michigan",
+      "guide_type": "school-medical-authority",
+      "name": "School and Medical Consent for Grandparents and Relatives in Michigan",
+      "url": "https://kinshipstartguide.com/us/michigan/school-medical-consent/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Minnesota",
+      "guide_type": "financial-help",
+      "name": "Financial Help for Grandparents and Relatives Raising a Child in Minnesota",
+      "url": "https://kinshipstartguide.com/us/minnesota/financial-help/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Minnesota",
+      "guide_type": "guardianship-custody",
+      "name": "Guardianship and Custody for Grandparents and Relatives in Minnesota: Court Process Guide",
+      "url": "https://kinshipstartguide.com/us/minnesota/guardianship-custody/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Minnesota",
+      "guide_type": "school-medical-authority",
+      "name": "School and Medical Consent for Grandparents and Relatives in Minnesota",
+      "url": "https://kinshipstartguide.com/us/minnesota/school-medical-consent/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Mississippi",
+      "guide_type": "financial-help",
+      "name": "Financial Help for Grandparents and Relatives Raising a Child in Mississippi",
+      "url": "https://kinshipstartguide.com/us/mississippi/financial-help/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Mississippi",
+      "guide_type": "guardianship-custody",
+      "name": "Guardianship and Custody for Grandparents and Relatives in Mississippi: Court Process Guide",
+      "url": "https://kinshipstartguide.com/us/mississippi/guardianship-custody/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Mississippi",
+      "guide_type": "school-medical-authority",
+      "name": "School and Medical Consent for Grandparents and Relatives in Mississippi",
+      "url": "https://kinshipstartguide.com/us/mississippi/school-medical-consent/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Missouri",
+      "guide_type": "financial-help",
+      "name": "Financial Help for Grandparents and Relatives Raising a Child in Missouri",
+      "url": "https://kinshipstartguide.com/us/missouri/financial-help/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Missouri",
+      "guide_type": "guardianship-custody",
+      "name": "Guardianship and Custody for Grandparents and Relatives in Missouri: Court Process Guide",
+      "url": "https://kinshipstartguide.com/us/missouri/guardianship-custody/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Missouri",
+      "guide_type": "school-medical-authority",
+      "name": "School and Medical Consent for Grandparents and Relatives in Missouri",
+      "url": "https://kinshipstartguide.com/us/missouri/school-medical-consent/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Montana",
+      "guide_type": "financial-help",
+      "name": "Financial Help for Grandparents and Relatives Raising a Child in Montana",
+      "url": "https://kinshipstartguide.com/us/montana/financial-help/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Montana",
+      "guide_type": "guardianship-custody",
+      "name": "Guardianship and Custody for Grandparents and Relatives in Montana: Court Process Guide",
+      "url": "https://kinshipstartguide.com/us/montana/guardianship-custody/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Montana",
+      "guide_type": "school-medical-authority",
+      "name": "School and Medical Consent for Grandparents and Relatives in Montana",
+      "url": "https://kinshipstartguide.com/us/montana/school-medical-consent/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Nebraska",
+      "guide_type": "financial-help",
+      "name": "Financial Help for Grandparents and Relatives Raising a Child in Nebraska",
+      "url": "https://kinshipstartguide.com/us/nebraska/financial-help/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Nebraska",
+      "guide_type": "guardianship-custody",
+      "name": "Guardianship and Custody for Grandparents and Relatives in Nebraska: Court Process Guide",
+      "url": "https://kinshipstartguide.com/us/nebraska/guardianship-custody/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Nebraska",
+      "guide_type": "school-medical-authority",
+      "name": "School and Medical Consent for Grandparents and Relatives in Nebraska",
+      "url": "https://kinshipstartguide.com/us/nebraska/school-medical-consent/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Nevada",
+      "guide_type": "financial-help",
+      "name": "Financial Help for Grandparents and Relatives Raising a Child in Nevada",
+      "url": "https://kinshipstartguide.com/us/nevada/financial-help/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Nevada",
+      "guide_type": "guardianship-custody",
+      "name": "Guardianship and Custody for Grandparents and Relatives in Nevada: Court Process Guide",
+      "url": "https://kinshipstartguide.com/us/nevada/guardianship-custody/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Nevada",
+      "guide_type": "school-medical-authority",
+      "name": "School and Medical Consent for Grandparents and Relatives in Nevada",
+      "url": "https://kinshipstartguide.com/us/nevada/school-medical-consent/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "New Hampshire",
+      "guide_type": "financial-help",
+      "name": "Financial Help for Grandparents and Relatives Raising a Child in New Hampshire",
+      "url": "https://kinshipstartguide.com/us/new-hampshire/financial-help/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "New Hampshire",
+      "guide_type": "guardianship-custody",
+      "name": "Guardianship and Custody for Grandparents and Relatives in New Hampshire: Court Process Guide",
+      "url": "https://kinshipstartguide.com/us/new-hampshire/guardianship-custody/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "New Hampshire",
+      "guide_type": "school-medical-authority",
+      "name": "School and Medical Consent for Grandparents and Relatives in New Hampshire",
+      "url": "https://kinshipstartguide.com/us/new-hampshire/school-medical-consent/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "New Jersey",
+      "guide_type": "financial-help",
+      "name": "Financial Help for Grandparents and Relatives Raising a Child in New Jersey",
+      "url": "https://kinshipstartguide.com/us/new-jersey/financial-help/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "New Jersey",
+      "guide_type": "guardianship-custody",
+      "name": "Guardianship and Custody for Grandparents and Relatives in New Jersey: Court Process Guide",
+      "url": "https://kinshipstartguide.com/us/new-jersey/guardianship-custody/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "New Jersey",
+      "guide_type": "school-medical-authority",
+      "name": "School and Medical Consent for Grandparents and Relatives in New Jersey",
+      "url": "https://kinshipstartguide.com/us/new-jersey/school-medical-consent/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "New Mexico",
+      "guide_type": "financial-help",
+      "name": "Financial Help for Grandparents and Relatives Raising a Child in New Mexico",
+      "url": "https://kinshipstartguide.com/us/new-mexico/financial-help/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "New Mexico",
+      "guide_type": "guardianship-custody",
+      "name": "Guardianship and Custody for Grandparents and Relatives in New Mexico: Court Process Guide",
+      "url": "https://kinshipstartguide.com/us/new-mexico/guardianship-custody/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "New Mexico",
+      "guide_type": "school-medical-authority",
+      "name": "School and Medical Consent for Grandparents and Relatives in New Mexico",
+      "url": "https://kinshipstartguide.com/us/new-mexico/school-medical-consent/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "New York",
+      "guide_type": "financial-help",
+      "name": "Financial Help for Grandparents and Relatives Raising a Child in New York",
+      "url": "https://kinshipstartguide.com/us/new-york/financial-help/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "New York",
+      "guide_type": "guardianship-custody",
+      "name": "Guardianship and Custody for Grandparents and Relatives in New York: Court Process Guide",
+      "url": "https://kinshipstartguide.com/us/new-york/guardianship-custody/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "New York",
+      "guide_type": "school-medical-authority",
+      "name": "School and Medical Consent for Grandparents and Relatives in New York",
+      "url": "https://kinshipstartguide.com/us/new-york/school-medical-consent/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "North Carolina",
+      "guide_type": "financial-help",
+      "name": "Financial Help for Grandparents and Relatives Raising a Child in North Carolina",
+      "url": "https://kinshipstartguide.com/us/north-carolina/financial-help/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "North Carolina",
+      "guide_type": "guardianship-custody",
+      "name": "Guardianship and Custody for Grandparents and Relatives in North Carolina: Court Process Guide",
+      "url": "https://kinshipstartguide.com/us/north-carolina/guardianship-custody/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "North Carolina",
+      "guide_type": "school-medical-authority",
+      "name": "School and Medical Consent for Grandparents and Relatives in North Carolina",
+      "url": "https://kinshipstartguide.com/us/north-carolina/school-medical-consent/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "North Dakota",
+      "guide_type": "financial-help",
+      "name": "Financial Help for Grandparents and Relatives Raising a Child in North Dakota",
+      "url": "https://kinshipstartguide.com/us/north-dakota/financial-help/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "North Dakota",
+      "guide_type": "guardianship-custody",
+      "name": "Guardianship and Custody for Grandparents and Relatives in North Dakota: Court Process Guide",
+      "url": "https://kinshipstartguide.com/us/north-dakota/guardianship-custody/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "North Dakota",
+      "guide_type": "school-medical-authority",
+      "name": "School and Medical Consent for Grandparents and Relatives in North Dakota",
+      "url": "https://kinshipstartguide.com/us/north-dakota/school-medical-consent/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Ohio",
+      "guide_type": "financial-help",
+      "name": "Financial Help for Grandparents and Relatives Raising a Child in Ohio",
+      "url": "https://kinshipstartguide.com/us/ohio/financial-help/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Ohio",
+      "guide_type": "guardianship-custody",
+      "name": "Guardianship and Custody for Grandparents and Relatives in Ohio: Court Process Guide",
+      "url": "https://kinshipstartguide.com/us/ohio/guardianship-custody/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Ohio",
+      "guide_type": "school-medical-authority",
+      "name": "School and Medical Consent for Grandparents and Relatives in Ohio",
+      "url": "https://kinshipstartguide.com/us/ohio/school-medical-consent/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Oklahoma",
+      "guide_type": "financial-help",
+      "name": "Financial Help for Grandparents and Relatives Raising a Child in Oklahoma",
+      "url": "https://kinshipstartguide.com/us/oklahoma/financial-help/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Oklahoma",
+      "guide_type": "guardianship-custody",
+      "name": "Guardianship and Custody for Grandparents and Relatives in Oklahoma: Court Process Guide",
+      "url": "https://kinshipstartguide.com/us/oklahoma/guardianship-custody/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Oklahoma",
+      "guide_type": "school-medical-authority",
+      "name": "School and Medical Consent for Grandparents and Relatives in Oklahoma",
+      "url": "https://kinshipstartguide.com/us/oklahoma/school-medical-consent/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Oregon",
+      "guide_type": "financial-help",
+      "name": "Financial Help for Grandparents and Relatives Raising a Child in Oregon",
+      "url": "https://kinshipstartguide.com/us/oregon/financial-help/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Oregon",
+      "guide_type": "guardianship-custody",
+      "name": "Guardianship and Custody for Grandparents and Relatives in Oregon: Court Process Guide",
+      "url": "https://kinshipstartguide.com/us/oregon/guardianship-custody/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Oregon",
+      "guide_type": "school-medical-authority",
+      "name": "School and Medical Consent for Grandparents and Relatives in Oregon",
+      "url": "https://kinshipstartguide.com/us/oregon/school-medical-consent/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Pennsylvania",
+      "guide_type": "financial-help",
+      "name": "Financial Help for Grandparents and Relatives Raising a Child in Pennsylvania",
+      "url": "https://kinshipstartguide.com/us/pennsylvania/financial-help/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Pennsylvania",
+      "guide_type": "guardianship-custody",
+      "name": "Guardianship and Custody for Grandparents and Relatives in Pennsylvania: Court Process Guide",
+      "url": "https://kinshipstartguide.com/us/pennsylvania/guardianship-custody/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Pennsylvania",
+      "guide_type": "school-medical-authority",
+      "name": "School and Medical Consent for Grandparents and Relatives in Pennsylvania",
+      "url": "https://kinshipstartguide.com/us/pennsylvania/school-medical-consent/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Rhode Island",
+      "guide_type": "financial-help",
+      "name": "Financial Help for Grandparents and Relatives Raising a Child in Rhode Island",
+      "url": "https://kinshipstartguide.com/us/rhode-island/financial-help/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Rhode Island",
+      "guide_type": "guardianship-custody",
+      "name": "Guardianship and Custody for Grandparents and Relatives in Rhode Island: Court Process Guide",
+      "url": "https://kinshipstartguide.com/us/rhode-island/guardianship-custody/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Rhode Island",
+      "guide_type": "school-medical-authority",
+      "name": "School and Medical Consent for Grandparents and Relatives in Rhode Island",
+      "url": "https://kinshipstartguide.com/us/rhode-island/school-medical-consent/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "South Carolina",
+      "guide_type": "financial-help",
+      "name": "Financial Help for Grandparents and Relatives Raising a Child in South Carolina",
+      "url": "https://kinshipstartguide.com/us/south-carolina/financial-help/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "South Carolina",
+      "guide_type": "guardianship-custody",
+      "name": "Guardianship and Custody for Grandparents and Relatives in South Carolina: Court Process Guide",
+      "url": "https://kinshipstartguide.com/us/south-carolina/guardianship-custody/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "South Carolina",
+      "guide_type": "school-medical-authority",
+      "name": "School and Medical Consent for Grandparents and Relatives in South Carolina",
+      "url": "https://kinshipstartguide.com/us/south-carolina/school-medical-consent/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "South Dakota",
+      "guide_type": "financial-help",
+      "name": "Financial Help for Grandparents and Relatives Raising a Child in South Dakota",
+      "url": "https://kinshipstartguide.com/us/south-dakota/financial-help/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "South Dakota",
+      "guide_type": "guardianship-custody",
+      "name": "Guardianship and Custody for Grandparents and Relatives in South Dakota: Court Process Guide",
+      "url": "https://kinshipstartguide.com/us/south-dakota/guardianship-custody/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "South Dakota",
+      "guide_type": "school-medical-authority",
+      "name": "School and Medical Consent for Grandparents and Relatives in South Dakota",
+      "url": "https://kinshipstartguide.com/us/south-dakota/school-medical-consent/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Tennessee",
+      "guide_type": "financial-help",
+      "name": "Financial Help for Grandparents and Relatives Raising a Child in Tennessee",
+      "url": "https://kinshipstartguide.com/us/tennessee/financial-help/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Tennessee",
+      "guide_type": "guardianship-custody",
+      "name": "Guardianship and Custody for Grandparents and Relatives in Tennessee: Court Process Guide",
+      "url": "https://kinshipstartguide.com/us/tennessee/guardianship-custody/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Tennessee",
+      "guide_type": "school-medical-authority",
+      "name": "School and Medical Consent for Grandparents and Relatives in Tennessee",
+      "url": "https://kinshipstartguide.com/us/tennessee/school-medical-consent/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Texas",
+      "guide_type": "financial-help",
+      "name": "Financial Help for Grandparents and Relatives Raising a Child in Texas",
+      "url": "https://kinshipstartguide.com/us/texas/financial-help/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Texas",
+      "guide_type": "guardianship-custody",
+      "name": "Guardianship and Custody for Grandparents and Relatives in Texas: Court Process Guide",
+      "url": "https://kinshipstartguide.com/us/texas/guardianship-custody/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Texas",
+      "guide_type": "school-medical-authority",
+      "name": "School and Medical Consent for Grandparents and Relatives in Texas",
+      "url": "https://kinshipstartguide.com/us/texas/school-medical-consent/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "United States",
+      "guide_type": "school-medical-authority",
+      "name": "Enrolling a Grandchild in School Without Custody: A National Guide for Relative Caregivers",
+      "url": "https://kinshipstartguide.com/us/school-enrollment-grandchildren/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "United States",
+      "guide_type": "financial-help",
+      "name": "Social Security Benefits for Grandchildren: A Guide for Grandparents Raising Them",
+      "url": "https://kinshipstartguide.com/us/social-security-grandchildren/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "United States",
+      "guide_type": "financial-help",
+      "name": "Taxes for Grandparents Raising Grandchildren: Dependents, Credits and Filing Status",
+      "url": "https://kinshipstartguide.com/us/kinship-tax-guide/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Utah",
+      "guide_type": "financial-help",
+      "name": "Financial Help for Grandparents and Relatives Raising a Child in Utah",
+      "url": "https://kinshipstartguide.com/us/utah/financial-help/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Utah",
+      "guide_type": "guardianship-custody",
+      "name": "Guardianship and Custody for Grandparents and Relatives in Utah: Court Process Guide",
+      "url": "https://kinshipstartguide.com/us/utah/guardianship-custody/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Utah",
+      "guide_type": "school-medical-authority",
+      "name": "School and Medical Consent for Grandparents and Relatives in Utah",
+      "url": "https://kinshipstartguide.com/us/utah/school-medical-consent/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Vermont",
+      "guide_type": "financial-help",
+      "name": "Financial Help for Grandparents and Relatives Raising a Child in Vermont",
+      "url": "https://kinshipstartguide.com/us/vermont/financial-help/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Vermont",
+      "guide_type": "guardianship-custody",
+      "name": "Guardianship and Custody for Grandparents and Relatives in Vermont: Court Process Guide",
+      "url": "https://kinshipstartguide.com/us/vermont/guardianship-custody/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Vermont",
+      "guide_type": "school-medical-authority",
+      "name": "School and Medical Consent for Grandparents and Relatives in Vermont",
+      "url": "https://kinshipstartguide.com/us/vermont/school-medical-consent/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Virginia",
+      "guide_type": "financial-help",
+      "name": "Financial Help for Grandparents and Relatives Raising a Child in Virginia",
+      "url": "https://kinshipstartguide.com/us/virginia/financial-help/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Virginia",
+      "guide_type": "guardianship-custody",
+      "name": "Guardianship and Custody for Grandparents and Relatives in Virginia: Court Process Guide",
+      "url": "https://kinshipstartguide.com/us/virginia/guardianship-custody/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Virginia",
+      "guide_type": "school-medical-authority",
+      "name": "School and Medical Consent for Grandparents and Relatives in Virginia",
+      "url": "https://kinshipstartguide.com/us/virginia/school-medical-consent/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Washington",
+      "guide_type": "financial-help",
+      "name": "Financial Help for Grandparents and Relatives Raising a Child in Washington",
+      "url": "https://kinshipstartguide.com/us/washington/financial-help/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Washington",
+      "guide_type": "guardianship-custody",
+      "name": "Guardianship and Custody for Grandparents and Relatives in Washington: Court Process Guide",
+      "url": "https://kinshipstartguide.com/us/washington/guardianship-custody/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Washington",
+      "guide_type": "school-medical-authority",
+      "name": "School and Medical Consent for Grandparents and Relatives in Washington",
+      "url": "https://kinshipstartguide.com/us/washington/school-medical-consent/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "West Virginia",
+      "guide_type": "financial-help",
+      "name": "Financial Help for Grandparents and Relatives Raising a Child in West Virginia",
+      "url": "https://kinshipstartguide.com/us/west-virginia/financial-help/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "West Virginia",
+      "guide_type": "guardianship-custody",
+      "name": "Guardianship and Custody for Grandparents and Relatives in West Virginia: Court Process Guide",
+      "url": "https://kinshipstartguide.com/us/west-virginia/guardianship-custody/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "West Virginia",
+      "guide_type": "school-medical-authority",
+      "name": "School and Medical Consent for Grandparents and Relatives in West Virginia",
+      "url": "https://kinshipstartguide.com/us/west-virginia/school-medical-consent/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Wisconsin",
+      "guide_type": "financial-help",
+      "name": "Financial Help for Grandparents and Relatives Raising a Child in Wisconsin",
+      "url": "https://kinshipstartguide.com/us/wisconsin/financial-help/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Wisconsin",
+      "guide_type": "guardianship-custody",
+      "name": "Guardianship and Custody for Grandparents and Relatives in Wisconsin: Court Process Guide",
+      "url": "https://kinshipstartguide.com/us/wisconsin/guardianship-custody/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Wisconsin",
+      "guide_type": "school-medical-authority",
+      "name": "School and Medical Consent for Grandparents and Relatives in Wisconsin",
+      "url": "https://kinshipstartguide.com/us/wisconsin/school-medical-consent/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Wyoming",
+      "guide_type": "financial-help",
+      "name": "Financial Help for Grandparents and Relatives Raising a Child in Wyoming",
+      "url": "https://kinshipstartguide.com/us/wyoming/financial-help/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Wyoming",
+      "guide_type": "guardianship-custody",
+      "name": "Guardianship and Custody for Grandparents and Relatives in Wyoming: Court Process Guide",
+      "url": "https://kinshipstartguide.com/us/wyoming/guardianship-custody/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Wyoming",
+      "guide_type": "school-medical-authority",
+      "name": "School and Medical Consent for Grandparents and Relatives in Wyoming",
+      "url": "https://kinshipstartguide.com/us/wyoming/school-medical-consent/"
+    }
+  ]
+}

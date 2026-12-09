@@ -1,0 +1,3847 @@
+{
+  "umbrella": "eldercare",
+  "site_name": "Elder Care Start Guide",
+  "domain": "eldercarestartguide.com",
+  "canonical_directory": "https://eldercarestartguide.com/blog/eldercare-program-reference-directory-2026",
+  "updated": "2026-12-09",
+  "license": "CC-BY-4.0",
+  "record_count": 548,
+  "records": [
+    {
+      "country": "ALL",
+      "jurisdiction": "Universal",
+      "guide_type": "caregiver-toolkit",
+      "name": "Advocating for a Parent in the Healthcare System",
+      "url": "https://eldercarestartguide.com/guides/advocating-in-the-healthcare-system/"
+    },
+    {
+      "country": "ALL",
+      "jurisdiction": "Universal",
+      "guide_type": "caregiver-toolkit",
+      "name": "Bathing, Dressing and Personal Care Techniques",
+      "url": "https://eldercarestartguide.com/guides/personal-care-techniques/"
+    },
+    {
+      "country": "ALL",
+      "jurisdiction": "Universal",
+      "guide_type": "caregiver-toolkit",
+      "name": "Building a Care Team: Coordinating Doctors, Aides and Family",
+      "url": "https://eldercarestartguide.com/guides/building-a-care-team/"
+    },
+    {
+      "country": "ALL",
+      "jurisdiction": "Universal",
+      "guide_type": "caregiver-toolkit",
+      "name": "Caregiver Self-Care and Respite Planning Guide",
+      "url": "https://eldercarestartguide.com/guides/caregiver-respite-planning/"
+    },
+    {
+      "country": "ALL",
+      "jurisdiction": "Universal",
+      "guide_type": "caregiver-toolkit",
+      "name": "Caring for Two: The Sandwich Generation Survival Kit",
+      "url": "https://eldercarestartguide.com/guides/sandwich-generation-survival-kit/"
+    },
+    {
+      "country": "ALL",
+      "jurisdiction": "Universal",
+      "guide_type": "caregiver-toolkit",
+      "name": "Caring for a Parent With Diabetes at Home",
+      "url": "https://eldercarestartguide.com/guides/caring-for-a-parent-with-diabetes/"
+    },
+    {
+      "country": "ALL",
+      "jurisdiction": "Universal",
+      "guide_type": "caregiver-toolkit",
+      "name": "Caring for a Parent With Parkinson's",
+      "url": "https://eldercarestartguide.com/guides/caring-for-a-parent-with-parkinsons/"
+    },
+    {
+      "country": "ALL",
+      "jurisdiction": "Universal",
+      "guide_type": "caregiver-toolkit",
+      "name": "Clearing Out the Family Home: Sorting and Selling Toolkit",
+      "url": "https://eldercarestartguide.com/guides/clearing-out-the-family-home/"
+    },
+    {
+      "country": "ALL",
+      "jurisdiction": "Universal",
+      "guide_type": "caregiver-toolkit",
+      "name": "Coordinating Care After a Stroke",
+      "url": "https://eldercarestartguide.com/guides/coordinating-care-after-a-stroke/"
+    },
+    {
+      "country": "ALL",
+      "jurisdiction": "Universal",
+      "guide_type": "caregiver-toolkit",
+      "name": "Creating a Dementia-Friendly Home",
+      "url": "https://eldercarestartguide.com/guides/creating-a-dementia-friendly-home/"
+    },
+    {
+      "country": "ALL",
+      "jurisdiction": "Universal",
+      "guide_type": "caregiver-toolkit",
+      "name": "Difficult Conversation Scripts: Talking to Parents About Care",
+      "url": "https://eldercarestartguide.com/guides/difficult-conversations-about-care/"
+    },
+    {
+      "country": "ALL",
+      "jurisdiction": "Universal",
+      "guide_type": "caregiver-toolkit",
+      "name": "Downsizing a Parent's Home: A Compassionate Guide",
+      "url": "https://eldercarestartguide.com/guides/downsizing-a-parents-home/"
+    },
+    {
+      "country": "ALL",
+      "jurisdiction": "Universal",
+      "guide_type": "caregiver-toolkit",
+      "name": "End-of-Life Conversations and Advance Care Planning",
+      "url": "https://eldercarestartguide.com/guides/end-of-life-advance-care-planning/"
+    },
+    {
+      "country": "ALL",
+      "jurisdiction": "Universal",
+      "guide_type": "caregiver-toolkit",
+      "name": "Getting Paid to Care for a Family Member",
+      "url": "https://eldercarestartguide.com/guides/getting-paid-to-care/"
+    },
+    {
+      "country": "ALL",
+      "jurisdiction": "Universal",
+      "guide_type": "caregiver-toolkit",
+      "name": "Handling a Parent's Resistance to Bathing and Hygiene",
+      "url": "https://eldercarestartguide.com/guides/handling-hygiene-resistance/"
+    },
+    {
+      "country": "ALL",
+      "jurisdiction": "Universal",
+      "guide_type": "caregiver-toolkit",
+      "name": "Hiring a Home Caregiver: Interview and Vetting Toolkit",
+      "url": "https://eldercarestartguide.com/guides/hiring-a-home-caregiver/"
+    },
+    {
+      "country": "ALL",
+      "jurisdiction": "Universal",
+      "guide_type": "caregiver-toolkit",
+      "name": "Hospice vs Palliative Care: A Family Decision Guide",
+      "url": "https://eldercarestartguide.com/guides/hospice-vs-palliative-care/"
+    },
+    {
+      "country": "ALL",
+      "jurisdiction": "Universal",
+      "guide_type": "caregiver-toolkit",
+      "name": "Managing Chronic Pain in Older Adults",
+      "url": "https://eldercarestartguide.com/guides/managing-chronic-pain/"
+    },
+    {
+      "country": "ALL",
+      "jurisdiction": "Universal",
+      "guide_type": "caregiver-toolkit",
+      "name": "Managing Incapacity: What to Do When a Parent Can't Decide",
+      "url": "https://eldercarestartguide.com/guides/managing-incapacity/"
+    },
+    {
+      "country": "ALL",
+      "jurisdiction": "Universal",
+      "guide_type": "caregiver-toolkit",
+      "name": "Managing Sundowning and Nighttime Agitation",
+      "url": "https://eldercarestartguide.com/guides/managing-sundowning/"
+    },
+    {
+      "country": "ALL",
+      "jurisdiction": "Universal",
+      "guide_type": "caregiver-toolkit",
+      "name": "Managing Vision and Hearing Loss in Aging Parents",
+      "url": "https://eldercarestartguide.com/guides/managing-vision-hearing-loss/"
+    },
+    {
+      "country": "ALL",
+      "jurisdiction": "Universal",
+      "guide_type": "caregiver-toolkit",
+      "name": "Managing a Parent's Digital Life and Passwords",
+      "url": "https://eldercarestartguide.com/guides/managing-parents-digital-life/"
+    },
+    {
+      "country": "ALL",
+      "jurisdiction": "Universal",
+      "guide_type": "caregiver-toolkit",
+      "name": "Managing a Parent's Finances: A Practical Handbook",
+      "url": "https://eldercarestartguide.com/guides/managing-parents-finances/"
+    },
+    {
+      "country": "ALL",
+      "jurisdiction": "Universal",
+      "guide_type": "caregiver-toolkit",
+      "name": "Managing a Parent's Medications Safely",
+      "url": "https://eldercarestartguide.com/guides/managing-parents-medications/"
+    },
+    {
+      "country": "ALL",
+      "jurisdiction": "Universal",
+      "guide_type": "caregiver-toolkit",
+      "name": "Memory Care vs Assisted Living: Choosing the Right Fit",
+      "url": "https://eldercarestartguide.com/guides/memory-care-vs-assisted-living/"
+    },
+    {
+      "country": "ALL",
+      "jurisdiction": "Universal",
+      "guide_type": "caregiver-toolkit",
+      "name": "Moving a Parent In With You: The Complete Guide",
+      "url": "https://eldercarestartguide.com/guides/moving-a-parent-in-with-you/"
+    },
+    {
+      "country": "ALL",
+      "jurisdiction": "Universal",
+      "guide_type": "caregiver-toolkit",
+      "name": "Navigating Guilt and Resentment as a Caregiver",
+      "url": "https://eldercarestartguide.com/guides/caregiver-guilt-and-resentment/"
+    },
+    {
+      "country": "ALL",
+      "jurisdiction": "Universal",
+      "guide_type": "caregiver-toolkit",
+      "name": "Nutrition and Meal Planning for Aging Parents",
+      "url": "https://eldercarestartguide.com/guides/nutrition-meal-planning/"
+    },
+    {
+      "country": "ALL",
+      "jurisdiction": "Universal",
+      "guide_type": "caregiver-toolkit",
+      "name": "Organizing a Parent's Important Documents",
+      "url": "https://eldercarestartguide.com/guides/organizing-parents-documents/"
+    },
+    {
+      "country": "ALL",
+      "jurisdiction": "Universal",
+      "guide_type": "caregiver-toolkit",
+      "name": "Preventing Hospital Readmissions",
+      "url": "https://eldercarestartguide.com/guides/preventing-hospital-readmissions/"
+    },
+    {
+      "country": "ALL",
+      "jurisdiction": "Universal",
+      "guide_type": "caregiver-toolkit",
+      "name": "Preventing and Spotting Elder Depression",
+      "url": "https://eldercarestartguide.com/guides/spotting-elder-depression/"
+    },
+    {
+      "country": "ALL",
+      "jurisdiction": "Universal",
+      "guide_type": "caregiver-toolkit",
+      "name": "Recognizing When a Parent Needs Help: Warning Signs Checklist",
+      "url": "https://eldercarestartguide.com/guides/recognizing-a-parent-needs-help/"
+    },
+    {
+      "country": "ALL",
+      "jurisdiction": "Universal",
+      "guide_type": "caregiver-toolkit",
+      "name": "Sibling Conflict Over a Parent's Care: A Resolution Guide",
+      "url": "https://eldercarestartguide.com/guides/sibling-conflict-over-care/"
+    },
+    {
+      "country": "ALL",
+      "jurisdiction": "Universal",
+      "guide_type": "caregiver-toolkit",
+      "name": "Social Isolation and Loneliness Prevention Plan",
+      "url": "https://eldercarestartguide.com/guides/social-isolation-prevention/"
+    },
+    {
+      "country": "ALL",
+      "jurisdiction": "Universal",
+      "guide_type": "caregiver-toolkit",
+      "name": "Splitting Care Costs Fairly Among Siblings",
+      "url": "https://eldercarestartguide.com/guides/splitting-care-costs-fairly/"
+    },
+    {
+      "country": "ALL",
+      "jurisdiction": "Universal",
+      "guide_type": "caregiver-toolkit",
+      "name": "Taking Away the Car Keys: A Step-by-Step Guide",
+      "url": "https://eldercarestartguide.com/guides/taking-away-the-car-keys/"
+    },
+    {
+      "country": "ALL",
+      "jurisdiction": "Universal",
+      "guide_type": "caregiver-toolkit",
+      "name": "Technology for Aging in Place: Devices and Monitoring",
+      "url": "https://eldercarestartguide.com/guides/technology-for-aging-in-place/"
+    },
+    {
+      "country": "ALL",
+      "jurisdiction": "Universal",
+      "guide_type": "caregiver-toolkit",
+      "name": "The Adult Day Care Selection Guide",
+      "url": "https://eldercarestartguide.com/guides/adult-day-care-selection/"
+    },
+    {
+      "country": "ALL",
+      "jurisdiction": "Universal",
+      "guide_type": "caregiver-toolkit",
+      "name": "The Aging Parent Care Starter Kit",
+      "url": "https://eldercarestartguide.com/guides/aging-parent-care-starter-kit/"
+    },
+    {
+      "country": "ALL",
+      "jurisdiction": "Universal",
+      "guide_type": "caregiver-toolkit",
+      "name": "The Assisted Living Tour Checklist and Comparison Kit",
+      "url": "https://eldercarestartguide.com/guides/assisted-living-tour-checklist/"
+    },
+    {
+      "country": "ALL",
+      "jurisdiction": "Universal",
+      "guide_type": "caregiver-toolkit",
+      "name": "The Blended Family Caregiving Guide",
+      "url": "https://eldercarestartguide.com/guides/blended-family-caregiving/"
+    },
+    {
+      "country": "ALL",
+      "jurisdiction": "Universal",
+      "guide_type": "caregiver-toolkit",
+      "name": "The Caregiver's Budget and Cost-of-Care Planner",
+      "url": "https://eldercarestartguide.com/guides/cost-of-care-planner/"
+    },
+    {
+      "country": "ALL",
+      "jurisdiction": "Universal",
+      "guide_type": "caregiver-toolkit",
+      "name": "The Caregiver's Emergency Preparedness Kit",
+      "url": "https://eldercarestartguide.com/guides/caregiver-emergency-prep/"
+    },
+    {
+      "country": "ALL",
+      "jurisdiction": "Universal",
+      "guide_type": "caregiver-toolkit",
+      "name": "The Caregiver's Guide to Doctor Communication",
+      "url": "https://eldercarestartguide.com/guides/doctor-communication-guide/"
+    },
+    {
+      "country": "ALL",
+      "jurisdiction": "Universal",
+      "guide_type": "caregiver-toolkit",
+      "name": "The Caregiver's Legal and Financial Binder",
+      "url": "https://eldercarestartguide.com/guides/caregiver-legal-financial-binder/"
+    },
+    {
+      "country": "ALL",
+      "jurisdiction": "Universal",
+      "guide_type": "caregiver-toolkit",
+      "name": "The Caregiver's Medical Appointment Companion",
+      "url": "https://eldercarestartguide.com/guides/medical-appointment-companion/"
+    },
+    {
+      "country": "ALL",
+      "jurisdiction": "Universal",
+      "guide_type": "caregiver-toolkit",
+      "name": "The Dementia Communication Toolkit: What to Say and How",
+      "url": "https://eldercarestartguide.com/guides/dementia-communication-toolkit/"
+    },
+    {
+      "country": "ALL",
+      "jurisdiction": "Universal",
+      "guide_type": "caregiver-toolkit",
+      "name": "The Elder Financial Abuse Protection Toolkit",
+      "url": "https://eldercarestartguide.com/guides/elder-financial-abuse-protection/"
+    },
+    {
+      "country": "ALL",
+      "jurisdiction": "Universal",
+      "guide_type": "caregiver-toolkit",
+      "name": "The Family Care Meeting Facilitation Kit",
+      "url": "https://eldercarestartguide.com/guides/family-care-meeting-kit/"
+    },
+    {
+      "country": "ALL",
+      "jurisdiction": "Universal",
+      "guide_type": "caregiver-toolkit",
+      "name": "The Family Caregiver Burnout Recovery Guide",
+      "url": "https://eldercarestartguide.com/guides/caregiver-burnout-recovery/"
+    },
+    {
+      "country": "ALL",
+      "jurisdiction": "Universal",
+      "guide_type": "caregiver-toolkit",
+      "name": "The Grandchild's Guide to Helping With Grandparents",
+      "url": "https://eldercarestartguide.com/guides/grandchilds-guide-to-helping/"
+    },
+    {
+      "country": "ALL",
+      "jurisdiction": "Universal",
+      "guide_type": "caregiver-toolkit",
+      "name": "The Home Safety and Fall Prevention Audit",
+      "url": "https://eldercarestartguide.com/guides/home-safety-fall-prevention/"
+    },
+    {
+      "country": "ALL",
+      "jurisdiction": "Universal",
+      "guide_type": "caregiver-toolkit",
+      "name": "The Hospital Stay Survival Guide for Families",
+      "url": "https://eldercarestartguide.com/guides/hospital-stay-survival-guide/"
+    },
+    {
+      "country": "ALL",
+      "jurisdiction": "Universal",
+      "guide_type": "caregiver-toolkit",
+      "name": "The Incontinence Care and Dignity Toolkit",
+      "url": "https://eldercarestartguide.com/guides/incontinence-care-toolkit/"
+    },
+    {
+      "country": "ALL",
+      "jurisdiction": "Universal",
+      "guide_type": "caregiver-toolkit",
+      "name": "The Long-Distance Caregiving Playbook",
+      "url": "https://eldercarestartguide.com/guides/long-distance-caregiving/"
+    },
+    {
+      "country": "ALL",
+      "jurisdiction": "Universal",
+      "guide_type": "caregiver-toolkit",
+      "name": "The Medical Alert Systems Buying Guide",
+      "url": "https://eldercarestartguide.com/guides/medical-alert-systems-guide/"
+    },
+    {
+      "country": "ALL",
+      "jurisdiction": "Universal",
+      "guide_type": "caregiver-toolkit",
+      "name": "The Mobility Aids and Equipment Selection Guide",
+      "url": "https://eldercarestartguide.com/guides/mobility-aids-selection/"
+    },
+    {
+      "country": "ALL",
+      "jurisdiction": "Universal",
+      "guide_type": "caregiver-toolkit",
+      "name": "The Nursing Home Selection and Quality Checklist",
+      "url": "https://eldercarestartguide.com/guides/nursing-home-selection-checklist/"
+    },
+    {
+      "country": "ALL",
+      "jurisdiction": "Universal",
+      "guide_type": "caregiver-toolkit",
+      "name": "The Rehab and Recovery at Home Toolkit",
+      "url": "https://eldercarestartguide.com/guides/rehab-recovery-at-home/"
+    },
+    {
+      "country": "ALL",
+      "jurisdiction": "Universal",
+      "guide_type": "caregiver-toolkit",
+      "name": "The Respite Care Planning Workbook",
+      "url": "https://eldercarestartguide.com/guides/respite-care-workbook/"
+    },
+    {
+      "country": "ALL",
+      "jurisdiction": "Universal",
+      "guide_type": "caregiver-toolkit",
+      "name": "The Scam and Fraud Shield for Aging Parents",
+      "url": "https://eldercarestartguide.com/guides/scam-fraud-shield/"
+    },
+    {
+      "country": "ALL",
+      "jurisdiction": "Universal",
+      "guide_type": "caregiver-toolkit",
+      "name": "Transportation Solutions for Non-Driving Parents",
+      "url": "https://eldercarestartguide.com/guides/transportation-for-non-driving-parents/"
+    },
+    {
+      "country": "ALL",
+      "jurisdiction": "Universal",
+      "guide_type": "caregiver-toolkit",
+      "name": "Understanding Dementia Stages: A Family Roadmap",
+      "url": "https://eldercarestartguide.com/guides/understanding-dementia-stages/"
+    },
+    {
+      "country": "ALL",
+      "jurisdiction": "Universal",
+      "guide_type": "caregiver-toolkit",
+      "name": "Understanding Long-Term Care Insurance",
+      "url": "https://eldercarestartguide.com/guides/understanding-long-term-care-insurance/"
+    },
+    {
+      "country": "ALL",
+      "jurisdiction": "Universal",
+      "guide_type": "caregiver-toolkit",
+      "name": "Understanding and Managing Polypharmacy",
+      "url": "https://eldercarestartguide.com/guides/understanding-polypharmacy/"
+    },
+    {
+      "country": "ALL",
+      "jurisdiction": "Universal",
+      "guide_type": "caregiver-toolkit",
+      "name": "Veterans' Benefits for Elder Care (Aid and Attendance)",
+      "url": "https://eldercarestartguide.com/guides/veterans-benefits-elder-care/"
+    },
+    {
+      "country": "ALL",
+      "jurisdiction": "Universal",
+      "guide_type": "caregiver-toolkit",
+      "name": "Wandering Prevention and Safe Return Planning",
+      "url": "https://eldercarestartguide.com/guides/wandering-prevention/"
+    },
+    {
+      "country": "ALL",
+      "jurisdiction": "Universal",
+      "guide_type": "caregiver-toolkit",
+      "name": "When a Parent Refuses Help: Strategies That Work",
+      "url": "https://eldercarestartguide.com/guides/when-a-parent-refuses-help/"
+    },
+    {
+      "country": "ALL",
+      "jurisdiction": "Universal",
+      "guide_type": "caregiver-toolkit",
+      "name": "When to Call 911 vs the Doctor: A Caregiver's Guide",
+      "url": "https://eldercarestartguide.com/guides/when-to-call-911/"
+    },
+    {
+      "country": "ALL",
+      "jurisdiction": "Universal",
+      "guide_type": "caregiver-toolkit",
+      "name": "Working While Caregiving: Employer Rights and Leave",
+      "url": "https://eldercarestartguide.com/guides/working-while-caregiving/"
+    },
+    {
+      "country": "AU",
+      "jurisdiction": "Australia",
+      "guide_type": "dementia-care",
+      "name": "Dementia Care in Australia: Support, Services and Funding",
+      "url": "https://eldercarestartguide.com/au/dementia-care-support/"
+    },
+    {
+      "country": "AU",
+      "jurisdiction": "Australia",
+      "guide_type": "legal-authority",
+      "name": "Enduring Power of Attorney and Guardianship in Australia",
+      "url": "https://eldercarestartguide.com/au/enduring-poa-guardianship/"
+    },
+    {
+      "country": "AU",
+      "jurisdiction": "Australia",
+      "guide_type": "home-care",
+      "name": "Home Care Packages in Australia: Levels, Costs and How to Apply",
+      "url": "https://eldercarestartguide.com/au/home-care-packages/"
+    },
+    {
+      "country": "AU",
+      "jurisdiction": "Australia",
+      "guide_type": "hospital-discharge",
+      "name": "Hospital to Aged Care in Australia: Transition Care and Discharge",
+      "url": "https://eldercarestartguide.com/au/hospital-to-aged-care/"
+    },
+    {
+      "country": "AU",
+      "jurisdiction": "Australia",
+      "guide_type": "care-decision",
+      "name": "My Aged Care and ACAT Assessments: Navigating Australia's Aged Care System",
+      "url": "https://eldercarestartguide.com/au/my-aged-care-acat/"
+    },
+    {
+      "country": "AU",
+      "jurisdiction": "Australia",
+      "guide_type": "paying-for-care",
+      "name": "Paying for Residential Aged Care in Australia: Means Testing and Fees",
+      "url": "https://eldercarestartguide.com/au/paying-residential-aged-care/"
+    },
+    {
+      "country": "CA",
+      "jurisdiction": "Alberta",
+      "guide_type": "paying-for-care",
+      "name": "Alberta Long-Term Care Costs & Subsidies Guide",
+      "url": "https://eldercarestartguide.com/ca/alberta/paying-for-care/"
+    },
+    {
+      "country": "CA",
+      "jurisdiction": "Alberta",
+      "guide_type": "legal-authority",
+      "name": "Alberta Power of Attorney & Personal Directive Kit",
+      "url": "https://eldercarestartguide.com/ca/alberta/legal-authority/"
+    },
+    {
+      "country": "CA",
+      "jurisdiction": "Alberta",
+      "guide_type": "care-decision",
+      "name": "Arranging Elder Care in Alberta: Home & Continuing Care Guide",
+      "url": "https://eldercarestartguide.com/ca/alberta/care-decision/"
+    },
+    {
+      "country": "CA",
+      "jurisdiction": "British Columbia",
+      "guide_type": "care-decision",
+      "name": "Arranging Elder Care in British Columbia: Home & Continuing Care Guide",
+      "url": "https://eldercarestartguide.com/ca/british-columbia/care-decision/"
+    },
+    {
+      "country": "CA",
+      "jurisdiction": "British Columbia",
+      "guide_type": "paying-for-care",
+      "name": "British Columbia Long-Term Care Costs & Subsidies Guide",
+      "url": "https://eldercarestartguide.com/ca/british-columbia/paying-for-care/"
+    },
+    {
+      "country": "CA",
+      "jurisdiction": "British Columbia",
+      "guide_type": "legal-authority",
+      "name": "British Columbia Power of Attorney & Personal Directive Kit",
+      "url": "https://eldercarestartguide.com/ca/british-columbia/legal-authority/"
+    },
+    {
+      "country": "CA",
+      "jurisdiction": "British Columbia",
+      "guide_type": "financial-abuse",
+      "name": "Financial Abuse of an Older Adult in BC: The Public Guardian and Trustee and Next Steps",
+      "url": "https://eldercarestartguide.com/ca/british-columbia/attorney-misuse/"
+    },
+    {
+      "country": "CA",
+      "jurisdiction": "Manitoba",
+      "guide_type": "care-decision",
+      "name": "Arranging Elder Care in Manitoba: Home & Continuing Care Guide",
+      "url": "https://eldercarestartguide.com/ca/manitoba/care-decision/"
+    },
+    {
+      "country": "CA",
+      "jurisdiction": "Manitoba",
+      "guide_type": "paying-for-care",
+      "name": "Manitoba Long-Term Care Costs & Subsidies Guide",
+      "url": "https://eldercarestartguide.com/ca/manitoba/paying-for-care/"
+    },
+    {
+      "country": "CA",
+      "jurisdiction": "Manitoba",
+      "guide_type": "legal-authority",
+      "name": "Manitoba Power of Attorney & Personal Directive Kit",
+      "url": "https://eldercarestartguide.com/ca/manitoba/legal-authority/"
+    },
+    {
+      "country": "CA",
+      "jurisdiction": "New Brunswick",
+      "guide_type": "care-decision",
+      "name": "Arranging Elder Care in New Brunswick: Home & Continuing Care Guide",
+      "url": "https://eldercarestartguide.com/ca/new-brunswick/care-decision/"
+    },
+    {
+      "country": "CA",
+      "jurisdiction": "New Brunswick",
+      "guide_type": "paying-for-care",
+      "name": "New Brunswick Long-Term Care Costs & Subsidies Guide",
+      "url": "https://eldercarestartguide.com/ca/new-brunswick/paying-for-care/"
+    },
+    {
+      "country": "CA",
+      "jurisdiction": "New Brunswick",
+      "guide_type": "legal-authority",
+      "name": "New Brunswick Power of Attorney & Personal Directive Kit",
+      "url": "https://eldercarestartguide.com/ca/new-brunswick/legal-authority/"
+    },
+    {
+      "country": "CA",
+      "jurisdiction": "Newfoundland and Labrador",
+      "guide_type": "care-decision",
+      "name": "Arranging Elder Care in Newfoundland and Labrador: Home & Continuing Care Guide",
+      "url": "https://eldercarestartguide.com/ca/newfoundland-and-labrador/care-decision/"
+    },
+    {
+      "country": "CA",
+      "jurisdiction": "Newfoundland and Labrador",
+      "guide_type": "paying-for-care",
+      "name": "Newfoundland and Labrador Long-Term Care Costs & Subsidies Guide",
+      "url": "https://eldercarestartguide.com/ca/newfoundland-and-labrador/paying-for-care/"
+    },
+    {
+      "country": "CA",
+      "jurisdiction": "Newfoundland and Labrador",
+      "guide_type": "legal-authority",
+      "name": "Newfoundland and Labrador Power of Attorney & Personal Directive Kit",
+      "url": "https://eldercarestartguide.com/ca/newfoundland-and-labrador/legal-authority/"
+    },
+    {
+      "country": "CA",
+      "jurisdiction": "Northwest Territories",
+      "guide_type": "care-decision",
+      "name": "Arranging Elder Care in Northwest Territories: Home & Continuing Care Guide",
+      "url": "https://eldercarestartguide.com/ca/northwest-territories/care-decision/"
+    },
+    {
+      "country": "CA",
+      "jurisdiction": "Northwest Territories",
+      "guide_type": "paying-for-care",
+      "name": "Northwest Territories Long-Term Care Costs & Subsidies Guide",
+      "url": "https://eldercarestartguide.com/ca/northwest-territories/paying-for-care/"
+    },
+    {
+      "country": "CA",
+      "jurisdiction": "Northwest Territories",
+      "guide_type": "legal-authority",
+      "name": "Northwest Territories Power of Attorney & Personal Directive Kit",
+      "url": "https://eldercarestartguide.com/ca/northwest-territories/legal-authority/"
+    },
+    {
+      "country": "CA",
+      "jurisdiction": "Nova Scotia",
+      "guide_type": "care-decision",
+      "name": "Arranging Elder Care in Nova Scotia: Home & Continuing Care Guide",
+      "url": "https://eldercarestartguide.com/ca/nova-scotia/care-decision/"
+    },
+    {
+      "country": "CA",
+      "jurisdiction": "Nova Scotia",
+      "guide_type": "paying-for-care",
+      "name": "Nova Scotia Long-Term Care Costs & Subsidies Guide",
+      "url": "https://eldercarestartguide.com/ca/nova-scotia/paying-for-care/"
+    },
+    {
+      "country": "CA",
+      "jurisdiction": "Nova Scotia",
+      "guide_type": "legal-authority",
+      "name": "Nova Scotia Power of Attorney & Personal Directive Kit",
+      "url": "https://eldercarestartguide.com/ca/nova-scotia/legal-authority/"
+    },
+    {
+      "country": "CA",
+      "jurisdiction": "Nunavut",
+      "guide_type": "care-decision",
+      "name": "Arranging Elder Care in Nunavut: Home & Continuing Care Guide",
+      "url": "https://eldercarestartguide.com/ca/nunavut/care-decision/"
+    },
+    {
+      "country": "CA",
+      "jurisdiction": "Nunavut",
+      "guide_type": "paying-for-care",
+      "name": "Nunavut Long-Term Care Costs & Subsidies Guide",
+      "url": "https://eldercarestartguide.com/ca/nunavut/paying-for-care/"
+    },
+    {
+      "country": "CA",
+      "jurisdiction": "Nunavut",
+      "guide_type": "legal-authority",
+      "name": "Nunavut Power of Attorney & Personal Directive Kit",
+      "url": "https://eldercarestartguide.com/ca/nunavut/legal-authority/"
+    },
+    {
+      "country": "CA",
+      "jurisdiction": "Ontario",
+      "guide_type": "care-decision",
+      "name": "Arranging Elder Care in Ontario: Home & Continuing Care Guide",
+      "url": "https://eldercarestartguide.com/ca/ontario/care-decision/"
+    },
+    {
+      "country": "CA",
+      "jurisdiction": "Ontario",
+      "guide_type": "financial-abuse",
+      "name": "Misused Power of Attorney in Ontario: The Public Guardian and Trustee and Next Steps",
+      "url": "https://eldercarestartguide.com/ca/ontario/attorney-misuse/"
+    },
+    {
+      "country": "CA",
+      "jurisdiction": "Ontario",
+      "guide_type": "paying-for-care",
+      "name": "Ontario Long-Term Care Costs & Subsidies Guide",
+      "url": "https://eldercarestartguide.com/ca/ontario/paying-for-care/"
+    },
+    {
+      "country": "CA",
+      "jurisdiction": "Ontario",
+      "guide_type": "legal-authority",
+      "name": "Ontario Power of Attorney & Personal Directive Kit",
+      "url": "https://eldercarestartguide.com/ca/ontario/legal-authority/"
+    },
+    {
+      "country": "CA",
+      "jurisdiction": "Prince Edward Island",
+      "guide_type": "care-decision",
+      "name": "Arranging Elder Care in Prince Edward Island: Home & Continuing Care Guide",
+      "url": "https://eldercarestartguide.com/ca/prince-edward-island/care-decision/"
+    },
+    {
+      "country": "CA",
+      "jurisdiction": "Prince Edward Island",
+      "guide_type": "paying-for-care",
+      "name": "Prince Edward Island Long-Term Care Costs & Subsidies Guide",
+      "url": "https://eldercarestartguide.com/ca/prince-edward-island/paying-for-care/"
+    },
+    {
+      "country": "CA",
+      "jurisdiction": "Prince Edward Island",
+      "guide_type": "legal-authority",
+      "name": "Prince Edward Island Power of Attorney & Personal Directive Kit",
+      "url": "https://eldercarestartguide.com/ca/prince-edward-island/legal-authority/"
+    },
+    {
+      "country": "CA",
+      "jurisdiction": "Quebec",
+      "guide_type": "care-decision",
+      "name": "Arranging Elder Care in Quebec: Home & Continuing Care Guide",
+      "url": "https://eldercarestartguide.com/ca/quebec/care-decision/"
+    },
+    {
+      "country": "CA",
+      "jurisdiction": "Quebec",
+      "guide_type": "paying-for-care",
+      "name": "Quebec Long-Term Care Costs & Subsidies Guide",
+      "url": "https://eldercarestartguide.com/ca/quebec/paying-for-care/"
+    },
+    {
+      "country": "CA",
+      "jurisdiction": "Quebec",
+      "guide_type": "legal-authority",
+      "name": "Quebec Power of Attorney & Personal Directive Kit",
+      "url": "https://eldercarestartguide.com/ca/quebec/legal-authority/"
+    },
+    {
+      "country": "CA",
+      "jurisdiction": "Saskatchewan",
+      "guide_type": "care-decision",
+      "name": "Arranging Elder Care in Saskatchewan: Home & Continuing Care Guide",
+      "url": "https://eldercarestartguide.com/ca/saskatchewan/care-decision/"
+    },
+    {
+      "country": "CA",
+      "jurisdiction": "Saskatchewan",
+      "guide_type": "paying-for-care",
+      "name": "Saskatchewan Long-Term Care Costs & Subsidies Guide",
+      "url": "https://eldercarestartguide.com/ca/saskatchewan/paying-for-care/"
+    },
+    {
+      "country": "CA",
+      "jurisdiction": "Saskatchewan",
+      "guide_type": "legal-authority",
+      "name": "Saskatchewan Power of Attorney & Personal Directive Kit",
+      "url": "https://eldercarestartguide.com/ca/saskatchewan/legal-authority/"
+    },
+    {
+      "country": "CA",
+      "jurisdiction": "Yukon",
+      "guide_type": "care-decision",
+      "name": "Arranging Elder Care in Yukon: Home & Continuing Care Guide",
+      "url": "https://eldercarestartguide.com/ca/yukon/care-decision/"
+    },
+    {
+      "country": "CA",
+      "jurisdiction": "Yukon",
+      "guide_type": "paying-for-care",
+      "name": "Yukon Long-Term Care Costs & Subsidies Guide",
+      "url": "https://eldercarestartguide.com/ca/yukon/paying-for-care/"
+    },
+    {
+      "country": "CA",
+      "jurisdiction": "Yukon",
+      "guide_type": "legal-authority",
+      "name": "Yukon Power of Attorney & Personal Directive Kit",
+      "url": "https://eldercarestartguide.com/ca/yukon/legal-authority/"
+    },
+    {
+      "country": "IE",
+      "jurisdiction": "Ireland",
+      "guide_type": "care-decision",
+      "name": "Arranging Home Support and Care in Ireland (HSE Home Support Scheme)",
+      "url": "https://eldercarestartguide.com/ie/home-support-scheme/"
+    },
+    {
+      "country": "IE",
+      "jurisdiction": "Ireland",
+      "guide_type": "dementia-care",
+      "name": "Dementia Care in Ireland: Services, Support and Funding",
+      "url": "https://eldercarestartguide.com/ie/dementia-care/"
+    },
+    {
+      "country": "IE",
+      "jurisdiction": "Ireland",
+      "guide_type": "legal-authority",
+      "name": "Enduring Power of Attorney and Decision Support in Ireland",
+      "url": "https://eldercarestartguide.com/ie/enduring-power-of-attorney/"
+    },
+    {
+      "country": "IE",
+      "jurisdiction": "Ireland",
+      "guide_type": "paying-for-care",
+      "name": "The Fair Deal Scheme: Paying for Nursing Home Care in Ireland",
+      "url": "https://eldercarestartguide.com/ie/fair-deal-scheme/"
+    },
+    {
+      "country": "NZ",
+      "jurisdiction": "New Zealand",
+      "guide_type": "legal-authority",
+      "name": "Enduring Power of Attorney in New Zealand",
+      "url": "https://eldercarestartguide.com/nz/enduring-power-of-attorney/"
+    },
+    {
+      "country": "NZ",
+      "jurisdiction": "New Zealand",
+      "guide_type": "home-care",
+      "name": "Home and Community Support Services in New Zealand",
+      "url": "https://eldercarestartguide.com/nz/home-community-support/"
+    },
+    {
+      "country": "NZ",
+      "jurisdiction": "New Zealand",
+      "guide_type": "care-decision",
+      "name": "Needs Assessment and NASC in New Zealand: Arranging Elder Care",
+      "url": "https://eldercarestartguide.com/nz/nasc-needs-assessment/"
+    },
+    {
+      "country": "NZ",
+      "jurisdiction": "New Zealand",
+      "guide_type": "paying-for-care",
+      "name": "Residential Care Subsidy in New Zealand: Paying for Rest Home and Hospital Care",
+      "url": "https://eldercarestartguide.com/nz/residential-care-subsidy/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "England",
+      "guide_type": "care-decision",
+      "name": "Arranging Care for an Elderly Parent in England: Assessments & Options",
+      "url": "https://eldercarestartguide.com/uk/england/care-decision/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "England",
+      "guide_type": "dementia-care",
+      "name": "Dementia Care in England: Funding, Support & Rights",
+      "url": "https://eldercarestartguide.com/uk/england/dementia-care/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "England",
+      "guide_type": "paying-for-care",
+      "name": "England Care Funding Guide: Means Test, NHS Continuing Healthcare & Attendance Allowance",
+      "url": "https://eldercarestartguide.com/uk/england/paying-for-care/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "England",
+      "guide_type": "legal-authority",
+      "name": "England Lasting Power of Attorney & Deputyship Kit for Aging Parents",
+      "url": "https://eldercarestartguide.com/uk/england/legal-authority/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "England and Wales",
+      "guide_type": "financial-abuse",
+      "name": "Misused Power of Attorney in England & Wales: Raising a Concern with the Office of the Public Guardian",
+      "url": "https://eldercarestartguide.com/uk/england-wales/attorney-misuse/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "Northern Ireland",
+      "guide_type": "care-decision",
+      "name": "Arranging Care for an Elderly Parent in Northern Ireland: Assessments & Options",
+      "url": "https://eldercarestartguide.com/uk/northern-ireland/care-decision/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "Northern Ireland",
+      "guide_type": "dementia-care",
+      "name": "Dementia Care in Northern Ireland: Funding, Support & Rights",
+      "url": "https://eldercarestartguide.com/uk/northern-ireland/dementia-care/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "Northern Ireland",
+      "guide_type": "paying-for-care",
+      "name": "Northern Ireland Care Funding Guide: Means Test, NHS Continuing Healthcare & Attendance Allowance",
+      "url": "https://eldercarestartguide.com/uk/northern-ireland/paying-for-care/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "Northern Ireland",
+      "guide_type": "legal-authority",
+      "name": "Northern Ireland Enduring Power of Attorney & Controllership Kit",
+      "url": "https://eldercarestartguide.com/uk/northern-ireland/legal-authority/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "Scotland",
+      "guide_type": "care-decision",
+      "name": "Arranging Care for an Elderly Parent in Scotland: Assessments & Options",
+      "url": "https://eldercarestartguide.com/uk/scotland/care-decision/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "Scotland",
+      "guide_type": "dementia-care",
+      "name": "Dementia Care in Scotland: Funding, Support & Rights",
+      "url": "https://eldercarestartguide.com/uk/scotland/dementia-care/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "Scotland",
+      "guide_type": "paying-for-care",
+      "name": "Scotland Care Funding Guide: Means Test, NHS Continuing Healthcare & Attendance Allowance",
+      "url": "https://eldercarestartguide.com/uk/scotland/paying-for-care/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "Scotland",
+      "guide_type": "legal-authority",
+      "name": "Scotland Power of Attorney & Guardianship Kit for Aging Parents",
+      "url": "https://eldercarestartguide.com/uk/scotland/legal-authority/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "Wales",
+      "guide_type": "care-decision",
+      "name": "Arranging Care for an Elderly Parent in Wales: Assessments & Options",
+      "url": "https://eldercarestartguide.com/uk/wales/care-decision/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "Wales",
+      "guide_type": "dementia-care",
+      "name": "Dementia Care in Wales: Funding, Support & Rights",
+      "url": "https://eldercarestartguide.com/uk/wales/dementia-care/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "Wales",
+      "guide_type": "paying-for-care",
+      "name": "Wales Care Funding Guide: Means Test, NHS Continuing Healthcare & Attendance Allowance",
+      "url": "https://eldercarestartguide.com/uk/wales/paying-for-care/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "Wales",
+      "guide_type": "legal-authority",
+      "name": "Wales Lasting Power of Attorney & Deputyship Kit for Aging Parents",
+      "url": "https://eldercarestartguide.com/uk/wales/legal-authority/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Alabama",
+      "guide_type": "home-care",
+      "name": "Aging in Place in Alabama: Home Care, Waivers & Support Guide",
+      "url": "https://eldercarestartguide.com/us/alabama/home-care/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Alabama",
+      "guide_type": "dementia-care",
+      "name": "Alabama Dementia & Memory Care Guide: Programs, Costs & Medicaid",
+      "url": "https://eldercarestartguide.com/us/alabama/dementia-care/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Alabama",
+      "guide_type": "paying-for-care",
+      "name": "Alabama Medicaid Long-Term Care & Asset Protection Guide",
+      "url": "https://eldercarestartguide.com/us/alabama/paying-for-care/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Alabama",
+      "guide_type": "medicare-navigation",
+      "name": "Alabama Medicare Savings Programs & Extra Help Guide",
+      "url": "https://eldercarestartguide.com/us/alabama/medicare-savings/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Alabama",
+      "guide_type": "legal-authority",
+      "name": "Alabama Power of Attorney & Guardianship Kit for Aging Parents",
+      "url": "https://eldercarestartguide.com/us/alabama/legal-authority/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Alabama",
+      "guide_type": "care-decision",
+      "name": "Choosing Care in Alabama: Home Care, Assisted Living & Nursing Homes",
+      "url": "https://eldercarestartguide.com/us/alabama/care-decision/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Alabama",
+      "guide_type": "hospital-discharge",
+      "name": "Hospital-to-Home in Alabama: Discharge, Rehab & SNF Transitions",
+      "url": "https://eldercarestartguide.com/us/alabama/hospital-discharge/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Alaska",
+      "guide_type": "home-care",
+      "name": "Aging in Place in Alaska: Home Care, Waivers & Support Guide",
+      "url": "https://eldercarestartguide.com/us/alaska/home-care/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Alaska",
+      "guide_type": "dementia-care",
+      "name": "Alaska Dementia & Memory Care Guide: Programs, Costs & Medicaid",
+      "url": "https://eldercarestartguide.com/us/alaska/dementia-care/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Alaska",
+      "guide_type": "paying-for-care",
+      "name": "Alaska Medicaid Long-Term Care & Asset Protection Guide",
+      "url": "https://eldercarestartguide.com/us/alaska/paying-for-care/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Alaska",
+      "guide_type": "medicare-navigation",
+      "name": "Alaska Medicare Savings Programs & Extra Help Guide",
+      "url": "https://eldercarestartguide.com/us/alaska/medicare-savings/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Alaska",
+      "guide_type": "legal-authority",
+      "name": "Alaska Power of Attorney & Guardianship Kit for Aging Parents",
+      "url": "https://eldercarestartguide.com/us/alaska/legal-authority/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Alaska",
+      "guide_type": "care-decision",
+      "name": "Choosing Care in Alaska: Home Care, Assisted Living & Nursing Homes",
+      "url": "https://eldercarestartguide.com/us/alaska/care-decision/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Alaska",
+      "guide_type": "hospital-discharge",
+      "name": "Hospital-to-Home in Alaska: Discharge, Rehab & SNF Transitions",
+      "url": "https://eldercarestartguide.com/us/alaska/hospital-discharge/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Arizona",
+      "guide_type": "home-care",
+      "name": "Aging in Place in Arizona: Home Care, Waivers & Support Guide",
+      "url": "https://eldercarestartguide.com/us/arizona/home-care/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Arizona",
+      "guide_type": "dementia-care",
+      "name": "Arizona Dementia & Memory Care Guide: Programs, Costs & Medicaid",
+      "url": "https://eldercarestartguide.com/us/arizona/dementia-care/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Arizona",
+      "guide_type": "financial-abuse",
+      "name": "Arizona Elder Financial Abuse Guide: Adult Protective Services and Next Steps",
+      "url": "https://eldercarestartguide.com/us/arizona/elder-financial-abuse/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Arizona",
+      "guide_type": "paying-for-care",
+      "name": "Arizona Medicaid Long-Term Care & Asset Protection Guide",
+      "url": "https://eldercarestartguide.com/us/arizona/paying-for-care/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Arizona",
+      "guide_type": "medicare-navigation",
+      "name": "Arizona Medicare Savings Programs & Extra Help Guide",
+      "url": "https://eldercarestartguide.com/us/arizona/medicare-savings/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Arizona",
+      "guide_type": "legal-authority",
+      "name": "Arizona Power of Attorney & Guardianship Kit for Aging Parents",
+      "url": "https://eldercarestartguide.com/us/arizona/legal-authority/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Arizona",
+      "guide_type": "care-decision",
+      "name": "Choosing Care in Arizona: Home Care, Assisted Living & Nursing Homes",
+      "url": "https://eldercarestartguide.com/us/arizona/care-decision/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Arizona",
+      "guide_type": "hospital-discharge",
+      "name": "Hospital-to-Home in Arizona: Discharge, Rehab & SNF Transitions",
+      "url": "https://eldercarestartguide.com/us/arizona/hospital-discharge/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Arkansas",
+      "guide_type": "home-care",
+      "name": "Aging in Place in Arkansas: Home Care, Waivers & Support Guide",
+      "url": "https://eldercarestartguide.com/us/arkansas/home-care/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Arkansas",
+      "guide_type": "dementia-care",
+      "name": "Arkansas Dementia & Memory Care Guide: Programs, Costs & Medicaid",
+      "url": "https://eldercarestartguide.com/us/arkansas/dementia-care/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Arkansas",
+      "guide_type": "paying-for-care",
+      "name": "Arkansas Medicaid Long-Term Care & Asset Protection Guide",
+      "url": "https://eldercarestartguide.com/us/arkansas/paying-for-care/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Arkansas",
+      "guide_type": "medicare-navigation",
+      "name": "Arkansas Medicare Savings Programs & Extra Help Guide",
+      "url": "https://eldercarestartguide.com/us/arkansas/medicare-savings/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Arkansas",
+      "guide_type": "legal-authority",
+      "name": "Arkansas Power of Attorney & Guardianship Kit for Aging Parents",
+      "url": "https://eldercarestartguide.com/us/arkansas/legal-authority/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Arkansas",
+      "guide_type": "care-decision",
+      "name": "Choosing Care in Arkansas: Home Care, Assisted Living & Nursing Homes",
+      "url": "https://eldercarestartguide.com/us/arkansas/care-decision/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Arkansas",
+      "guide_type": "hospital-discharge",
+      "name": "Hospital-to-Home in Arkansas: Discharge, Rehab & SNF Transitions",
+      "url": "https://eldercarestartguide.com/us/arkansas/hospital-discharge/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "California",
+      "guide_type": "home-care",
+      "name": "Aging in Place in California: Home Care, Waivers & Support Guide",
+      "url": "https://eldercarestartguide.com/us/california/home-care/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "California",
+      "guide_type": "dementia-care",
+      "name": "California Dementia & Memory Care Guide: Programs, Costs & Medicaid",
+      "url": "https://eldercarestartguide.com/us/california/dementia-care/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "California",
+      "guide_type": "financial-abuse",
+      "name": "California Elder Financial Abuse Guide: Adult Protective Services and Next Steps",
+      "url": "https://eldercarestartguide.com/us/california/elder-financial-abuse/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "California",
+      "guide_type": "paying-for-care",
+      "name": "California Medicaid Long-Term Care & Asset Protection Guide",
+      "url": "https://eldercarestartguide.com/us/california/paying-for-care/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "California",
+      "guide_type": "medicare-navigation",
+      "name": "California Medicare Savings Programs & Extra Help Guide",
+      "url": "https://eldercarestartguide.com/us/california/medicare-savings/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "California",
+      "guide_type": "legal-authority",
+      "name": "California Power of Attorney & Guardianship Kit for Aging Parents",
+      "url": "https://eldercarestartguide.com/us/california/legal-authority/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "California",
+      "guide_type": "care-decision",
+      "name": "Choosing Care in California: Home Care, Assisted Living & Nursing Homes",
+      "url": "https://eldercarestartguide.com/us/california/care-decision/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "California",
+      "guide_type": "hospital-discharge",
+      "name": "Hospital-to-Home in California: Discharge, Rehab & SNF Transitions",
+      "url": "https://eldercarestartguide.com/us/california/hospital-discharge/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Colorado",
+      "guide_type": "home-care",
+      "name": "Aging in Place in Colorado: Home Care, Waivers & Support Guide",
+      "url": "https://eldercarestartguide.com/us/colorado/home-care/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Colorado",
+      "guide_type": "care-decision",
+      "name": "Choosing Care in Colorado: Home Care, Assisted Living & Nursing Homes",
+      "url": "https://eldercarestartguide.com/us/colorado/care-decision/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Colorado",
+      "guide_type": "dementia-care",
+      "name": "Colorado Dementia & Memory Care Guide: Programs, Costs & Medicaid",
+      "url": "https://eldercarestartguide.com/us/colorado/dementia-care/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Colorado",
+      "guide_type": "financial-abuse",
+      "name": "Colorado Elder Financial Abuse Guide: Adult Protective Services and Next Steps",
+      "url": "https://eldercarestartguide.com/us/colorado/elder-financial-abuse/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Colorado",
+      "guide_type": "paying-for-care",
+      "name": "Colorado Medicaid Long-Term Care & Asset Protection Guide",
+      "url": "https://eldercarestartguide.com/us/colorado/paying-for-care/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Colorado",
+      "guide_type": "medicare-navigation",
+      "name": "Colorado Medicare Savings Programs & Extra Help Guide",
+      "url": "https://eldercarestartguide.com/us/colorado/medicare-savings/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Colorado",
+      "guide_type": "legal-authority",
+      "name": "Colorado Power of Attorney & Guardianship Kit for Aging Parents",
+      "url": "https://eldercarestartguide.com/us/colorado/legal-authority/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Colorado",
+      "guide_type": "hospital-discharge",
+      "name": "Hospital-to-Home in Colorado: Discharge, Rehab & SNF Transitions",
+      "url": "https://eldercarestartguide.com/us/colorado/hospital-discharge/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Connecticut",
+      "guide_type": "home-care",
+      "name": "Aging in Place in Connecticut: Home Care, Waivers & Support Guide",
+      "url": "https://eldercarestartguide.com/us/connecticut/home-care/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Connecticut",
+      "guide_type": "care-decision",
+      "name": "Choosing Care in Connecticut: Home Care, Assisted Living & Nursing Homes",
+      "url": "https://eldercarestartguide.com/us/connecticut/care-decision/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Connecticut",
+      "guide_type": "dementia-care",
+      "name": "Connecticut Dementia & Memory Care Guide: Programs, Costs & Medicaid",
+      "url": "https://eldercarestartguide.com/us/connecticut/dementia-care/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Connecticut",
+      "guide_type": "paying-for-care",
+      "name": "Connecticut Medicaid Long-Term Care & Asset Protection Guide",
+      "url": "https://eldercarestartguide.com/us/connecticut/paying-for-care/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Connecticut",
+      "guide_type": "medicare-navigation",
+      "name": "Connecticut Medicare Savings Programs & Extra Help Guide",
+      "url": "https://eldercarestartguide.com/us/connecticut/medicare-savings/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Connecticut",
+      "guide_type": "legal-authority",
+      "name": "Connecticut Power of Attorney & Guardianship Kit for Aging Parents",
+      "url": "https://eldercarestartguide.com/us/connecticut/legal-authority/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Connecticut",
+      "guide_type": "hospital-discharge",
+      "name": "Hospital-to-Home in Connecticut: Discharge, Rehab & SNF Transitions",
+      "url": "https://eldercarestartguide.com/us/connecticut/hospital-discharge/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Delaware",
+      "guide_type": "home-care",
+      "name": "Aging in Place in Delaware: Home Care, Waivers & Support Guide",
+      "url": "https://eldercarestartguide.com/us/delaware/home-care/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Delaware",
+      "guide_type": "care-decision",
+      "name": "Choosing Care in Delaware: Home Care, Assisted Living & Nursing Homes",
+      "url": "https://eldercarestartguide.com/us/delaware/care-decision/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Delaware",
+      "guide_type": "dementia-care",
+      "name": "Delaware Dementia & Memory Care Guide: Programs, Costs & Medicaid",
+      "url": "https://eldercarestartguide.com/us/delaware/dementia-care/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Delaware",
+      "guide_type": "paying-for-care",
+      "name": "Delaware Medicaid Long-Term Care & Asset Protection Guide",
+      "url": "https://eldercarestartguide.com/us/delaware/paying-for-care/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Delaware",
+      "guide_type": "medicare-navigation",
+      "name": "Delaware Medicare Savings Programs, Extra Help & DPAP Guide",
+      "url": "https://eldercarestartguide.com/us/delaware/medicare-savings/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Delaware",
+      "guide_type": "legal-authority",
+      "name": "Delaware Power of Attorney & Guardianship Kit for Aging Parents",
+      "url": "https://eldercarestartguide.com/us/delaware/legal-authority/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Delaware",
+      "guide_type": "hospital-discharge",
+      "name": "Hospital-to-Home in Delaware: Discharge, Rehab & SNF Transitions",
+      "url": "https://eldercarestartguide.com/us/delaware/hospital-discharge/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "District of Columbia",
+      "guide_type": "home-care",
+      "name": "Aging in Place in District of Columbia: Home Care, Waivers & Support Guide",
+      "url": "https://eldercarestartguide.com/us/district-of-columbia/home-care/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "District of Columbia",
+      "guide_type": "care-decision",
+      "name": "Choosing Care in District of Columbia: Home Care, Assisted Living & Nursing Homes",
+      "url": "https://eldercarestartguide.com/us/district-of-columbia/care-decision/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "District of Columbia",
+      "guide_type": "dementia-care",
+      "name": "District of Columbia Dementia & Memory Care Guide: Programs, Costs & Medicaid",
+      "url": "https://eldercarestartguide.com/us/district-of-columbia/dementia-care/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "District of Columbia",
+      "guide_type": "paying-for-care",
+      "name": "District of Columbia Medicaid Long-Term Care & Asset Protection Guide",
+      "url": "https://eldercarestartguide.com/us/district-of-columbia/paying-for-care/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "District of Columbia",
+      "guide_type": "medicare-navigation",
+      "name": "District of Columbia Medicare Savings Programs & Extra Help Guide",
+      "url": "https://eldercarestartguide.com/us/district-of-columbia/medicare-savings/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "District of Columbia",
+      "guide_type": "legal-authority",
+      "name": "District of Columbia Power of Attorney & Guardianship Kit for Aging Parents",
+      "url": "https://eldercarestartguide.com/us/district-of-columbia/legal-authority/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "District of Columbia",
+      "guide_type": "hospital-discharge",
+      "name": "Hospital-to-Home in District of Columbia: Discharge, Rehab & SNF Transitions",
+      "url": "https://eldercarestartguide.com/us/district-of-columbia/hospital-discharge/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Florida",
+      "guide_type": "home-care",
+      "name": "Aging in Place in Florida: Home Care, Waivers & Support Guide",
+      "url": "https://eldercarestartguide.com/us/florida/home-care/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Florida",
+      "guide_type": "care-decision",
+      "name": "Choosing Care in Florida: Home Care, Assisted Living & Nursing Homes",
+      "url": "https://eldercarestartguide.com/us/florida/care-decision/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Florida",
+      "guide_type": "dementia-care",
+      "name": "Florida Dementia & Memory Care Guide: Programs, Costs & Medicaid",
+      "url": "https://eldercarestartguide.com/us/florida/dementia-care/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Florida",
+      "guide_type": "financial-abuse",
+      "name": "Florida Elder Financial Abuse Guide: Adult Protective Services and Next Steps",
+      "url": "https://eldercarestartguide.com/us/florida/elder-financial-abuse/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Florida",
+      "guide_type": "paying-for-care",
+      "name": "Florida Medicaid Long-Term Care & Asset Protection Guide",
+      "url": "https://eldercarestartguide.com/us/florida/paying-for-care/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Florida",
+      "guide_type": "medicare-navigation",
+      "name": "Florida Medicare Savings Programs & Extra Help Guide",
+      "url": "https://eldercarestartguide.com/us/florida/medicare-savings/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Florida",
+      "guide_type": "legal-authority",
+      "name": "Florida Power of Attorney & Guardianship Kit for Aging Parents",
+      "url": "https://eldercarestartguide.com/us/florida/legal-authority/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Florida",
+      "guide_type": "hospital-discharge",
+      "name": "Hospital-to-Home in Florida: Discharge, Rehab & SNF Transitions",
+      "url": "https://eldercarestartguide.com/us/florida/hospital-discharge/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Georgia",
+      "guide_type": "home-care",
+      "name": "Aging in Place in Georgia: Home Care, Waivers & Support Guide",
+      "url": "https://eldercarestartguide.com/us/georgia/home-care/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Georgia",
+      "guide_type": "care-decision",
+      "name": "Choosing Care in Georgia: Home Care, Assisted Living & Nursing Homes",
+      "url": "https://eldercarestartguide.com/us/georgia/care-decision/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Georgia",
+      "guide_type": "dementia-care",
+      "name": "Georgia Dementia & Memory Care Guide: Programs, Costs & Medicaid",
+      "url": "https://eldercarestartguide.com/us/georgia/dementia-care/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Georgia",
+      "guide_type": "financial-abuse",
+      "name": "Georgia Elder Financial Abuse Guide: Adult Protective Services and Next Steps",
+      "url": "https://eldercarestartguide.com/us/georgia/elder-financial-abuse/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Georgia",
+      "guide_type": "paying-for-care",
+      "name": "Georgia Medicaid Long-Term Care & Asset Protection Guide",
+      "url": "https://eldercarestartguide.com/us/georgia/paying-for-care/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Georgia",
+      "guide_type": "medicare-navigation",
+      "name": "Georgia Medicare Savings Programs & Extra Help Guide",
+      "url": "https://eldercarestartguide.com/us/georgia/medicare-savings/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Georgia",
+      "guide_type": "legal-authority",
+      "name": "Georgia Power of Attorney & Guardianship Kit for Aging Parents",
+      "url": "https://eldercarestartguide.com/us/georgia/legal-authority/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Georgia",
+      "guide_type": "hospital-discharge",
+      "name": "Hospital-to-Home in Georgia: Discharge, Rehab & SNF Transitions",
+      "url": "https://eldercarestartguide.com/us/georgia/hospital-discharge/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Hawaii",
+      "guide_type": "home-care",
+      "name": "Aging in Place in Hawaii: Home Care, Waivers & Support Guide",
+      "url": "https://eldercarestartguide.com/us/hawaii/home-care/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Hawaii",
+      "guide_type": "care-decision",
+      "name": "Choosing Care in Hawaii: Home Care, Assisted Living & Nursing Homes",
+      "url": "https://eldercarestartguide.com/us/hawaii/care-decision/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Hawaii",
+      "guide_type": "dementia-care",
+      "name": "Hawaii Dementia & Memory Care Guide: Programs, Costs & Medicaid",
+      "url": "https://eldercarestartguide.com/us/hawaii/dementia-care/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Hawaii",
+      "guide_type": "paying-for-care",
+      "name": "Hawaii Medicaid Long-Term Care & Asset Protection Guide",
+      "url": "https://eldercarestartguide.com/us/hawaii/paying-for-care/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Hawaii",
+      "guide_type": "medicare-navigation",
+      "name": "Hawaii Medicare Savings Programs & Extra Help Guide",
+      "url": "https://eldercarestartguide.com/us/hawaii/medicare-savings/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Hawaii",
+      "guide_type": "legal-authority",
+      "name": "Hawaii Power of Attorney & Guardianship Kit for Aging Parents",
+      "url": "https://eldercarestartguide.com/us/hawaii/legal-authority/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Hawaii",
+      "guide_type": "hospital-discharge",
+      "name": "Hospital-to-Home in Hawaii: Discharge, Rehab & SNF Transitions",
+      "url": "https://eldercarestartguide.com/us/hawaii/hospital-discharge/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Idaho",
+      "guide_type": "home-care",
+      "name": "Aging in Place in Idaho: Home Care, Waivers & Support Guide",
+      "url": "https://eldercarestartguide.com/us/idaho/home-care/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Idaho",
+      "guide_type": "care-decision",
+      "name": "Choosing Care in Idaho: Home Care, Assisted Living & Nursing Homes",
+      "url": "https://eldercarestartguide.com/us/idaho/care-decision/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Idaho",
+      "guide_type": "hospital-discharge",
+      "name": "Hospital-to-Home in Idaho: Discharge, Rehab & SNF Transitions",
+      "url": "https://eldercarestartguide.com/us/idaho/hospital-discharge/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Idaho",
+      "guide_type": "dementia-care",
+      "name": "Idaho Dementia & Memory Care Guide: Programs, Costs & Medicaid",
+      "url": "https://eldercarestartguide.com/us/idaho/dementia-care/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Idaho",
+      "guide_type": "paying-for-care",
+      "name": "Idaho Medicaid Long-Term Care & Asset Protection Guide",
+      "url": "https://eldercarestartguide.com/us/idaho/paying-for-care/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Idaho",
+      "guide_type": "medicare-navigation",
+      "name": "Idaho Medicare Savings Programs & Extra Help Guide",
+      "url": "https://eldercarestartguide.com/us/idaho/medicare-savings/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Idaho",
+      "guide_type": "legal-authority",
+      "name": "Idaho Power of Attorney & Guardianship Kit for Aging Parents",
+      "url": "https://eldercarestartguide.com/us/idaho/legal-authority/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Illinois",
+      "guide_type": "home-care",
+      "name": "Aging in Place in Illinois: Home Care, Waivers & Support Guide",
+      "url": "https://eldercarestartguide.com/us/illinois/home-care/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Illinois",
+      "guide_type": "care-decision",
+      "name": "Choosing Care in Illinois: Home Care, Assisted Living & Nursing Homes",
+      "url": "https://eldercarestartguide.com/us/illinois/care-decision/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Illinois",
+      "guide_type": "hospital-discharge",
+      "name": "Hospital-to-Home in Illinois: Discharge, Rehab & SNF Transitions",
+      "url": "https://eldercarestartguide.com/us/illinois/hospital-discharge/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Illinois",
+      "guide_type": "dementia-care",
+      "name": "Illinois Dementia & Memory Care Guide: Programs, Costs & Medicaid",
+      "url": "https://eldercarestartguide.com/us/illinois/dementia-care/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Illinois",
+      "guide_type": "financial-abuse",
+      "name": "Illinois Elder Financial Abuse Guide: Adult Protective Services and Next Steps",
+      "url": "https://eldercarestartguide.com/us/illinois/elder-financial-abuse/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Illinois",
+      "guide_type": "paying-for-care",
+      "name": "Illinois Medicaid Long-Term Care & Asset Protection Guide",
+      "url": "https://eldercarestartguide.com/us/illinois/paying-for-care/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Illinois",
+      "guide_type": "medicare-navigation",
+      "name": "Illinois Medicare Savings Programs & Extra Help Guide",
+      "url": "https://eldercarestartguide.com/us/illinois/medicare-savings/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Illinois",
+      "guide_type": "legal-authority",
+      "name": "Illinois Power of Attorney & Guardianship Kit for Aging Parents",
+      "url": "https://eldercarestartguide.com/us/illinois/legal-authority/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Indiana",
+      "guide_type": "home-care",
+      "name": "Aging in Place in Indiana: Home Care, Waivers & Support Guide",
+      "url": "https://eldercarestartguide.com/us/indiana/home-care/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Indiana",
+      "guide_type": "care-decision",
+      "name": "Choosing Care in Indiana: Home Care, Assisted Living & Nursing Homes",
+      "url": "https://eldercarestartguide.com/us/indiana/care-decision/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Indiana",
+      "guide_type": "hospital-discharge",
+      "name": "Hospital-to-Home in Indiana: Discharge, Rehab & SNF Transitions",
+      "url": "https://eldercarestartguide.com/us/indiana/hospital-discharge/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Indiana",
+      "guide_type": "dementia-care",
+      "name": "Indiana Dementia & Memory Care Guide: Programs, Costs & Medicaid",
+      "url": "https://eldercarestartguide.com/us/indiana/dementia-care/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Indiana",
+      "guide_type": "financial-abuse",
+      "name": "Indiana Elder Financial Abuse Guide: Adult Protective Services and Next Steps",
+      "url": "https://eldercarestartguide.com/us/indiana/elder-financial-abuse/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Indiana",
+      "guide_type": "paying-for-care",
+      "name": "Indiana Medicaid Long-Term Care & Asset Protection Guide",
+      "url": "https://eldercarestartguide.com/us/indiana/paying-for-care/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Indiana",
+      "guide_type": "medicare-navigation",
+      "name": "Indiana Medicare Savings Programs, Extra Help & HoosierRx Guide",
+      "url": "https://eldercarestartguide.com/us/indiana/medicare-savings/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Indiana",
+      "guide_type": "legal-authority",
+      "name": "Indiana Power of Attorney & Guardianship Kit for Aging Parents",
+      "url": "https://eldercarestartguide.com/us/indiana/legal-authority/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Iowa",
+      "guide_type": "home-care",
+      "name": "Aging in Place in Iowa: Home Care, Waivers & Support Guide",
+      "url": "https://eldercarestartguide.com/us/iowa/home-care/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Iowa",
+      "guide_type": "care-decision",
+      "name": "Choosing Care in Iowa: Home Care, Assisted Living & Nursing Homes",
+      "url": "https://eldercarestartguide.com/us/iowa/care-decision/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Iowa",
+      "guide_type": "hospital-discharge",
+      "name": "Hospital-to-Home in Iowa: Discharge, Rehab & SNF Transitions",
+      "url": "https://eldercarestartguide.com/us/iowa/hospital-discharge/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Iowa",
+      "guide_type": "dementia-care",
+      "name": "Iowa Dementia & Memory Care Guide: Programs, Costs & Medicaid",
+      "url": "https://eldercarestartguide.com/us/iowa/dementia-care/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Iowa",
+      "guide_type": "paying-for-care",
+      "name": "Iowa Medicaid Long-Term Care & Asset Protection Guide",
+      "url": "https://eldercarestartguide.com/us/iowa/paying-for-care/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Iowa",
+      "guide_type": "medicare-navigation",
+      "name": "Iowa Medicare Savings Programs & Extra Help Guide",
+      "url": "https://eldercarestartguide.com/us/iowa/medicare-savings/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Iowa",
+      "guide_type": "legal-authority",
+      "name": "Iowa Power of Attorney & Guardianship Kit for Aging Parents",
+      "url": "https://eldercarestartguide.com/us/iowa/legal-authority/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Kansas",
+      "guide_type": "home-care",
+      "name": "Aging in Place in Kansas: Home Care, Waivers & Support Guide",
+      "url": "https://eldercarestartguide.com/us/kansas/home-care/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Kansas",
+      "guide_type": "care-decision",
+      "name": "Choosing Care in Kansas: Home Care, Assisted Living & Nursing Homes",
+      "url": "https://eldercarestartguide.com/us/kansas/care-decision/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Kansas",
+      "guide_type": "hospital-discharge",
+      "name": "Hospital-to-Home in Kansas: Discharge, Rehab & SNF Transitions",
+      "url": "https://eldercarestartguide.com/us/kansas/hospital-discharge/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Kansas",
+      "guide_type": "dementia-care",
+      "name": "Kansas Dementia & Memory Care Guide: Programs, Costs & Medicaid",
+      "url": "https://eldercarestartguide.com/us/kansas/dementia-care/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Kansas",
+      "guide_type": "paying-for-care",
+      "name": "Kansas Medicaid Long-Term Care & Asset Protection Guide",
+      "url": "https://eldercarestartguide.com/us/kansas/paying-for-care/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Kansas",
+      "guide_type": "medicare-navigation",
+      "name": "Kansas Medicare Savings Programs & Extra Help Guide",
+      "url": "https://eldercarestartguide.com/us/kansas/medicare-savings/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Kansas",
+      "guide_type": "legal-authority",
+      "name": "Kansas Power of Attorney & Guardianship Kit for Aging Parents",
+      "url": "https://eldercarestartguide.com/us/kansas/legal-authority/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Kentucky",
+      "guide_type": "home-care",
+      "name": "Aging in Place in Kentucky: Home Care, Waivers & Support Guide",
+      "url": "https://eldercarestartguide.com/us/kentucky/home-care/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Kentucky",
+      "guide_type": "care-decision",
+      "name": "Choosing Care in Kentucky: Home Care, Assisted Living & Nursing Homes",
+      "url": "https://eldercarestartguide.com/us/kentucky/care-decision/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Kentucky",
+      "guide_type": "hospital-discharge",
+      "name": "Hospital-to-Home in Kentucky: Discharge, Rehab & SNF Transitions",
+      "url": "https://eldercarestartguide.com/us/kentucky/hospital-discharge/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Kentucky",
+      "guide_type": "dementia-care",
+      "name": "Kentucky Dementia & Memory Care Guide: Programs, Costs & Medicaid",
+      "url": "https://eldercarestartguide.com/us/kentucky/dementia-care/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Kentucky",
+      "guide_type": "financial-abuse",
+      "name": "Kentucky Elder Financial Abuse Guide: Adult Protective Services and Next Steps",
+      "url": "https://eldercarestartguide.com/us/kentucky/elder-financial-abuse/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Kentucky",
+      "guide_type": "paying-for-care",
+      "name": "Kentucky Medicaid Long-Term Care & Asset Protection Guide",
+      "url": "https://eldercarestartguide.com/us/kentucky/paying-for-care/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Kentucky",
+      "guide_type": "medicare-navigation",
+      "name": "Kentucky Medicare Savings Programs & Extra Help Guide",
+      "url": "https://eldercarestartguide.com/us/kentucky/medicare-savings/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Kentucky",
+      "guide_type": "legal-authority",
+      "name": "Kentucky Power of Attorney & Guardianship Kit for Aging Parents",
+      "url": "https://eldercarestartguide.com/us/kentucky/legal-authority/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Louisiana",
+      "guide_type": "home-care",
+      "name": "Aging in Place in Louisiana: Home Care, Waivers & Support Guide",
+      "url": "https://eldercarestartguide.com/us/louisiana/home-care/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Louisiana",
+      "guide_type": "care-decision",
+      "name": "Choosing Care in Louisiana: Home Care, Assisted Living & Nursing Homes",
+      "url": "https://eldercarestartguide.com/us/louisiana/care-decision/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Louisiana",
+      "guide_type": "hospital-discharge",
+      "name": "Hospital-to-Home in Louisiana: Discharge, Rehab & SNF Transitions",
+      "url": "https://eldercarestartguide.com/us/louisiana/hospital-discharge/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Louisiana",
+      "guide_type": "dementia-care",
+      "name": "Louisiana Dementia & Memory Care Guide: Programs, Costs & Medicaid",
+      "url": "https://eldercarestartguide.com/us/louisiana/dementia-care/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Louisiana",
+      "guide_type": "paying-for-care",
+      "name": "Louisiana Medicaid Long-Term Care & Asset Protection Guide",
+      "url": "https://eldercarestartguide.com/us/louisiana/paying-for-care/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Louisiana",
+      "guide_type": "medicare-navigation",
+      "name": "Louisiana Medicare Savings Programs & Extra Help Guide",
+      "url": "https://eldercarestartguide.com/us/louisiana/medicare-savings/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Louisiana",
+      "guide_type": "legal-authority",
+      "name": "Louisiana Power of Attorney & Guardianship Kit for Aging Parents",
+      "url": "https://eldercarestartguide.com/us/louisiana/legal-authority/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Maine",
+      "guide_type": "home-care",
+      "name": "Aging in Place in Maine: Home Care, Waivers & Support Guide",
+      "url": "https://eldercarestartguide.com/us/maine/home-care/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Maine",
+      "guide_type": "care-decision",
+      "name": "Choosing Care in Maine: Home Care, Assisted Living & Nursing Homes",
+      "url": "https://eldercarestartguide.com/us/maine/care-decision/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Maine",
+      "guide_type": "hospital-discharge",
+      "name": "Hospital-to-Home in Maine: Discharge, Rehab & SNF Transitions",
+      "url": "https://eldercarestartguide.com/us/maine/hospital-discharge/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Maine",
+      "guide_type": "dementia-care",
+      "name": "Maine Dementia & Memory Care Guide: Programs, Costs & Medicaid",
+      "url": "https://eldercarestartguide.com/us/maine/dementia-care/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Maine",
+      "guide_type": "paying-for-care",
+      "name": "Maine Medicaid Long-Term Care & Asset Protection Guide",
+      "url": "https://eldercarestartguide.com/us/maine/paying-for-care/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Maine",
+      "guide_type": "medicare-navigation",
+      "name": "Maine Medicare Savings Programs, Extra Help & Low Cost Drugs (DEL) Guide",
+      "url": "https://eldercarestartguide.com/us/maine/medicare-savings/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Maine",
+      "guide_type": "legal-authority",
+      "name": "Maine Power of Attorney & Guardianship Kit for Aging Parents",
+      "url": "https://eldercarestartguide.com/us/maine/legal-authority/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Maryland",
+      "guide_type": "home-care",
+      "name": "Aging in Place in Maryland: Home Care, Waivers & Support Guide",
+      "url": "https://eldercarestartguide.com/us/maryland/home-care/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Maryland",
+      "guide_type": "care-decision",
+      "name": "Choosing Care in Maryland: Home Care, Assisted Living & Nursing Homes",
+      "url": "https://eldercarestartguide.com/us/maryland/care-decision/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Maryland",
+      "guide_type": "hospital-discharge",
+      "name": "Hospital-to-Home in Maryland: Discharge, Rehab & SNF Transitions",
+      "url": "https://eldercarestartguide.com/us/maryland/hospital-discharge/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Maryland",
+      "guide_type": "dementia-care",
+      "name": "Maryland Dementia & Memory Care Guide: Programs, Costs & Medicaid",
+      "url": "https://eldercarestartguide.com/us/maryland/dementia-care/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Maryland",
+      "guide_type": "paying-for-care",
+      "name": "Maryland Medicaid Long-Term Care & Asset Protection Guide",
+      "url": "https://eldercarestartguide.com/us/maryland/paying-for-care/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Maryland",
+      "guide_type": "medicare-navigation",
+      "name": "Maryland Medicare Savings Programs, Extra Help & SPDAP Guide",
+      "url": "https://eldercarestartguide.com/us/maryland/medicare-savings/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Maryland",
+      "guide_type": "legal-authority",
+      "name": "Maryland Power of Attorney & Guardianship Kit for Aging Parents",
+      "url": "https://eldercarestartguide.com/us/maryland/legal-authority/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Massachusetts",
+      "guide_type": "home-care",
+      "name": "Aging in Place in Massachusetts: Home Care, Waivers & Support Guide",
+      "url": "https://eldercarestartguide.com/us/massachusetts/home-care/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Massachusetts",
+      "guide_type": "care-decision",
+      "name": "Choosing Care in Massachusetts: Home Care, Assisted Living & Nursing Homes",
+      "url": "https://eldercarestartguide.com/us/massachusetts/care-decision/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Massachusetts",
+      "guide_type": "hospital-discharge",
+      "name": "Hospital-to-Home in Massachusetts: Discharge, Rehab & SNF Transitions",
+      "url": "https://eldercarestartguide.com/us/massachusetts/hospital-discharge/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Massachusetts",
+      "guide_type": "dementia-care",
+      "name": "Massachusetts Dementia & Memory Care Guide: Programs, Costs & Medicaid",
+      "url": "https://eldercarestartguide.com/us/massachusetts/dementia-care/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Massachusetts",
+      "guide_type": "paying-for-care",
+      "name": "Massachusetts Medicaid Long-Term Care & Asset Protection Guide",
+      "url": "https://eldercarestartguide.com/us/massachusetts/paying-for-care/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Massachusetts",
+      "guide_type": "medicare-navigation",
+      "name": "Massachusetts Medicare Savings Programs, Extra Help & Prescription Advantage Guide",
+      "url": "https://eldercarestartguide.com/us/massachusetts/medicare-savings/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Massachusetts",
+      "guide_type": "legal-authority",
+      "name": "Massachusetts Power of Attorney & Guardianship Kit for Aging Parents",
+      "url": "https://eldercarestartguide.com/us/massachusetts/legal-authority/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Michigan",
+      "guide_type": "home-care",
+      "name": "Aging in Place in Michigan: Home Care, Waivers & Support Guide",
+      "url": "https://eldercarestartguide.com/us/michigan/home-care/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Michigan",
+      "guide_type": "care-decision",
+      "name": "Choosing Care in Michigan: Home Care, Assisted Living & Nursing Homes",
+      "url": "https://eldercarestartguide.com/us/michigan/care-decision/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Michigan",
+      "guide_type": "hospital-discharge",
+      "name": "Hospital-to-Home in Michigan: Discharge, Rehab & SNF Transitions",
+      "url": "https://eldercarestartguide.com/us/michigan/hospital-discharge/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Michigan",
+      "guide_type": "dementia-care",
+      "name": "Michigan Dementia & Memory Care Guide: Programs, Costs & Medicaid",
+      "url": "https://eldercarestartguide.com/us/michigan/dementia-care/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Michigan",
+      "guide_type": "financial-abuse",
+      "name": "Michigan Elder Financial Abuse Guide: Adult Protective Services and Next Steps",
+      "url": "https://eldercarestartguide.com/us/michigan/elder-financial-abuse/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Michigan",
+      "guide_type": "paying-for-care",
+      "name": "Michigan Medicaid Long-Term Care & Asset Protection Guide",
+      "url": "https://eldercarestartguide.com/us/michigan/paying-for-care/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Michigan",
+      "guide_type": "medicare-navigation",
+      "name": "Michigan Medicare Savings Programs & Extra Help Guide",
+      "url": "https://eldercarestartguide.com/us/michigan/medicare-savings/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Michigan",
+      "guide_type": "legal-authority",
+      "name": "Michigan Power of Attorney & Guardianship Kit for Aging Parents",
+      "url": "https://eldercarestartguide.com/us/michigan/legal-authority/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Minnesota",
+      "guide_type": "home-care",
+      "name": "Aging in Place in Minnesota: Home Care, Waivers & Support Guide",
+      "url": "https://eldercarestartguide.com/us/minnesota/home-care/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Minnesota",
+      "guide_type": "care-decision",
+      "name": "Choosing Care in Minnesota: Home Care, Assisted Living & Nursing Homes",
+      "url": "https://eldercarestartguide.com/us/minnesota/care-decision/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Minnesota",
+      "guide_type": "hospital-discharge",
+      "name": "Hospital-to-Home in Minnesota: Discharge, Rehab & SNF Transitions",
+      "url": "https://eldercarestartguide.com/us/minnesota/hospital-discharge/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Minnesota",
+      "guide_type": "dementia-care",
+      "name": "Minnesota Dementia & Memory Care Guide: Programs, Costs & Medicaid",
+      "url": "https://eldercarestartguide.com/us/minnesota/dementia-care/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Minnesota",
+      "guide_type": "paying-for-care",
+      "name": "Minnesota Medicaid Long-Term Care & Asset Protection Guide",
+      "url": "https://eldercarestartguide.com/us/minnesota/paying-for-care/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Minnesota",
+      "guide_type": "medicare-navigation",
+      "name": "Minnesota Medicare Savings Programs & Extra Help Guide",
+      "url": "https://eldercarestartguide.com/us/minnesota/medicare-savings/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Minnesota",
+      "guide_type": "legal-authority",
+      "name": "Minnesota Power of Attorney & Guardianship Kit for Aging Parents",
+      "url": "https://eldercarestartguide.com/us/minnesota/legal-authority/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Mississippi",
+      "guide_type": "home-care",
+      "name": "Aging in Place in Mississippi: Home Care, Waivers & Support Guide",
+      "url": "https://eldercarestartguide.com/us/mississippi/home-care/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Mississippi",
+      "guide_type": "care-decision",
+      "name": "Choosing Care in Mississippi: Home Care, Assisted Living & Nursing Homes",
+      "url": "https://eldercarestartguide.com/us/mississippi/care-decision/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Mississippi",
+      "guide_type": "hospital-discharge",
+      "name": "Hospital-to-Home in Mississippi: Discharge, Rehab & SNF Transitions",
+      "url": "https://eldercarestartguide.com/us/mississippi/hospital-discharge/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Mississippi",
+      "guide_type": "dementia-care",
+      "name": "Mississippi Dementia & Memory Care Guide: Programs, Costs & Medicaid",
+      "url": "https://eldercarestartguide.com/us/mississippi/dementia-care/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Mississippi",
+      "guide_type": "paying-for-care",
+      "name": "Mississippi Medicaid Long-Term Care & Asset Protection Guide",
+      "url": "https://eldercarestartguide.com/us/mississippi/paying-for-care/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Mississippi",
+      "guide_type": "medicare-navigation",
+      "name": "Mississippi Medicare Savings Programs & Extra Help Guide",
+      "url": "https://eldercarestartguide.com/us/mississippi/medicare-savings/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Mississippi",
+      "guide_type": "legal-authority",
+      "name": "Mississippi Power of Attorney & Guardianship Kit for Aging Parents",
+      "url": "https://eldercarestartguide.com/us/mississippi/legal-authority/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Missouri",
+      "guide_type": "home-care",
+      "name": "Aging in Place in Missouri: Home Care, Waivers & Support Guide",
+      "url": "https://eldercarestartguide.com/us/missouri/home-care/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Missouri",
+      "guide_type": "care-decision",
+      "name": "Choosing Care in Missouri: Home Care, Assisted Living & Nursing Homes",
+      "url": "https://eldercarestartguide.com/us/missouri/care-decision/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Missouri",
+      "guide_type": "hospital-discharge",
+      "name": "Hospital-to-Home in Missouri: Discharge, Rehab & SNF Transitions",
+      "url": "https://eldercarestartguide.com/us/missouri/hospital-discharge/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Missouri",
+      "guide_type": "dementia-care",
+      "name": "Missouri Dementia & Memory Care Guide: Programs, Costs & Medicaid",
+      "url": "https://eldercarestartguide.com/us/missouri/dementia-care/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Missouri",
+      "guide_type": "financial-abuse",
+      "name": "Missouri Elder Financial Abuse Guide: Adult Protective Services and Next Steps",
+      "url": "https://eldercarestartguide.com/us/missouri/elder-financial-abuse/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Missouri",
+      "guide_type": "paying-for-care",
+      "name": "Missouri Medicaid Long-Term Care & Asset Protection Guide",
+      "url": "https://eldercarestartguide.com/us/missouri/paying-for-care/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Missouri",
+      "guide_type": "medicare-navigation",
+      "name": "Missouri Medicare Savings Programs, Extra Help & MoRx Guide",
+      "url": "https://eldercarestartguide.com/us/missouri/medicare-savings/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Missouri",
+      "guide_type": "legal-authority",
+      "name": "Missouri Power of Attorney & Guardianship Kit for Aging Parents",
+      "url": "https://eldercarestartguide.com/us/missouri/legal-authority/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Montana",
+      "guide_type": "home-care",
+      "name": "Aging in Place in Montana: Home Care, Waivers & Support Guide",
+      "url": "https://eldercarestartguide.com/us/montana/home-care/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Montana",
+      "guide_type": "care-decision",
+      "name": "Choosing Care in Montana: Home Care, Assisted Living & Nursing Homes",
+      "url": "https://eldercarestartguide.com/us/montana/care-decision/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Montana",
+      "guide_type": "hospital-discharge",
+      "name": "Hospital-to-Home in Montana: Discharge, Rehab & SNF Transitions",
+      "url": "https://eldercarestartguide.com/us/montana/hospital-discharge/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Montana",
+      "guide_type": "dementia-care",
+      "name": "Montana Dementia & Memory Care Guide: Programs, Costs & Medicaid",
+      "url": "https://eldercarestartguide.com/us/montana/dementia-care/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Montana",
+      "guide_type": "paying-for-care",
+      "name": "Montana Medicaid Long-Term Care & Asset Protection Guide",
+      "url": "https://eldercarestartguide.com/us/montana/paying-for-care/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Montana",
+      "guide_type": "medicare-navigation",
+      "name": "Montana Medicare Savings Programs, Extra Help & Big Sky Rx Guide",
+      "url": "https://eldercarestartguide.com/us/montana/medicare-savings/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Montana",
+      "guide_type": "legal-authority",
+      "name": "Montana Power of Attorney & Guardianship Kit for Aging Parents",
+      "url": "https://eldercarestartguide.com/us/montana/legal-authority/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Nebraska",
+      "guide_type": "home-care",
+      "name": "Aging in Place in Nebraska: Home Care, Waivers & Support Guide",
+      "url": "https://eldercarestartguide.com/us/nebraska/home-care/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Nebraska",
+      "guide_type": "care-decision",
+      "name": "Choosing Care in Nebraska: Home Care, Assisted Living & Nursing Homes",
+      "url": "https://eldercarestartguide.com/us/nebraska/care-decision/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Nebraska",
+      "guide_type": "hospital-discharge",
+      "name": "Hospital-to-Home in Nebraska: Discharge, Rehab & SNF Transitions",
+      "url": "https://eldercarestartguide.com/us/nebraska/hospital-discharge/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Nebraska",
+      "guide_type": "dementia-care",
+      "name": "Nebraska Dementia & Memory Care Guide: Programs, Costs & Medicaid",
+      "url": "https://eldercarestartguide.com/us/nebraska/dementia-care/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Nebraska",
+      "guide_type": "paying-for-care",
+      "name": "Nebraska Medicaid Long-Term Care & Asset Protection Guide",
+      "url": "https://eldercarestartguide.com/us/nebraska/paying-for-care/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Nebraska",
+      "guide_type": "medicare-navigation",
+      "name": "Nebraska Medicare Savings Programs & Extra Help Guide",
+      "url": "https://eldercarestartguide.com/us/nebraska/medicare-savings/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Nebraska",
+      "guide_type": "legal-authority",
+      "name": "Nebraska Power of Attorney & Guardianship Kit for Aging Parents",
+      "url": "https://eldercarestartguide.com/us/nebraska/legal-authority/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Nevada",
+      "guide_type": "home-care",
+      "name": "Aging in Place in Nevada: Home Care, Waivers & Support Guide",
+      "url": "https://eldercarestartguide.com/us/nevada/home-care/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Nevada",
+      "guide_type": "care-decision",
+      "name": "Choosing Care in Nevada: Home Care, Assisted Living & Nursing Homes",
+      "url": "https://eldercarestartguide.com/us/nevada/care-decision/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Nevada",
+      "guide_type": "hospital-discharge",
+      "name": "Hospital-to-Home in Nevada: Discharge, Rehab & SNF Transitions",
+      "url": "https://eldercarestartguide.com/us/nevada/hospital-discharge/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Nevada",
+      "guide_type": "dementia-care",
+      "name": "Nevada Dementia & Memory Care Guide: Programs, Costs & Medicaid",
+      "url": "https://eldercarestartguide.com/us/nevada/dementia-care/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Nevada",
+      "guide_type": "paying-for-care",
+      "name": "Nevada Medicaid Long-Term Care & Asset Protection Guide",
+      "url": "https://eldercarestartguide.com/us/nevada/paying-for-care/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Nevada",
+      "guide_type": "medicare-navigation",
+      "name": "Nevada Medicare Savings Programs & Extra Help Guide",
+      "url": "https://eldercarestartguide.com/us/nevada/medicare-savings/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Nevada",
+      "guide_type": "legal-authority",
+      "name": "Nevada Power of Attorney & Guardianship Kit for Aging Parents",
+      "url": "https://eldercarestartguide.com/us/nevada/legal-authority/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "New Hampshire",
+      "guide_type": "home-care",
+      "name": "Aging in Place in New Hampshire: Home Care, Waivers & Support Guide",
+      "url": "https://eldercarestartguide.com/us/new-hampshire/home-care/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "New Hampshire",
+      "guide_type": "care-decision",
+      "name": "Choosing Care in New Hampshire: Home Care, Assisted Living & Nursing Homes",
+      "url": "https://eldercarestartguide.com/us/new-hampshire/care-decision/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "New Hampshire",
+      "guide_type": "hospital-discharge",
+      "name": "Hospital-to-Home in New Hampshire: Discharge, Rehab & SNF Transitions",
+      "url": "https://eldercarestartguide.com/us/new-hampshire/hospital-discharge/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "New Hampshire",
+      "guide_type": "dementia-care",
+      "name": "New Hampshire Dementia & Memory Care Guide: Programs, Costs & Medicaid",
+      "url": "https://eldercarestartguide.com/us/new-hampshire/dementia-care/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "New Hampshire",
+      "guide_type": "paying-for-care",
+      "name": "New Hampshire Medicaid Long-Term Care & Asset Protection Guide",
+      "url": "https://eldercarestartguide.com/us/new-hampshire/paying-for-care/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "New Hampshire",
+      "guide_type": "medicare-navigation",
+      "name": "New Hampshire Medicare Savings Programs & Extra Help Guide",
+      "url": "https://eldercarestartguide.com/us/new-hampshire/medicare-savings/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "New Hampshire",
+      "guide_type": "legal-authority",
+      "name": "New Hampshire Power of Attorney & Guardianship Kit for Aging Parents",
+      "url": "https://eldercarestartguide.com/us/new-hampshire/legal-authority/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "New Jersey",
+      "guide_type": "home-care",
+      "name": "Aging in Place in New Jersey: Home Care, Waivers & Support Guide",
+      "url": "https://eldercarestartguide.com/us/new-jersey/home-care/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "New Jersey",
+      "guide_type": "care-decision",
+      "name": "Choosing Care in New Jersey: Home Care, Assisted Living & Nursing Homes",
+      "url": "https://eldercarestartguide.com/us/new-jersey/care-decision/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "New Jersey",
+      "guide_type": "hospital-discharge",
+      "name": "Hospital-to-Home in New Jersey: Discharge, Rehab & SNF Transitions",
+      "url": "https://eldercarestartguide.com/us/new-jersey/hospital-discharge/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "New Jersey",
+      "guide_type": "dementia-care",
+      "name": "New Jersey Dementia & Memory Care Guide: Programs, Costs & Medicaid",
+      "url": "https://eldercarestartguide.com/us/new-jersey/dementia-care/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "New Jersey",
+      "guide_type": "paying-for-care",
+      "name": "New Jersey Medicaid Long-Term Care & Asset Protection Guide",
+      "url": "https://eldercarestartguide.com/us/new-jersey/paying-for-care/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "New Jersey",
+      "guide_type": "medicare-navigation",
+      "name": "New Jersey Medicare Savings Programs, Extra Help & PAAD/Senior Gold Guide",
+      "url": "https://eldercarestartguide.com/us/new-jersey/medicare-savings/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "New Jersey",
+      "guide_type": "legal-authority",
+      "name": "New Jersey Power of Attorney & Guardianship Kit for Aging Parents",
+      "url": "https://eldercarestartguide.com/us/new-jersey/legal-authority/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "New Mexico",
+      "guide_type": "home-care",
+      "name": "Aging in Place in New Mexico: Home Care, Waivers & Support Guide",
+      "url": "https://eldercarestartguide.com/us/new-mexico/home-care/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "New Mexico",
+      "guide_type": "care-decision",
+      "name": "Choosing Care in New Mexico: Home Care, Assisted Living & Nursing Homes",
+      "url": "https://eldercarestartguide.com/us/new-mexico/care-decision/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "New Mexico",
+      "guide_type": "hospital-discharge",
+      "name": "Hospital-to-Home in New Mexico: Discharge, Rehab & SNF Transitions",
+      "url": "https://eldercarestartguide.com/us/new-mexico/hospital-discharge/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "New Mexico",
+      "guide_type": "dementia-care",
+      "name": "New Mexico Dementia & Memory Care Guide: Programs, Costs & Medicaid",
+      "url": "https://eldercarestartguide.com/us/new-mexico/dementia-care/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "New Mexico",
+      "guide_type": "paying-for-care",
+      "name": "New Mexico Medicaid Long-Term Care & Asset Protection Guide",
+      "url": "https://eldercarestartguide.com/us/new-mexico/paying-for-care/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "New Mexico",
+      "guide_type": "medicare-navigation",
+      "name": "New Mexico Medicare Savings Programs & Extra Help Guide",
+      "url": "https://eldercarestartguide.com/us/new-mexico/medicare-savings/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "New Mexico",
+      "guide_type": "legal-authority",
+      "name": "New Mexico Power of Attorney & Guardianship Kit for Aging Parents",
+      "url": "https://eldercarestartguide.com/us/new-mexico/legal-authority/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "New York",
+      "guide_type": "home-care",
+      "name": "Aging in Place in New York: Home Care, Waivers & Support Guide",
+      "url": "https://eldercarestartguide.com/us/new-york/home-care/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "New York",
+      "guide_type": "care-decision",
+      "name": "Choosing Care in New York: Home Care, Assisted Living & Nursing Homes",
+      "url": "https://eldercarestartguide.com/us/new-york/care-decision/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "New York",
+      "guide_type": "hospital-discharge",
+      "name": "Hospital-to-Home in New York: Discharge, Rehab & SNF Transitions",
+      "url": "https://eldercarestartguide.com/us/new-york/hospital-discharge/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "New York",
+      "guide_type": "dementia-care",
+      "name": "New York Dementia & Memory Care Guide: Programs, Costs & Medicaid",
+      "url": "https://eldercarestartguide.com/us/new-york/dementia-care/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "New York",
+      "guide_type": "financial-abuse",
+      "name": "New York Elder Financial Abuse Guide: Adult Protective Services and Next Steps",
+      "url": "https://eldercarestartguide.com/us/new-york/elder-financial-abuse/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "New York",
+      "guide_type": "paying-for-care",
+      "name": "New York Medicaid Long-Term Care & Asset Protection Guide",
+      "url": "https://eldercarestartguide.com/us/new-york/paying-for-care/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "New York",
+      "guide_type": "medicare-navigation",
+      "name": "New York Medicare Savings Programs, Extra Help & EPIC Guide",
+      "url": "https://eldercarestartguide.com/us/new-york/medicare-savings/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "New York",
+      "guide_type": "legal-authority",
+      "name": "New York Power of Attorney & Guardianship Kit for Aging Parents",
+      "url": "https://eldercarestartguide.com/us/new-york/legal-authority/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "North Carolina",
+      "guide_type": "home-care",
+      "name": "Aging in Place in North Carolina: Home Care, Waivers & Support Guide",
+      "url": "https://eldercarestartguide.com/us/north-carolina/home-care/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "North Carolina",
+      "guide_type": "care-decision",
+      "name": "Choosing Care in North Carolina: Home Care, Assisted Living & Nursing Homes",
+      "url": "https://eldercarestartguide.com/us/north-carolina/care-decision/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "North Carolina",
+      "guide_type": "hospital-discharge",
+      "name": "Hospital-to-Home in North Carolina: Discharge, Rehab & SNF Transitions",
+      "url": "https://eldercarestartguide.com/us/north-carolina/hospital-discharge/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "North Carolina",
+      "guide_type": "dementia-care",
+      "name": "North Carolina Dementia & Memory Care Guide: Programs, Costs & Medicaid",
+      "url": "https://eldercarestartguide.com/us/north-carolina/dementia-care/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "North Carolina",
+      "guide_type": "financial-abuse",
+      "name": "North Carolina Elder Financial Abuse Guide: Adult Protective Services and Next Steps",
+      "url": "https://eldercarestartguide.com/us/north-carolina/elder-financial-abuse/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "North Carolina",
+      "guide_type": "paying-for-care",
+      "name": "North Carolina Medicaid Long-Term Care & Asset Protection Guide",
+      "url": "https://eldercarestartguide.com/us/north-carolina/paying-for-care/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "North Carolina",
+      "guide_type": "medicare-navigation",
+      "name": "North Carolina Medicare Savings Programs & Extra Help Guide",
+      "url": "https://eldercarestartguide.com/us/north-carolina/medicare-savings/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "North Carolina",
+      "guide_type": "legal-authority",
+      "name": "North Carolina Power of Attorney & Guardianship Kit for Aging Parents",
+      "url": "https://eldercarestartguide.com/us/north-carolina/legal-authority/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "North Dakota",
+      "guide_type": "home-care",
+      "name": "Aging in Place in North Dakota: Home Care, Waivers & Support Guide",
+      "url": "https://eldercarestartguide.com/us/north-dakota/home-care/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "North Dakota",
+      "guide_type": "care-decision",
+      "name": "Choosing Care in North Dakota: Home Care, Assisted Living & Nursing Homes",
+      "url": "https://eldercarestartguide.com/us/north-dakota/care-decision/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "North Dakota",
+      "guide_type": "hospital-discharge",
+      "name": "Hospital-to-Home in North Dakota: Discharge, Rehab & SNF Transitions",
+      "url": "https://eldercarestartguide.com/us/north-dakota/hospital-discharge/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "North Dakota",
+      "guide_type": "dementia-care",
+      "name": "North Dakota Dementia & Memory Care Guide: Programs, Costs & Medicaid",
+      "url": "https://eldercarestartguide.com/us/north-dakota/dementia-care/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "North Dakota",
+      "guide_type": "paying-for-care",
+      "name": "North Dakota Medicaid Long-Term Care & Asset Protection Guide",
+      "url": "https://eldercarestartguide.com/us/north-dakota/paying-for-care/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "North Dakota",
+      "guide_type": "medicare-navigation",
+      "name": "North Dakota Medicare Savings Programs & Extra Help Guide",
+      "url": "https://eldercarestartguide.com/us/north-dakota/medicare-savings/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "North Dakota",
+      "guide_type": "legal-authority",
+      "name": "North Dakota Power of Attorney & Guardianship Kit for Aging Parents",
+      "url": "https://eldercarestartguide.com/us/north-dakota/legal-authority/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Ohio",
+      "guide_type": "home-care",
+      "name": "Aging in Place in Ohio: Home Care, Waivers & Support Guide",
+      "url": "https://eldercarestartguide.com/us/ohio/home-care/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Ohio",
+      "guide_type": "care-decision",
+      "name": "Choosing Care in Ohio: Home Care, Assisted Living & Nursing Homes",
+      "url": "https://eldercarestartguide.com/us/ohio/care-decision/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Ohio",
+      "guide_type": "hospital-discharge",
+      "name": "Hospital-to-Home in Ohio: Discharge, Rehab & SNF Transitions",
+      "url": "https://eldercarestartguide.com/us/ohio/hospital-discharge/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Ohio",
+      "guide_type": "dementia-care",
+      "name": "Ohio Dementia & Memory Care Guide: Programs, Costs & Medicaid",
+      "url": "https://eldercarestartguide.com/us/ohio/dementia-care/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Ohio",
+      "guide_type": "financial-abuse",
+      "name": "Ohio Elder Financial Abuse Guide: Adult Protective Services and Next Steps",
+      "url": "https://eldercarestartguide.com/us/ohio/elder-financial-abuse/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Ohio",
+      "guide_type": "paying-for-care",
+      "name": "Ohio Medicaid Long-Term Care & Asset Protection Guide",
+      "url": "https://eldercarestartguide.com/us/ohio/paying-for-care/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Ohio",
+      "guide_type": "medicare-navigation",
+      "name": "Ohio Medicare Savings Programs & Extra Help Guide",
+      "url": "https://eldercarestartguide.com/us/ohio/medicare-savings/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Ohio",
+      "guide_type": "legal-authority",
+      "name": "Ohio Power of Attorney & Guardianship Kit for Aging Parents",
+      "url": "https://eldercarestartguide.com/us/ohio/legal-authority/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Oklahoma",
+      "guide_type": "home-care",
+      "name": "Aging in Place in Oklahoma: Home Care, Waivers & Support Guide",
+      "url": "https://eldercarestartguide.com/us/oklahoma/home-care/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Oklahoma",
+      "guide_type": "care-decision",
+      "name": "Choosing Care in Oklahoma: Home Care, Assisted Living & Nursing Homes",
+      "url": "https://eldercarestartguide.com/us/oklahoma/care-decision/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Oklahoma",
+      "guide_type": "hospital-discharge",
+      "name": "Hospital-to-Home in Oklahoma: Discharge, Rehab & SNF Transitions",
+      "url": "https://eldercarestartguide.com/us/oklahoma/hospital-discharge/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Oklahoma",
+      "guide_type": "dementia-care",
+      "name": "Oklahoma Dementia & Memory Care Guide: Programs, Costs & Medicaid",
+      "url": "https://eldercarestartguide.com/us/oklahoma/dementia-care/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Oklahoma",
+      "guide_type": "financial-abuse",
+      "name": "Oklahoma Elder Financial Abuse Guide: Adult Protective Services and Next Steps",
+      "url": "https://eldercarestartguide.com/us/oklahoma/elder-financial-abuse/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Oklahoma",
+      "guide_type": "paying-for-care",
+      "name": "Oklahoma Medicaid Long-Term Care & Asset Protection Guide",
+      "url": "https://eldercarestartguide.com/us/oklahoma/paying-for-care/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Oklahoma",
+      "guide_type": "medicare-navigation",
+      "name": "Oklahoma Medicare Savings Programs & Extra Help Guide",
+      "url": "https://eldercarestartguide.com/us/oklahoma/medicare-savings/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Oklahoma",
+      "guide_type": "legal-authority",
+      "name": "Oklahoma Power of Attorney & Guardianship Kit for Aging Parents",
+      "url": "https://eldercarestartguide.com/us/oklahoma/legal-authority/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Oregon",
+      "guide_type": "home-care",
+      "name": "Aging in Place in Oregon: Home Care, Waivers & Support Guide",
+      "url": "https://eldercarestartguide.com/us/oregon/home-care/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Oregon",
+      "guide_type": "care-decision",
+      "name": "Choosing Care in Oregon: Home Care, Assisted Living & Nursing Homes",
+      "url": "https://eldercarestartguide.com/us/oregon/care-decision/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Oregon",
+      "guide_type": "hospital-discharge",
+      "name": "Hospital-to-Home in Oregon: Discharge, Rehab & SNF Transitions",
+      "url": "https://eldercarestartguide.com/us/oregon/hospital-discharge/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Oregon",
+      "guide_type": "dementia-care",
+      "name": "Oregon Dementia & Memory Care Guide: Programs, Costs & Medicaid",
+      "url": "https://eldercarestartguide.com/us/oregon/dementia-care/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Oregon",
+      "guide_type": "financial-abuse",
+      "name": "Oregon Elder Financial Abuse Guide: Adult Protective Services and Next Steps",
+      "url": "https://eldercarestartguide.com/us/oregon/elder-financial-abuse/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Oregon",
+      "guide_type": "paying-for-care",
+      "name": "Oregon Medicaid Long-Term Care & Asset Protection Guide",
+      "url": "https://eldercarestartguide.com/us/oregon/paying-for-care/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Oregon",
+      "guide_type": "medicare-navigation",
+      "name": "Oregon Medicare Savings Programs & Extra Help Guide",
+      "url": "https://eldercarestartguide.com/us/oregon/medicare-savings/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Oregon",
+      "guide_type": "legal-authority",
+      "name": "Oregon Power of Attorney & Guardianship Kit for Aging Parents",
+      "url": "https://eldercarestartguide.com/us/oregon/legal-authority/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Pennsylvania",
+      "guide_type": "home-care",
+      "name": "Aging in Place in Pennsylvania: Home Care, Waivers & Support Guide",
+      "url": "https://eldercarestartguide.com/us/pennsylvania/home-care/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Pennsylvania",
+      "guide_type": "care-decision",
+      "name": "Choosing Care in Pennsylvania: Home Care, Assisted Living & Nursing Homes",
+      "url": "https://eldercarestartguide.com/us/pennsylvania/care-decision/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Pennsylvania",
+      "guide_type": "hospital-discharge",
+      "name": "Hospital-to-Home in Pennsylvania: Discharge, Rehab & SNF Transitions",
+      "url": "https://eldercarestartguide.com/us/pennsylvania/hospital-discharge/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Pennsylvania",
+      "guide_type": "dementia-care",
+      "name": "Pennsylvania Dementia & Memory Care Guide: Programs, Costs & Medicaid",
+      "url": "https://eldercarestartguide.com/us/pennsylvania/dementia-care/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Pennsylvania",
+      "guide_type": "financial-abuse",
+      "name": "Pennsylvania Elder Financial Abuse Guide: Adult Protective Services and Next Steps",
+      "url": "https://eldercarestartguide.com/us/pennsylvania/elder-financial-abuse/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Pennsylvania",
+      "guide_type": "paying-for-care",
+      "name": "Pennsylvania Medicaid Long-Term Care & Asset Protection Guide",
+      "url": "https://eldercarestartguide.com/us/pennsylvania/paying-for-care/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Pennsylvania",
+      "guide_type": "medicare-navigation",
+      "name": "Pennsylvania Medicare Savings Programs, Extra Help & PACE/PACENET Guide",
+      "url": "https://eldercarestartguide.com/us/pennsylvania/medicare-savings/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Pennsylvania",
+      "guide_type": "legal-authority",
+      "name": "Pennsylvania Power of Attorney & Guardianship Kit for Aging Parents",
+      "url": "https://eldercarestartguide.com/us/pennsylvania/legal-authority/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Rhode Island",
+      "guide_type": "home-care",
+      "name": "Aging in Place in Rhode Island: Home Care, Waivers & Support Guide",
+      "url": "https://eldercarestartguide.com/us/rhode-island/home-care/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Rhode Island",
+      "guide_type": "care-decision",
+      "name": "Choosing Care in Rhode Island: Home Care, Assisted Living & Nursing Homes",
+      "url": "https://eldercarestartguide.com/us/rhode-island/care-decision/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Rhode Island",
+      "guide_type": "hospital-discharge",
+      "name": "Hospital-to-Home in Rhode Island: Discharge, Rehab & SNF Transitions",
+      "url": "https://eldercarestartguide.com/us/rhode-island/hospital-discharge/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Rhode Island",
+      "guide_type": "dementia-care",
+      "name": "Rhode Island Dementia & Memory Care Guide: Programs, Costs & Medicaid",
+      "url": "https://eldercarestartguide.com/us/rhode-island/dementia-care/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Rhode Island",
+      "guide_type": "paying-for-care",
+      "name": "Rhode Island Medicaid Long-Term Care & Asset Protection Guide",
+      "url": "https://eldercarestartguide.com/us/rhode-island/paying-for-care/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Rhode Island",
+      "guide_type": "medicare-navigation",
+      "name": "Rhode Island Medicare Savings Programs, Extra Help & RIPAE Guide",
+      "url": "https://eldercarestartguide.com/us/rhode-island/medicare-savings/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Rhode Island",
+      "guide_type": "legal-authority",
+      "name": "Rhode Island Power of Attorney & Guardianship Kit for Aging Parents",
+      "url": "https://eldercarestartguide.com/us/rhode-island/legal-authority/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "South Carolina",
+      "guide_type": "home-care",
+      "name": "Aging in Place in South Carolina: Home Care, Waivers & Support Guide",
+      "url": "https://eldercarestartguide.com/us/south-carolina/home-care/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "South Carolina",
+      "guide_type": "care-decision",
+      "name": "Choosing Care in South Carolina: Home Care, Assisted Living & Nursing Homes",
+      "url": "https://eldercarestartguide.com/us/south-carolina/care-decision/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "South Carolina",
+      "guide_type": "hospital-discharge",
+      "name": "Hospital-to-Home in South Carolina: Discharge, Rehab & SNF Transitions",
+      "url": "https://eldercarestartguide.com/us/south-carolina/hospital-discharge/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "South Carolina",
+      "guide_type": "dementia-care",
+      "name": "South Carolina Dementia & Memory Care Guide: Programs, Costs & Medicaid",
+      "url": "https://eldercarestartguide.com/us/south-carolina/dementia-care/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "South Carolina",
+      "guide_type": "paying-for-care",
+      "name": "South Carolina Medicaid Long-Term Care & Asset Protection Guide",
+      "url": "https://eldercarestartguide.com/us/south-carolina/paying-for-care/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "South Carolina",
+      "guide_type": "medicare-navigation",
+      "name": "South Carolina Medicare Savings Programs & Extra Help Guide",
+      "url": "https://eldercarestartguide.com/us/south-carolina/medicare-savings/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "South Carolina",
+      "guide_type": "legal-authority",
+      "name": "South Carolina Power of Attorney & Guardianship Kit for Aging Parents",
+      "url": "https://eldercarestartguide.com/us/south-carolina/legal-authority/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "South Dakota",
+      "guide_type": "home-care",
+      "name": "Aging in Place in South Dakota: Home Care, Waivers & Support Guide",
+      "url": "https://eldercarestartguide.com/us/south-dakota/home-care/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "South Dakota",
+      "guide_type": "care-decision",
+      "name": "Choosing Care in South Dakota: Home Care, Assisted Living & Nursing Homes",
+      "url": "https://eldercarestartguide.com/us/south-dakota/care-decision/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "South Dakota",
+      "guide_type": "hospital-discharge",
+      "name": "Hospital-to-Home in South Dakota: Discharge, Rehab & SNF Transitions",
+      "url": "https://eldercarestartguide.com/us/south-dakota/hospital-discharge/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "South Dakota",
+      "guide_type": "dementia-care",
+      "name": "South Dakota Dementia & Memory Care Guide: Programs, Costs & Medicaid",
+      "url": "https://eldercarestartguide.com/us/south-dakota/dementia-care/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "South Dakota",
+      "guide_type": "paying-for-care",
+      "name": "South Dakota Medicaid Long-Term Care & Asset Protection Guide",
+      "url": "https://eldercarestartguide.com/us/south-dakota/paying-for-care/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "South Dakota",
+      "guide_type": "medicare-navigation",
+      "name": "South Dakota Medicare Savings Programs & Extra Help Guide",
+      "url": "https://eldercarestartguide.com/us/south-dakota/medicare-savings/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "South Dakota",
+      "guide_type": "legal-authority",
+      "name": "South Dakota Power of Attorney & Guardianship Kit for Aging Parents",
+      "url": "https://eldercarestartguide.com/us/south-dakota/legal-authority/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Tennessee",
+      "guide_type": "home-care",
+      "name": "Aging in Place in Tennessee: Home Care, Waivers & Support Guide",
+      "url": "https://eldercarestartguide.com/us/tennessee/home-care/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Tennessee",
+      "guide_type": "care-decision",
+      "name": "Choosing Care in Tennessee: Home Care, Assisted Living & Nursing Homes",
+      "url": "https://eldercarestartguide.com/us/tennessee/care-decision/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Tennessee",
+      "guide_type": "hospital-discharge",
+      "name": "Hospital-to-Home in Tennessee: Discharge, Rehab & SNF Transitions",
+      "url": "https://eldercarestartguide.com/us/tennessee/hospital-discharge/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Tennessee",
+      "guide_type": "dementia-care",
+      "name": "Tennessee Dementia & Memory Care Guide: Programs, Costs & Medicaid",
+      "url": "https://eldercarestartguide.com/us/tennessee/dementia-care/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Tennessee",
+      "guide_type": "paying-for-care",
+      "name": "Tennessee Medicaid Long-Term Care & Asset Protection Guide",
+      "url": "https://eldercarestartguide.com/us/tennessee/paying-for-care/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Tennessee",
+      "guide_type": "medicare-navigation",
+      "name": "Tennessee Medicare Savings Programs & Extra Help Guide",
+      "url": "https://eldercarestartguide.com/us/tennessee/medicare-savings/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Tennessee",
+      "guide_type": "legal-authority",
+      "name": "Tennessee Power of Attorney & Guardianship Kit for Aging Parents",
+      "url": "https://eldercarestartguide.com/us/tennessee/legal-authority/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Texas",
+      "guide_type": "home-care",
+      "name": "Aging in Place in Texas: Home Care, Waivers & Support Guide",
+      "url": "https://eldercarestartguide.com/us/texas/home-care/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Texas",
+      "guide_type": "care-decision",
+      "name": "Choosing Care in Texas: Home Care, Assisted Living & Nursing Homes",
+      "url": "https://eldercarestartguide.com/us/texas/care-decision/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Texas",
+      "guide_type": "hospital-discharge",
+      "name": "Hospital-to-Home in Texas: Discharge, Rehab & SNF Transitions",
+      "url": "https://eldercarestartguide.com/us/texas/hospital-discharge/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Texas",
+      "guide_type": "dementia-care",
+      "name": "Texas Dementia & Memory Care Guide: Programs, Costs & Medicaid",
+      "url": "https://eldercarestartguide.com/us/texas/dementia-care/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Texas",
+      "guide_type": "financial-abuse",
+      "name": "Texas Elder Financial Abuse Guide: Adult Protective Services and Next Steps",
+      "url": "https://eldercarestartguide.com/us/texas/elder-financial-abuse/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Texas",
+      "guide_type": "paying-for-care",
+      "name": "Texas Medicaid Long-Term Care & Asset Protection Guide",
+      "url": "https://eldercarestartguide.com/us/texas/paying-for-care/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Texas",
+      "guide_type": "medicare-navigation",
+      "name": "Texas Medicare Savings Programs & Extra Help Guide",
+      "url": "https://eldercarestartguide.com/us/texas/medicare-savings/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Texas",
+      "guide_type": "legal-authority",
+      "name": "Texas Power of Attorney & Guardianship Kit for Aging Parents",
+      "url": "https://eldercarestartguide.com/us/texas/legal-authority/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "United States",
+      "guide_type": "medicare-navigation",
+      "name": "A Caregiver's Guide to Managing a Parent's Medicare",
+      "url": "https://eldercarestartguide.com/us/medicare/caregiver-handbook/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "United States",
+      "guide_type": "benefit-notices",
+      "name": "Asking for an Overpayment Waiver: Form SSA-632 Step by Step",
+      "url": "https://eldercarestartguide.com/us/social-security/overpayment-waiver/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "United States",
+      "guide_type": "benefit-notices",
+      "name": "Becoming a Parent's Representative Payee: Form SSA-11 and the First Year",
+      "url": "https://eldercarestartguide.com/us/social-security/representative-payee/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "United States",
+      "guide_type": "benefit-notices",
+      "name": "Benefits Suspended or Stopped: Reasons, Notices and Getting Payments Restarted",
+      "url": "https://eldercarestartguide.com/us/social-security/benefits-suspended/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "United States",
+      "guide_type": "medicare-navigation",
+      "name": "Challenging a Part D Late-Enrollment Penalty: The Reconsideration Request Step by Step",
+      "url": "https://eldercarestartguide.com/us/medicare/part-d-penalty-reconsideration/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "United States",
+      "guide_type": "benefit-notices",
+      "name": "Changing or Reporting a Representative Payee: Misuse, Disputes and Getting Money Back",
+      "url": "https://eldercarestartguide.com/us/social-security/payee-change-misuse/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "United States",
+      "guide_type": "benefit-notices",
+      "name": "Dealing With the Benefits Office for a Parent: Consent, Appointed Representatives and Payees",
+      "url": "https://eldercarestartguide.com/us/social-security/acting-for-a-parent/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "United States",
+      "guide_type": "benefit-notices",
+      "name": "Disputing an Overpayment Amount: Reconsideration with Form SSA-561",
+      "url": "https://eldercarestartguide.com/us/social-security/overpayment-reconsideration/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "United States",
+      "guide_type": "medicare-navigation",
+      "name": "Dual Eligible: Coordinating Medicare and Medicaid",
+      "url": "https://eldercarestartguide.com/us/medicare/dual-eligible-medicare-medicaid/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "United States",
+      "guide_type": "medicare-navigation",
+      "name": "Fixing a Part B Enrollment Mistake: Equitable Relief and Exceptional-Condition Special Enrollment",
+      "url": "https://eldercarestartguide.com/us/medicare/enrollment-equitable-relief/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "United States",
+      "guide_type": "medicare-navigation",
+      "name": "IRMAA Reconsideration Denied? Wrong Tax Data, Hearings and Further Appeals",
+      "url": "https://eldercarestartguide.com/us/medicare/irmaa-reconsideration-hearing/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "United States",
+      "guide_type": "benefit-notices",
+      "name": "Lowering Overpayment Withholding: Repayment Plans and Form SSA-634",
+      "url": "https://eldercarestartguide.com/us/social-security/overpayment-repayment-plan/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "United States",
+      "guide_type": "medicare-navigation",
+      "name": "Lowering an IRMAA Surcharge After Retirement or a Loss of Income: Form SSA-44",
+      "url": "https://eldercarestartguide.com/us/medicare/irmaa-life-changing-event/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "United States",
+      "guide_type": "medicare-navigation",
+      "name": "Medicare Appeals and the Observation Status Trap",
+      "url": "https://eldercarestartguide.com/us/medicare/appeals-observation-status/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "United States",
+      "guide_type": "medicare-navigation",
+      "name": "Medicare Enrollment Guide: When and How to Sign Up",
+      "url": "https://eldercarestartguide.com/us/medicare/enrollment/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "United States",
+      "guide_type": "medicare-navigation",
+      "name": "Medicare Late-Enrollment Penalties and Special Enrollment",
+      "url": "https://eldercarestartguide.com/us/medicare/late-penalties-special-enrollment/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "United States",
+      "guide_type": "medicare-navigation",
+      "name": "Medicare Part D: How to Choose a Drug Plan",
+      "url": "https://eldercarestartguide.com/us/medicare/part-d-drug-plans/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "United States",
+      "guide_type": "medicare-navigation",
+      "name": "Medicare Savings Programs and Extra Help: Lowering Your Costs",
+      "url": "https://eldercarestartguide.com/us/medicare/savings-programs/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "United States",
+      "guide_type": "medicare-navigation",
+      "name": "Medicare and Long-Term Care: What It Does and Doesn't Cover",
+      "url": "https://eldercarestartguide.com/us/medicare/long-term-care-coverage/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "United States",
+      "guide_type": "medicare-navigation",
+      "name": "Medigap vs Medicare Advantage: Choosing Your Coverage",
+      "url": "https://eldercarestartguide.com/us/medicare/medigap-vs-advantage/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "United States",
+      "guide_type": "benefit-notices",
+      "name": "Overpayment Hearings: Appealing a Denied Waiver or Reconsideration to a Judge",
+      "url": "https://eldercarestartguide.com/us/social-security/overpayment-hearing/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "United States",
+      "guide_type": "benefit-notices",
+      "name": "Retirement Benefit Overpayment Notices: What to Do in the First 30 Days",
+      "url": "https://eldercarestartguide.com/us/social-security/overpayment-notice/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "United States",
+      "guide_type": "benefit-notices",
+      "name": "Retirement Benefits Abroad: Questionnaires, Suspensions and Payment Rules",
+      "url": "https://eldercarestartguide.com/us/social-security/benefits-abroad/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "United States",
+      "guide_type": "benefit-notices",
+      "name": "SSI Overpayments for Older Adults: The Resource Limit, Waivers and Repayment",
+      "url": "https://eldercarestartguide.com/us/social-security/ssi-overpayment/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "United States",
+      "guide_type": "benefit-notices",
+      "name": "SSI Redetermination for an Older Parent: Forms, Bank Checks and Keeping the Benefit",
+      "url": "https://eldercarestartguide.com/us/social-security/ssi-redetermination/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "United States",
+      "guide_type": "benefit-notices",
+      "name": "SSI and a Nursing Home Stay: The Reduced Benefit, the Three-Month Rule and Personal Needs",
+      "url": "https://eldercarestartguide.com/us/social-security/ssi-nursing-home/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "United States",
+      "guide_type": "medicare-navigation",
+      "name": "The Medicare Home Health and Skilled Nursing Benefit",
+      "url": "https://eldercarestartguide.com/us/medicare/home-health-benefit/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "United States",
+      "guide_type": "benefit-notices",
+      "name": "The Representative Payee Annual Accounting: Form SSA-623, Records and Reviews",
+      "url": "https://eldercarestartguide.com/us/social-security/payee-annual-accounting/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "United States",
+      "guide_type": "financial-abuse",
+      "name": "When Adult Protective Services Closes the Case: Next Steps After Elder Financial Abuse",
+      "url": "https://eldercarestartguide.com/us/elder-financial-abuse/when-aps-closes-the-case/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "United States",
+      "guide_type": "benefit-notices",
+      "name": "Working Before Full Retirement Age: The Earnings Test and Withheld Benefits",
+      "url": "https://eldercarestartguide.com/us/social-security/earnings-test/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Utah",
+      "guide_type": "home-care",
+      "name": "Aging in Place in Utah: Home Care, Waivers & Support Guide",
+      "url": "https://eldercarestartguide.com/us/utah/home-care/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Utah",
+      "guide_type": "care-decision",
+      "name": "Choosing Care in Utah: Home Care, Assisted Living & Nursing Homes",
+      "url": "https://eldercarestartguide.com/us/utah/care-decision/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Utah",
+      "guide_type": "hospital-discharge",
+      "name": "Hospital-to-Home in Utah: Discharge, Rehab & SNF Transitions",
+      "url": "https://eldercarestartguide.com/us/utah/hospital-discharge/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Utah",
+      "guide_type": "dementia-care",
+      "name": "Utah Dementia & Memory Care Guide: Programs, Costs & Medicaid",
+      "url": "https://eldercarestartguide.com/us/utah/dementia-care/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Utah",
+      "guide_type": "paying-for-care",
+      "name": "Utah Medicaid Long-Term Care & Asset Protection Guide",
+      "url": "https://eldercarestartguide.com/us/utah/paying-for-care/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Utah",
+      "guide_type": "medicare-navigation",
+      "name": "Utah Medicare Savings Programs & Extra Help Guide",
+      "url": "https://eldercarestartguide.com/us/utah/medicare-savings/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Utah",
+      "guide_type": "legal-authority",
+      "name": "Utah Power of Attorney & Guardianship Kit for Aging Parents",
+      "url": "https://eldercarestartguide.com/us/utah/legal-authority/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Vermont",
+      "guide_type": "home-care",
+      "name": "Aging in Place in Vermont: Home Care, Waivers & Support Guide",
+      "url": "https://eldercarestartguide.com/us/vermont/home-care/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Vermont",
+      "guide_type": "care-decision",
+      "name": "Choosing Care in Vermont: Home Care, Assisted Living & Nursing Homes",
+      "url": "https://eldercarestartguide.com/us/vermont/care-decision/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Vermont",
+      "guide_type": "hospital-discharge",
+      "name": "Hospital-to-Home in Vermont: Discharge, Rehab & SNF Transitions",
+      "url": "https://eldercarestartguide.com/us/vermont/hospital-discharge/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Vermont",
+      "guide_type": "dementia-care",
+      "name": "Vermont Dementia & Memory Care Guide: Programs, Costs & Medicaid",
+      "url": "https://eldercarestartguide.com/us/vermont/dementia-care/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Vermont",
+      "guide_type": "paying-for-care",
+      "name": "Vermont Medicaid Long-Term Care & Asset Protection Guide",
+      "url": "https://eldercarestartguide.com/us/vermont/paying-for-care/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Vermont",
+      "guide_type": "medicare-navigation",
+      "name": "Vermont Medicare Savings Programs, Extra Help & VPharm Guide",
+      "url": "https://eldercarestartguide.com/us/vermont/medicare-savings/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Vermont",
+      "guide_type": "legal-authority",
+      "name": "Vermont Power of Attorney & Guardianship Kit for Aging Parents",
+      "url": "https://eldercarestartguide.com/us/vermont/legal-authority/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Virginia",
+      "guide_type": "home-care",
+      "name": "Aging in Place in Virginia: Home Care, Waivers & Support Guide",
+      "url": "https://eldercarestartguide.com/us/virginia/home-care/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Virginia",
+      "guide_type": "care-decision",
+      "name": "Choosing Care in Virginia: Home Care, Assisted Living & Nursing Homes",
+      "url": "https://eldercarestartguide.com/us/virginia/care-decision/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Virginia",
+      "guide_type": "hospital-discharge",
+      "name": "Hospital-to-Home in Virginia: Discharge, Rehab & SNF Transitions",
+      "url": "https://eldercarestartguide.com/us/virginia/hospital-discharge/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Virginia",
+      "guide_type": "dementia-care",
+      "name": "Virginia Dementia & Memory Care Guide: Programs, Costs & Medicaid",
+      "url": "https://eldercarestartguide.com/us/virginia/dementia-care/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Virginia",
+      "guide_type": "financial-abuse",
+      "name": "Virginia Elder Financial Abuse Guide: Adult Protective Services and Next Steps",
+      "url": "https://eldercarestartguide.com/us/virginia/elder-financial-abuse/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Virginia",
+      "guide_type": "paying-for-care",
+      "name": "Virginia Medicaid Long-Term Care & Asset Protection Guide",
+      "url": "https://eldercarestartguide.com/us/virginia/paying-for-care/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Virginia",
+      "guide_type": "medicare-navigation",
+      "name": "Virginia Medicare Savings Programs & Extra Help Guide",
+      "url": "https://eldercarestartguide.com/us/virginia/medicare-savings/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Virginia",
+      "guide_type": "legal-authority",
+      "name": "Virginia Power of Attorney & Guardianship Kit for Aging Parents",
+      "url": "https://eldercarestartguide.com/us/virginia/legal-authority/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Washington",
+      "guide_type": "home-care",
+      "name": "Aging in Place in Washington: Home Care, Waivers & Support Guide",
+      "url": "https://eldercarestartguide.com/us/washington/home-care/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Washington",
+      "guide_type": "care-decision",
+      "name": "Choosing Care in Washington: Home Care, Assisted Living & Nursing Homes",
+      "url": "https://eldercarestartguide.com/us/washington/care-decision/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Washington",
+      "guide_type": "hospital-discharge",
+      "name": "Hospital-to-Home in Washington: Discharge, Rehab & SNF Transitions",
+      "url": "https://eldercarestartguide.com/us/washington/hospital-discharge/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Washington",
+      "guide_type": "dementia-care",
+      "name": "Washington Dementia & Memory Care Guide: Programs, Costs & Medicaid",
+      "url": "https://eldercarestartguide.com/us/washington/dementia-care/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Washington",
+      "guide_type": "financial-abuse",
+      "name": "Washington Elder Financial Abuse Guide: Adult Protective Services and Next Steps",
+      "url": "https://eldercarestartguide.com/us/washington/elder-financial-abuse/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Washington",
+      "guide_type": "paying-for-care",
+      "name": "Washington Medicaid Long-Term Care & Asset Protection Guide",
+      "url": "https://eldercarestartguide.com/us/washington/paying-for-care/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Washington",
+      "guide_type": "medicare-navigation",
+      "name": "Washington Medicare Savings Programs & Extra Help Guide",
+      "url": "https://eldercarestartguide.com/us/washington/medicare-savings/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Washington",
+      "guide_type": "legal-authority",
+      "name": "Washington Power of Attorney & Guardianship Kit for Aging Parents",
+      "url": "https://eldercarestartguide.com/us/washington/legal-authority/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "West Virginia",
+      "guide_type": "home-care",
+      "name": "Aging in Place in West Virginia: Home Care, Waivers & Support Guide",
+      "url": "https://eldercarestartguide.com/us/west-virginia/home-care/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "West Virginia",
+      "guide_type": "care-decision",
+      "name": "Choosing Care in West Virginia: Home Care, Assisted Living & Nursing Homes",
+      "url": "https://eldercarestartguide.com/us/west-virginia/care-decision/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "West Virginia",
+      "guide_type": "hospital-discharge",
+      "name": "Hospital-to-Home in West Virginia: Discharge, Rehab & SNF Transitions",
+      "url": "https://eldercarestartguide.com/us/west-virginia/hospital-discharge/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "West Virginia",
+      "guide_type": "dementia-care",
+      "name": "West Virginia Dementia & Memory Care Guide: Programs, Costs & Medicaid",
+      "url": "https://eldercarestartguide.com/us/west-virginia/dementia-care/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "West Virginia",
+      "guide_type": "paying-for-care",
+      "name": "West Virginia Medicaid Long-Term Care & Asset Protection Guide",
+      "url": "https://eldercarestartguide.com/us/west-virginia/paying-for-care/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "West Virginia",
+      "guide_type": "medicare-navigation",
+      "name": "West Virginia Medicare Savings Programs & Extra Help Guide",
+      "url": "https://eldercarestartguide.com/us/west-virginia/medicare-savings/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "West Virginia",
+      "guide_type": "legal-authority",
+      "name": "West Virginia Power of Attorney & Guardianship Kit for Aging Parents",
+      "url": "https://eldercarestartguide.com/us/west-virginia/legal-authority/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Wisconsin",
+      "guide_type": "home-care",
+      "name": "Aging in Place in Wisconsin: Home Care, Waivers & Support Guide",
+      "url": "https://eldercarestartguide.com/us/wisconsin/home-care/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Wisconsin",
+      "guide_type": "care-decision",
+      "name": "Choosing Care in Wisconsin: Home Care, Assisted Living & Nursing Homes",
+      "url": "https://eldercarestartguide.com/us/wisconsin/care-decision/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Wisconsin",
+      "guide_type": "hospital-discharge",
+      "name": "Hospital-to-Home in Wisconsin: Discharge, Rehab & SNF Transitions",
+      "url": "https://eldercarestartguide.com/us/wisconsin/hospital-discharge/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Wisconsin",
+      "guide_type": "dementia-care",
+      "name": "Wisconsin Dementia & Memory Care Guide: Programs, Costs & Medicaid",
+      "url": "https://eldercarestartguide.com/us/wisconsin/dementia-care/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Wisconsin",
+      "guide_type": "paying-for-care",
+      "name": "Wisconsin Medicaid Long-Term Care & Asset Protection Guide",
+      "url": "https://eldercarestartguide.com/us/wisconsin/paying-for-care/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Wisconsin",
+      "guide_type": "medicare-navigation",
+      "name": "Wisconsin Medicare Savings Programs, Extra Help & SeniorCare Guide",
+      "url": "https://eldercarestartguide.com/us/wisconsin/medicare-savings/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Wisconsin",
+      "guide_type": "legal-authority",
+      "name": "Wisconsin Power of Attorney & Guardianship Kit for Aging Parents",
+      "url": "https://eldercarestartguide.com/us/wisconsin/legal-authority/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Wyoming",
+      "guide_type": "home-care",
+      "name": "Aging in Place in Wyoming: Home Care, Waivers & Support Guide",
+      "url": "https://eldercarestartguide.com/us/wyoming/home-care/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Wyoming",
+      "guide_type": "care-decision",
+      "name": "Choosing Care in Wyoming: Home Care, Assisted Living & Nursing Homes",
+      "url": "https://eldercarestartguide.com/us/wyoming/care-decision/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Wyoming",
+      "guide_type": "hospital-discharge",
+      "name": "Hospital-to-Home in Wyoming: Discharge, Rehab & SNF Transitions",
+      "url": "https://eldercarestartguide.com/us/wyoming/hospital-discharge/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Wyoming",
+      "guide_type": "dementia-care",
+      "name": "Wyoming Dementia & Memory Care Guide: Programs, Costs & Medicaid",
+      "url": "https://eldercarestartguide.com/us/wyoming/dementia-care/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Wyoming",
+      "guide_type": "paying-for-care",
+      "name": "Wyoming Medicaid Long-Term Care & Asset Protection Guide",
+      "url": "https://eldercarestartguide.com/us/wyoming/paying-for-care/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Wyoming",
+      "guide_type": "medicare-navigation",
+      "name": "Wyoming Medicare Savings Programs & Extra Help Guide",
+      "url": "https://eldercarestartguide.com/us/wyoming/medicare-savings/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Wyoming",
+      "guide_type": "legal-authority",
+      "name": "Wyoming Power of Attorney & Guardianship Kit for Aging Parents",
+      "url": "https://eldercarestartguide.com/us/wyoming/legal-authority/"
+    }
+  ]
+}

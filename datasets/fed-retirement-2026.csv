@@ -1,0 +1,56 @@
+country,jurisdiction,guide_type,name,url
+ALL,Universal,fed-toolkit,"Taxes on Federal Retirement: FERS, TSP, Social Security & State Taxes",https://fedretirementstartguide.com/guides/federal-retirement-tax/
+ALL,Universal,fed-toolkit,The Federal Retirement Countdown Checklist: 5 Years to Day One,https://fedretirementstartguide.com/guides/federal-retirement-countdown/
+ALL,Universal,fed-toolkit,"The First Year as a Federal Retiree: Interim Pay, OPM & Your New Systems",https://fedretirementstartguide.com/guides/federal-retiree-first-year/
+US,United States,survivor-family,"Changing a Survivor Election After Federal Retirement: Marriage, Divorce, a Spouse's Death & Insurable Interest",https://fedretirementstartguide.com/us/survivor-election-after-retirement/
+US,United States,special-situations,"Civilian Service Credit Deposits & Redeposits: Temporary Time, Refunded Service & Peace Corps Years",https://fedretirementstartguide.com/us/civilian-service-deposit/
+US,United States,survivor-family,"Court Orders & Federal Retirement Problems: Rejected COAPs, Amended Orders, the Supplement & Support Garnishment",https://fedretirementstartguide.com/us/federal-court-order-problems/
+US,United States,survivor-family,"Divorce & Federal Retirement: COAP, TSP Splits & Survivor Annuities",https://fedretirementstartguide.com/us/federal-divorce-benefits/
+US,United States,health-medicare,FEHB & Medicare: The Federal Retiree's Coordination Guide,https://fedretirementstartguide.com/us/fehb-medicare/
+US,United States,special-situations,"FERS Disability Retirement & Social Security Disability: The SSDI Filing Rule, Offset & Back-Pay Overpayments",https://fedretirementstartguide.com/us/fers-disability-ssdi-offset/
+US,United States,special-situations,FERS Disability Retirement Denied: The OPM Reconsideration & MSPB Appeal Guide,https://fedretirementstartguide.com/us/fers-disability-denial-appeal/
+US,United States,special-situations,FERS Disability Retirement for Mental Health Conditions: Evidence & Physician Statements,https://fedretirementstartguide.com/us/fers-disability-mental-health/
+US,United States,survivor-family,"Former Spouses of Federal Employees: Claiming Your Annuity Share, Survivor Annuity & FEHB",https://fedretirementstartguide.com/us/federal-former-spouse-benefits/
+US,United States,eligibility-timing,Leaving Federal Service Early: Deferred vs Postponed Retirement & the SF 3106 Refund,https://fedretirementstartguide.com/us/leaving-federal-service-early/
+US,United States,special-situations,"Living on FERS Disability Retirement: Earnings Limits, Medical Reviews & the Age-62 Recalculation",https://fedretirementstartguide.com/us/fers-disability-annuitant-rules/
+US,United States,survivor-family,"Managing a Parent's Federal Annuity: OPM Representative Payees, TSP, FEHB & FEGLI When They Can't",https://fedretirementstartguide.com/us/federal-annuity-for-parent/
+US,United States,special-situations,"Military Retirees in Federal Jobs: Waiving Retired Pay, Crediting Service & Your FERS Annuity",https://fedretirementstartguide.com/us/military-retiree-federal-job/
+US,United States,special-situations,OPM Disability Retirement or OWCP Workers' Compensation: The Federal Employee's Election Guide,https://fedretirementstartguide.com/us/fers-disability-owcp-election/
+US,United States,special-situations,"OPM Overpayment Letters: Reconsideration, Waiver & Repayment for Federal Retirees and Survivors",https://fedretirementstartguide.com/us/opm-annuity-overpayment/
+US,United States,special-situations,"OPM Retirement Delays & Errors: Interim Pay, Status Checks, Wrong Calculations & Reconsideration",https://fedretirementstartguide.com/us/opm-retirement-delays/
+US,United States,special-situations,"PSHB & Medicare for Postal Retirees: Part B Rules, Exceptions, Part D & Open Season",https://fedretirementstartguide.com/us/usps-pshb-medicare/
+US,United States,special-situations,"Part-Time, Seasonal & Intermittent Federal Service: How It Counts Toward FERS and CSRS Retirement",https://fedretirementstartguide.com/us/part-time-federal-retirement/
+US,United States,survivor-family,"Planning for a Disabled Child as a Federal Employee: Survivor Annuity, FEHB Over 26, FEGLI & the TSP",https://fedretirementstartguide.com/us/federal-disabled-child-planning/
+US,United States,special-situations,Postal Disability Retirement: The OPM Disability Retirement Guide for USPS Employees,https://fedretirementstartguide.com/us/usps-disability-retirement/
+US,United States,special-situations,"Postal Non-Career Time & Your Retirement: CCA, PSE, RCA, MHA, Casual & PTF Service Explained",https://fedretirementstartguide.com/us/usps-non-career-service-credit/
+US,United States,railroad-retirement,"Railroad Retirement Tier I & Tier II Application Guide: Age-and-Service Eligibility, Form AA-1 & Current Connection",https://fedretirementstartguide.com/us/rrb-age-service-retirement/
+US,United States,survivor-family,"Remarrying as a Federal Survivor Annuitant: The Age-55 Rule, Restoring Your Annuity & Health Coverage",https://fedretirementstartguide.com/us/federal-survivor-remarriage/
+US,United States,special-situations,"Reservists & Guard Members in Federal Service: Activations, Buyback, Dual-Status Technicians & Reserve Retired Pay",https://fedretirementstartguide.com/us/reservist-federal-retirement/
+US,United States,special-situations,"Retiring While Facing Removal, Investigation or a Performance Action: The Federal Employee's Options Guide",https://fedretirementstartguide.com/us/retiring-facing-removal/
+US,United States,special-situations,"Retiring as a DoD Civilian: ABC-C, AFPC, the Navy Benefits Center, DFAS & the GRB Platform",https://fedretirementstartguide.com/us/dod-civilian-retirement/
+US,United States,special-situations,"Retiring from the VA as a Nurse, Physician or Title 38 Employee: Part-Time Credit, Market Pay & Leave",https://fedretirementstartguide.com/us/va-title-38-retirement/
+US,United States,annuity,"Social Security for Federal Employees: Claiming, Timing & the WEP/GPO Repeal",https://fedretirementstartguide.com/us/social-security-federal/
+US,United States,survivor-family,"Survivor Annuities for Children of Federal Employees & Retirees: Students, Disabled Adult Children & Health Coverage",https://fedretirementstartguide.com/us/federal-survivor-children/
+US,United States,special-situations,"The Air Traffic Controller Retirement Guide: FAA Eligibility, Age 56 & the Enhanced Annuity",https://fedretirementstartguide.com/us/air-traffic-controller-retirement/
+US,United States,special-situations,The CSRS Retirement Guide (Including the WEP/GPO Repeal),https://fedretirementstartguide.com/us/csrs-retirement/
+US,United States,health-medicare,The FEGLI Decision Guide: Federal Life Insurance Into Retirement,https://fedretirementstartguide.com/us/fegli-retirement/
+US,United States,annuity,"The FERS Annuity Guide: High-3, Multipliers & Sick Leave Credit",https://fedretirementstartguide.com/us/fers-annuity/
+US,United States,special-situations,The FERS Disability Retirement Guide,https://fedretirementstartguide.com/us/fers-disability-retirement/
+US,United States,application,"The FERS Retirement Application Guide: SF 3107, Timeline & OPM Processing",https://fedretirementstartguide.com/us/fers-application/
+US,United States,eligibility-timing,The FERS Retirement Eligibility & Timing Guide,https://fedretirementstartguide.com/us/fers-eligibility-timing/
+US,United States,annuity,The FERS Special Retirement Supplement Guide,https://fedretirementstartguide.com/us/fers-supplement/
+US,United States,survivor-family,The FERS Survivor Benefit Election Guide,https://fedretirementstartguide.com/us/fers-survivor-benefits/
+US,United States,eligibility-timing,"The Federal Early Retirement Guide: VERA, VSIP & Discontinued Service",https://fedretirementstartguide.com/us/federal-early-retirement/
+US,United States,special-situations,"The Federal Firefighter Retirement Guide: 6(c) Coverage, Wildland Service & Mandatory Age",https://fedretirementstartguide.com/us/federal-firefighter-retirement/
+US,United States,special-situations,"The Federal Law Enforcement Retirement Guide: 6(c) Coverage for CBP, BOP & Other LEOs",https://fedretirementstartguide.com/us/federal-leo-retirement/
+US,United States,special-situations,"The Foreign Service Retirement Guide: FSPS, FSRDS, Mandatory Retirement & Former Spouses",https://fedretirementstartguide.com/us/foreign-service-retirement/
+US,United States,annuity,The Military Buyback Guide for Federal Employees,https://fedretirementstartguide.com/us/military-buyback/
+US,United States,special-situations,"The Special Category Retirement Guide: LEO, Firefighter & Air Traffic Controller",https://fedretirementstartguide.com/us/special-category-retirement/
+US,United States,tsp,The TSP Withdrawal & Drawdown Strategy Guide,https://fedretirementstartguide.com/us/tsp-withdrawal/
+US,United States,special-situations,The USPS Retirement Guide: Postal Rules & PSHB,https://fedretirementstartguide.com/us/usps-retirement/
+US,United States,eligibility-timing,USPS Early Out: The Postal VERA & VSIP Decision Guide,https://fedretirementstartguide.com/us/usps-vera-early-out/
+US,United States,survivor-family,When a Federal Employee Dies in Service: The Survivor's Death Benefits & Claims Guide,https://fedretirementstartguide.com/us/federal-employee-death-benefits/
+US,United States,survivor-family,"When a Federal Retiree Dies: The Survivor Annuity, FEGLI & Final-Payment Claims Guide",https://fedretirementstartguide.com/us/federal-retiree-death-benefits/
+US,United States,survivor-family,"When a Former Federal Employee Dies Before Collecting: Deferred Annuities, Refunds & Survivor Claims",https://fedretirementstartguide.com/us/deferred-annuitant-death/
+US,United States,survivor-family,"When a Postal Worker or Postal Retiree Dies: PSHB, FEGLI, OPM & USPS Claims for the Family",https://fedretirementstartguide.com/us/usps-death-benefits/
+US,United States,special-situations,"Working After Federal Retirement: Reemployed Annuitants, Salary Offset, Waivers & the Supplemental Annuity",https://fedretirementstartguide.com/us/reemployed-annuitant/

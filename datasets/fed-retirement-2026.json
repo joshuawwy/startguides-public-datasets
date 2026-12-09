@@ -1,0 +1,396 @@
+{
+  "umbrella": "fed-retirement",
+  "site_name": "Fed Retirement Start Guide",
+  "domain": "fedretirementstartguide.com",
+  "canonical_directory": "https://fedretirementstartguide.com/blog/federal-retirement-fers-csrs-reference-directory-2026",
+  "updated": "2026-12-09",
+  "license": "CC-BY-4.0",
+  "record_count": 55,
+  "records": [
+    {
+      "country": "ALL",
+      "jurisdiction": "Universal",
+      "guide_type": "fed-toolkit",
+      "name": "Taxes on Federal Retirement: FERS, TSP, Social Security & State Taxes",
+      "url": "https://fedretirementstartguide.com/guides/federal-retirement-tax/"
+    },
+    {
+      "country": "ALL",
+      "jurisdiction": "Universal",
+      "guide_type": "fed-toolkit",
+      "name": "The Federal Retirement Countdown Checklist: 5 Years to Day One",
+      "url": "https://fedretirementstartguide.com/guides/federal-retirement-countdown/"
+    },
+    {
+      "country": "ALL",
+      "jurisdiction": "Universal",
+      "guide_type": "fed-toolkit",
+      "name": "The First Year as a Federal Retiree: Interim Pay, OPM & Your New Systems",
+      "url": "https://fedretirementstartguide.com/guides/federal-retiree-first-year/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "United States",
+      "guide_type": "survivor-family",
+      "name": "Changing a Survivor Election After Federal Retirement: Marriage, Divorce, a Spouse's Death & Insurable Interest",
+      "url": "https://fedretirementstartguide.com/us/survivor-election-after-retirement/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "United States",
+      "guide_type": "special-situations",
+      "name": "Civilian Service Credit Deposits & Redeposits: Temporary Time, Refunded Service & Peace Corps Years",
+      "url": "https://fedretirementstartguide.com/us/civilian-service-deposit/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "United States",
+      "guide_type": "survivor-family",
+      "name": "Court Orders & Federal Retirement Problems: Rejected COAPs, Amended Orders, the Supplement & Support Garnishment",
+      "url": "https://fedretirementstartguide.com/us/federal-court-order-problems/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "United States",
+      "guide_type": "survivor-family",
+      "name": "Divorce & Federal Retirement: COAP, TSP Splits & Survivor Annuities",
+      "url": "https://fedretirementstartguide.com/us/federal-divorce-benefits/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "United States",
+      "guide_type": "health-medicare",
+      "name": "FEHB & Medicare: The Federal Retiree's Coordination Guide",
+      "url": "https://fedretirementstartguide.com/us/fehb-medicare/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "United States",
+      "guide_type": "special-situations",
+      "name": "FERS Disability Retirement & Social Security Disability: The SSDI Filing Rule, Offset & Back-Pay Overpayments",
+      "url": "https://fedretirementstartguide.com/us/fers-disability-ssdi-offset/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "United States",
+      "guide_type": "special-situations",
+      "name": "FERS Disability Retirement Denied: The OPM Reconsideration & MSPB Appeal Guide",
+      "url": "https://fedretirementstartguide.com/us/fers-disability-denial-appeal/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "United States",
+      "guide_type": "special-situations",
+      "name": "FERS Disability Retirement for Mental Health Conditions: Evidence & Physician Statements",
+      "url": "https://fedretirementstartguide.com/us/fers-disability-mental-health/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "United States",
+      "guide_type": "survivor-family",
+      "name": "Former Spouses of Federal Employees: Claiming Your Annuity Share, Survivor Annuity & FEHB",
+      "url": "https://fedretirementstartguide.com/us/federal-former-spouse-benefits/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "United States",
+      "guide_type": "eligibility-timing",
+      "name": "Leaving Federal Service Early: Deferred vs Postponed Retirement & the SF 3106 Refund",
+      "url": "https://fedretirementstartguide.com/us/leaving-federal-service-early/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "United States",
+      "guide_type": "special-situations",
+      "name": "Living on FERS Disability Retirement: Earnings Limits, Medical Reviews & the Age-62 Recalculation",
+      "url": "https://fedretirementstartguide.com/us/fers-disability-annuitant-rules/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "United States",
+      "guide_type": "survivor-family",
+      "name": "Managing a Parent's Federal Annuity: OPM Representative Payees, TSP, FEHB & FEGLI When They Can't",
+      "url": "https://fedretirementstartguide.com/us/federal-annuity-for-parent/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "United States",
+      "guide_type": "special-situations",
+      "name": "Military Retirees in Federal Jobs: Waiving Retired Pay, Crediting Service & Your FERS Annuity",
+      "url": "https://fedretirementstartguide.com/us/military-retiree-federal-job/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "United States",
+      "guide_type": "special-situations",
+      "name": "OPM Disability Retirement or OWCP Workers' Compensation: The Federal Employee's Election Guide",
+      "url": "https://fedretirementstartguide.com/us/fers-disability-owcp-election/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "United States",
+      "guide_type": "special-situations",
+      "name": "OPM Overpayment Letters: Reconsideration, Waiver & Repayment for Federal Retirees and Survivors",
+      "url": "https://fedretirementstartguide.com/us/opm-annuity-overpayment/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "United States",
+      "guide_type": "special-situations",
+      "name": "OPM Retirement Delays & Errors: Interim Pay, Status Checks, Wrong Calculations & Reconsideration",
+      "url": "https://fedretirementstartguide.com/us/opm-retirement-delays/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "United States",
+      "guide_type": "special-situations",
+      "name": "PSHB & Medicare for Postal Retirees: Part B Rules, Exceptions, Part D & Open Season",
+      "url": "https://fedretirementstartguide.com/us/usps-pshb-medicare/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "United States",
+      "guide_type": "special-situations",
+      "name": "Part-Time, Seasonal & Intermittent Federal Service: How It Counts Toward FERS and CSRS Retirement",
+      "url": "https://fedretirementstartguide.com/us/part-time-federal-retirement/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "United States",
+      "guide_type": "survivor-family",
+      "name": "Planning for a Disabled Child as a Federal Employee: Survivor Annuity, FEHB Over 26, FEGLI & the TSP",
+      "url": "https://fedretirementstartguide.com/us/federal-disabled-child-planning/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "United States",
+      "guide_type": "special-situations",
+      "name": "Postal Disability Retirement: The OPM Disability Retirement Guide for USPS Employees",
+      "url": "https://fedretirementstartguide.com/us/usps-disability-retirement/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "United States",
+      "guide_type": "special-situations",
+      "name": "Postal Non-Career Time & Your Retirement: CCA, PSE, RCA, MHA, Casual & PTF Service Explained",
+      "url": "https://fedretirementstartguide.com/us/usps-non-career-service-credit/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "United States",
+      "guide_type": "railroad-retirement",
+      "name": "Railroad Retirement Tier I & Tier II Application Guide: Age-and-Service Eligibility, Form AA-1 & Current Connection",
+      "url": "https://fedretirementstartguide.com/us/rrb-age-service-retirement/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "United States",
+      "guide_type": "survivor-family",
+      "name": "Remarrying as a Federal Survivor Annuitant: The Age-55 Rule, Restoring Your Annuity & Health Coverage",
+      "url": "https://fedretirementstartguide.com/us/federal-survivor-remarriage/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "United States",
+      "guide_type": "special-situations",
+      "name": "Reservists & Guard Members in Federal Service: Activations, Buyback, Dual-Status Technicians & Reserve Retired Pay",
+      "url": "https://fedretirementstartguide.com/us/reservist-federal-retirement/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "United States",
+      "guide_type": "special-situations",
+      "name": "Retiring While Facing Removal, Investigation or a Performance Action: The Federal Employee's Options Guide",
+      "url": "https://fedretirementstartguide.com/us/retiring-facing-removal/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "United States",
+      "guide_type": "special-situations",
+      "name": "Retiring as a DoD Civilian: ABC-C, AFPC, the Navy Benefits Center, DFAS & the GRB Platform",
+      "url": "https://fedretirementstartguide.com/us/dod-civilian-retirement/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "United States",
+      "guide_type": "special-situations",
+      "name": "Retiring from the VA as a Nurse, Physician or Title 38 Employee: Part-Time Credit, Market Pay & Leave",
+      "url": "https://fedretirementstartguide.com/us/va-title-38-retirement/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "United States",
+      "guide_type": "annuity",
+      "name": "Social Security for Federal Employees: Claiming, Timing & the WEP/GPO Repeal",
+      "url": "https://fedretirementstartguide.com/us/social-security-federal/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "United States",
+      "guide_type": "survivor-family",
+      "name": "Survivor Annuities for Children of Federal Employees & Retirees: Students, Disabled Adult Children & Health Coverage",
+      "url": "https://fedretirementstartguide.com/us/federal-survivor-children/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "United States",
+      "guide_type": "special-situations",
+      "name": "The Air Traffic Controller Retirement Guide: FAA Eligibility, Age 56 & the Enhanced Annuity",
+      "url": "https://fedretirementstartguide.com/us/air-traffic-controller-retirement/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "United States",
+      "guide_type": "special-situations",
+      "name": "The CSRS Retirement Guide (Including the WEP/GPO Repeal)",
+      "url": "https://fedretirementstartguide.com/us/csrs-retirement/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "United States",
+      "guide_type": "health-medicare",
+      "name": "The FEGLI Decision Guide: Federal Life Insurance Into Retirement",
+      "url": "https://fedretirementstartguide.com/us/fegli-retirement/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "United States",
+      "guide_type": "annuity",
+      "name": "The FERS Annuity Guide: High-3, Multipliers & Sick Leave Credit",
+      "url": "https://fedretirementstartguide.com/us/fers-annuity/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "United States",
+      "guide_type": "special-situations",
+      "name": "The FERS Disability Retirement Guide",
+      "url": "https://fedretirementstartguide.com/us/fers-disability-retirement/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "United States",
+      "guide_type": "application",
+      "name": "The FERS Retirement Application Guide: SF 3107, Timeline & OPM Processing",
+      "url": "https://fedretirementstartguide.com/us/fers-application/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "United States",
+      "guide_type": "eligibility-timing",
+      "name": "The FERS Retirement Eligibility & Timing Guide",
+      "url": "https://fedretirementstartguide.com/us/fers-eligibility-timing/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "United States",
+      "guide_type": "annuity",
+      "name": "The FERS Special Retirement Supplement Guide",
+      "url": "https://fedretirementstartguide.com/us/fers-supplement/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "United States",
+      "guide_type": "survivor-family",
+      "name": "The FERS Survivor Benefit Election Guide",
+      "url": "https://fedretirementstartguide.com/us/fers-survivor-benefits/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "United States",
+      "guide_type": "eligibility-timing",
+      "name": "The Federal Early Retirement Guide: VERA, VSIP & Discontinued Service",
+      "url": "https://fedretirementstartguide.com/us/federal-early-retirement/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "United States",
+      "guide_type": "special-situations",
+      "name": "The Federal Firefighter Retirement Guide: 6(c) Coverage, Wildland Service & Mandatory Age",
+      "url": "https://fedretirementstartguide.com/us/federal-firefighter-retirement/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "United States",
+      "guide_type": "special-situations",
+      "name": "The Federal Law Enforcement Retirement Guide: 6(c) Coverage for CBP, BOP & Other LEOs",
+      "url": "https://fedretirementstartguide.com/us/federal-leo-retirement/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "United States",
+      "guide_type": "special-situations",
+      "name": "The Foreign Service Retirement Guide: FSPS, FSRDS, Mandatory Retirement & Former Spouses",
+      "url": "https://fedretirementstartguide.com/us/foreign-service-retirement/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "United States",
+      "guide_type": "annuity",
+      "name": "The Military Buyback Guide for Federal Employees",
+      "url": "https://fedretirementstartguide.com/us/military-buyback/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "United States",
+      "guide_type": "special-situations",
+      "name": "The Special Category Retirement Guide: LEO, Firefighter & Air Traffic Controller",
+      "url": "https://fedretirementstartguide.com/us/special-category-retirement/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "United States",
+      "guide_type": "tsp",
+      "name": "The TSP Withdrawal & Drawdown Strategy Guide",
+      "url": "https://fedretirementstartguide.com/us/tsp-withdrawal/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "United States",
+      "guide_type": "special-situations",
+      "name": "The USPS Retirement Guide: Postal Rules & PSHB",
+      "url": "https://fedretirementstartguide.com/us/usps-retirement/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "United States",
+      "guide_type": "eligibility-timing",
+      "name": "USPS Early Out: The Postal VERA & VSIP Decision Guide",
+      "url": "https://fedretirementstartguide.com/us/usps-vera-early-out/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "United States",
+      "guide_type": "survivor-family",
+      "name": "When a Federal Employee Dies in Service: The Survivor's Death Benefits & Claims Guide",
+      "url": "https://fedretirementstartguide.com/us/federal-employee-death-benefits/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "United States",
+      "guide_type": "survivor-family",
+      "name": "When a Federal Retiree Dies: The Survivor Annuity, FEGLI & Final-Payment Claims Guide",
+      "url": "https://fedretirementstartguide.com/us/federal-retiree-death-benefits/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "United States",
+      "guide_type": "survivor-family",
+      "name": "When a Former Federal Employee Dies Before Collecting: Deferred Annuities, Refunds & Survivor Claims",
+      "url": "https://fedretirementstartguide.com/us/deferred-annuitant-death/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "United States",
+      "guide_type": "survivor-family",
+      "name": "When a Postal Worker or Postal Retiree Dies: PSHB, FEGLI, OPM & USPS Claims for the Family",
+      "url": "https://fedretirementstartguide.com/us/usps-death-benefits/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "United States",
+      "guide_type": "special-situations",
+      "name": "Working After Federal Retirement: Reemployed Annuitants, Salary Offset, Waivers & the Supplemental Annuity",
+      "url": "https://fedretirementstartguide.com/us/reemployed-annuitant/"
+    }
+  ]
+}

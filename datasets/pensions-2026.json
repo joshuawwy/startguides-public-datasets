@@ -1,0 +1,438 @@
+{
+  "umbrella": "pensions",
+  "site_name": "Pension Start Guide",
+  "domain": "pensionstartguide.com",
+  "canonical_directory": "https://pensionstartguide.com/blog/public-pension-systems-reference-directory-2026",
+  "updated": "2026-12-09",
+  "license": "CC-BY-4.0",
+  "record_count": 61,
+  "records": [
+    {
+      "country": "AU",
+      "jurisdiction": "Australia",
+      "guide_type": "state-pension-claim",
+      "name": "Age Pension Deeming and the Income Test: Deeming Rates, the Work Bonus and Account-Based Pensions",
+      "url": "https://pensionstartguide.com/au/age-pension-deeming-income-test/"
+    },
+    {
+      "country": "AU",
+      "jurisdiction": "Australia",
+      "guide_type": "state-pension-claim",
+      "name": "Claiming the Age Pension: Eligibility, the Online Claim and What to Do if It Is Rejected",
+      "url": "https://pensionstartguide.com/au/age-pension-claim/"
+    },
+    {
+      "country": "AU",
+      "jurisdiction": "Australia",
+      "guide_type": "state-pension-claim",
+      "name": "The Age Pension Assets Test and Gifting Rules: What Counts, Deprived Assets and Challenging a Valuation",
+      "url": "https://pensionstartguide.com/au/age-pension-assets-test-gifting/"
+    },
+    {
+      "country": "AU",
+      "jurisdiction": "Australia",
+      "guide_type": "pension-abroad",
+      "name": "The Australian Age Pension Overseas: Portability, the 35-Year Rule and International Agreements",
+      "url": "https://pensionstartguide.com/au/age-pension-overseas/"
+    },
+    {
+      "country": "CA",
+      "jurisdiction": "Canada",
+      "guide_type": "state-pension-claim",
+      "name": "CPP Retirement Pension: Applying, Start Dates From 60 to 70 and the Post-Retirement Benefit",
+      "url": "https://pensionstartguide.com/ca/cpp-retirement/"
+    },
+    {
+      "country": "CA",
+      "jurisdiction": "Canada",
+      "guide_type": "state-pension-claim",
+      "name": "Deferring Old Age Security to 70: The Increase, Automatic Enrolment and Cancelling a Start",
+      "url": "https://pensionstartguide.com/ca/oas-deferral/"
+    },
+    {
+      "country": "CA",
+      "jurisdiction": "Canada",
+      "guide_type": "state-pension-claim",
+      "name": "GIS Stopped or Not Renewed: Tax Filing, Income Estimates and Getting Payments Back",
+      "url": "https://pensionstartguide.com/ca/gis-stopped-or-not-renewed/"
+    },
+    {
+      "country": "CA",
+      "jurisdiction": "Canada",
+      "guide_type": "pension-appeal",
+      "name": "OAS and GIS Decisions: Asking for Reconsideration and Appealing to the Social Security Tribunal",
+      "url": "https://pensionstartguide.com/ca/oas-gis-reconsideration-appeal/"
+    },
+    {
+      "country": "CA",
+      "jurisdiction": "Canada",
+      "guide_type": "pension-abroad",
+      "name": "OAS, GIS and CPP When You Live Outside Canada: The 20-Year Rule, Non-Resident Tax and Agreements",
+      "url": "https://pensionstartguide.com/ca/oas-gis-living-abroad/"
+    },
+    {
+      "country": "CA",
+      "jurisdiction": "Canada",
+      "guide_type": "state-pension-claim",
+      "name": "Old Age Security: Applying, the Residence Rules and Partial OAS",
+      "url": "https://pensionstartguide.com/ca/oas-application-residency/"
+    },
+    {
+      "country": "CA",
+      "jurisdiction": "Canada",
+      "guide_type": "state-pension-claim",
+      "name": "The Allowance and the Allowance for the Survivor: OAS Money for 60 to 64-Year-Olds",
+      "url": "https://pensionstartguide.com/ca/oas-allowance-60-64/"
+    },
+    {
+      "country": "CA",
+      "jurisdiction": "Canada",
+      "guide_type": "state-pension-claim",
+      "name": "The OAS Recovery Tax (Clawback): Thresholds, Monthly Withholding and Asking for a Reduction",
+      "url": "https://pensionstartguide.com/ca/oas-recovery-tax/"
+    },
+    {
+      "country": "IE",
+      "jurisdiction": "Ireland",
+      "guide_type": "pension-appeal",
+      "name": "Appealing an Irish State Pension Decision: Reviews, the Social Welfare Appeals Office and Oral Hearings",
+      "url": "https://pensionstartguide.com/ie/state-pension-appeal/"
+    },
+    {
+      "country": "IE",
+      "jurisdiction": "Ireland",
+      "guide_type": "state-pension-claim",
+      "name": "Deferring Ireland's State Pension (Contributory) to 70: How It Works and What It Adds",
+      "url": "https://pensionstartguide.com/ie/state-pension-deferral/"
+    },
+    {
+      "country": "IE",
+      "jurisdiction": "Ireland",
+      "guide_type": "contribution-record",
+      "name": "HomeCaring Periods and the Homemaker's Scheme: Filling Caring Gaps in Your Irish State Pension Record",
+      "url": "https://pensionstartguide.com/ie/homecaring-periods/"
+    },
+    {
+      "country": "IE",
+      "jurisdiction": "Ireland",
+      "guide_type": "state-pension-claim",
+      "name": "Ireland's State Pension (Contributory): Claiming, How the Rate Is Worked Out and Refusals",
+      "url": "https://pensionstartguide.com/ie/state-pension-contributory/"
+    },
+    {
+      "country": "IE",
+      "jurisdiction": "Ireland",
+      "guide_type": "state-pension-claim",
+      "name": "Ireland's State Pension (Non-Contributory): The Means Test, Property and Refusals",
+      "url": "https://pensionstartguide.com/ie/state-pension-non-contributory/"
+    },
+    {
+      "country": "IE",
+      "jurisdiction": "Ireland",
+      "guide_type": "pension-abroad",
+      "name": "Irish Pro-Rata State Pension With Contributions Abroad: The UK, EU and Bilateral Agreements",
+      "url": "https://pensionstartguide.com/ie/pro-rata-state-pension/"
+    },
+    {
+      "country": "IE",
+      "jurisdiction": "Ireland",
+      "guide_type": "contribution-record",
+      "name": "Voluntary PRSI Contributions in Ireland: Who Can Pay, the 12-Month Deadline and What They Count For",
+      "url": "https://pensionstartguide.com/ie/voluntary-prsi-contributions/"
+    },
+    {
+      "country": "NZ",
+      "jurisdiction": "New Zealand",
+      "guide_type": "state-pension-claim",
+      "name": "NZ Super Residency Rules: The Rising 20-Year Test, Overseas Years and Applying",
+      "url": "https://pensionstartguide.com/nz/super-residency/"
+    },
+    {
+      "country": "NZ",
+      "jurisdiction": "New Zealand",
+      "guide_type": "pension-abroad",
+      "name": "NZ Super When You Leave New Zealand: The 26-Week Rule, Pacific Portability and Agreement Countries",
+      "url": "https://pensionstartguide.com/nz/super-living-abroad/"
+    },
+    {
+      "country": "NZ",
+      "jurisdiction": "New Zealand",
+      "guide_type": "pension-abroad",
+      "name": "NZ Super and Overseas Pensions: The Direct Deduction Rule, What Counts and Asking for a Review",
+      "url": "https://pensionstartguide.com/nz/super-overseas-pension-deduction/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "United Kingdom",
+      "guide_type": "pension-appeal",
+      "name": "Challenging a State Pension or NI Record Decision: DWP Reconsideration, HMRC Review and Tribunal Appeals",
+      "url": "https://pensionstartguide.com/uk/state-pension-decision-challenge/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "United Kingdom",
+      "guide_type": "pension-abroad",
+      "name": "Claiming the UK State Pension From Abroad: The International Pension Centre, Documents and Payment",
+      "url": "https://pensionstartguide.com/uk/state-pension-claim-from-abroad/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "United Kingdom",
+      "guide_type": "state-pension-claim",
+      "name": "Deferring the UK State Pension: The Extra Pension, Old-System Lump Sums and the Effect on Other Benefits",
+      "url": "https://pensionstartguide.com/uk/state-pension-deferral/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "United Kingdom",
+      "guide_type": "contribution-record",
+      "name": "Home Responsibilities Protection Gaps: Claiming Missing Years for Raising Children or Caring Before 2010",
+      "url": "https://pensionstartguide.com/uk/home-responsibilities-protection/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "United Kingdom",
+      "guide_type": "state-pension-claim",
+      "name": "Inherited State Pension After a Spouse or Civil Partner Dies: What Passes On and How to Claim It",
+      "url": "https://pensionstartguide.com/uk/inherited-state-pension/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "United Kingdom",
+      "guide_type": "public-sector-scheme",
+      "name": "NHS Pension Scheme Retirement Guide: 1995, 2008 & 2015 Sections, Partial Retirement and Applying",
+      "url": "https://pensionstartguide.com/uk/nhs-pension-retirement/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "United Kingdom",
+      "guide_type": "contribution-record",
+      "name": "NI Credits for Grandparents and Relatives Who Look After a Child: Specified Adult Childcare Credits",
+      "url": "https://pensionstartguide.com/uk/specified-adult-childcare-credits/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "United Kingdom",
+      "guide_type": "pension-abroad",
+      "name": "Paying Voluntary UK National Insurance From Abroad: Eligibility, Form CF83 and the 2026 Changes",
+      "url": "https://pensionstartguide.com/uk/voluntary-ni-from-abroad/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "United Kingdom",
+      "guide_type": "pension-appeal",
+      "name": "Pension Credit Overpayments: Checking the Claim, Challenging Recoverability and Repaying",
+      "url": "https://pensionstartguide.com/uk/pension-credit-overpayment/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "United Kingdom",
+      "guide_type": "pension-appeal",
+      "name": "Pension Credit Refused: Checking the Decision, Mandatory Reconsideration and Appeal",
+      "url": "https://pensionstartguide.com/uk/pension-credit-refused/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "United Kingdom",
+      "guide_type": "state-pension-claim",
+      "name": "Pension Credit: Checking Entitlement, Claiming and the 3-Month Backdating",
+      "url": "https://pensionstartguide.com/uk/pension-credit-claim/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "United Kingdom",
+      "guide_type": "contribution-record",
+      "name": "State Pension Shortfall: Filling NI Gaps With Credits and Voluntary Class 3 Contributions",
+      "url": "https://pensionstartguide.com/uk/state-pension-ni-gaps/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "United Kingdom",
+      "guide_type": "pension-appeal",
+      "name": "State Pension Underpayments for Married Women, Widows and Over-80s: Checking and Claiming Arrears",
+      "url": "https://pensionstartguide.com/uk/state-pension-underpayments/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "United Kingdom",
+      "guide_type": "pension-abroad",
+      "name": "The Frozen UK State Pension Abroad: Which Countries, Visits Back, Returning and What You Can Still Do",
+      "url": "https://pensionstartguide.com/uk/frozen-state-pension-abroad/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "California",
+      "guide_type": "retirement-application",
+      "name": "The CalPERS Service Retirement Guide: Application, Allowance Options & First Check",
+      "url": "https://pensionstartguide.com/us/california/calpers-retirement/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "California",
+      "guide_type": "survivor-benefits",
+      "name": "The CalPERS Survivor & Death Benefits Guide: Claiming After a Member or Retiree Dies",
+      "url": "https://pensionstartguide.com/us/california/calpers-survivor-benefits/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "California",
+      "guide_type": "retirement-application",
+      "name": "The CalSTRS Service Retirement Guide: Application, Benefit Options & First Payment",
+      "url": "https://pensionstartguide.com/us/california/calstrs-retirement/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "California",
+      "guide_type": "survivor-benefits",
+      "name": "The CalSTRS Survivor Benefits Guide: Claiming After a Member or Retiree Dies",
+      "url": "https://pensionstartguide.com/us/california/calstrs-survivor-benefits/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Florida",
+      "guide_type": "retirement-application",
+      "name": "The Florida FRS Retirement Guide: Pension Plan vs Investment Plan, DROP & Application",
+      "url": "https://pensionstartguide.com/us/florida/frs-retirement/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Florida",
+      "guide_type": "survivor-benefits",
+      "name": "The Florida FRS Survivor Benefits Guide: Claiming After a Member or Retiree Dies",
+      "url": "https://pensionstartguide.com/us/florida/frs-survivor-benefits/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Georgia",
+      "guide_type": "retirement-application",
+      "name": "The Georgia TRS Retirement Guide: Application, Payment Plans & Return-to-Work Rules",
+      "url": "https://pensionstartguide.com/us/georgia/trs-retirement/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Illinois",
+      "guide_type": "retirement-application",
+      "name": "The TRS Illinois Retirement Guide: Tier 1 & Tier 2 Application, Service Credit & TRIP",
+      "url": "https://pensionstartguide.com/us/illinois/trs-retirement/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Illinois",
+      "guide_type": "survivor-benefits",
+      "name": "The TRS Illinois Survivor Benefits Guide: Claiming After a Member or Retiree Dies",
+      "url": "https://pensionstartguide.com/us/illinois/trs-survivor-benefits/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Michigan",
+      "guide_type": "retirement-application",
+      "name": "The Michigan MPSERS Retirement Guide: Application, Pension Options & Health Care Choices",
+      "url": "https://pensionstartguide.com/us/michigan/mpsers-retirement/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "New Jersey",
+      "guide_type": "retirement-application",
+      "name": "The New Jersey PERS & TPAF Retirement Guide: Tiers, Application & Payout Options",
+      "url": "https://pensionstartguide.com/us/new-jersey/pers-tpaf-retirement/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "New York",
+      "guide_type": "retirement-application",
+      "name": "The NYC TRS Retirement Guide: Application, Payout Options & TDA Distribution Paperwork",
+      "url": "https://pensionstartguide.com/us/new-york/nyc-trs-retirement/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "New York",
+      "guide_type": "retirement-application",
+      "name": "The NYSLRS Retirement Guide: Tiers, Application & Payment Options (ERS & PFRS)",
+      "url": "https://pensionstartguide.com/us/new-york/nyslrs-retirement/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "New York",
+      "guide_type": "survivor-benefits",
+      "name": "The NYSLRS Survivor & Death Benefits Guide: Claiming After a Member or Retiree Dies",
+      "url": "https://pensionstartguide.com/us/new-york/nyslrs-survivor-benefits/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "New York",
+      "guide_type": "retirement-application",
+      "name": "The NYSTRS Retirement Guide: Tiers, Application & Benefit Options for New York Teachers",
+      "url": "https://pensionstartguide.com/us/new-york/nystrs-retirement/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "North Carolina",
+      "guide_type": "retirement-application",
+      "name": "The North Carolina TSERS Retirement Guide: Application, Payment Options & Health Plan Transition",
+      "url": "https://pensionstartguide.com/us/north-carolina/tsers-retirement/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "North Carolina",
+      "guide_type": "survivor-benefits",
+      "name": "The North Carolina TSERS Survivor Benefits Guide: Claiming After a Member or Retiree Dies",
+      "url": "https://pensionstartguide.com/us/north-carolina/tsers-survivor-benefits/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Ohio",
+      "guide_type": "retirement-application",
+      "name": "The Ohio OPERS Retirement Guide: Application, Plan of Payment & Health Care Transition",
+      "url": "https://pensionstartguide.com/us/ohio/opers-retirement/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Ohio",
+      "guide_type": "retirement-application",
+      "name": "The STRS Ohio Retirement Guide: Application, Plan of Payment & PLOP",
+      "url": "https://pensionstartguide.com/us/ohio/strs-retirement/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Ohio",
+      "guide_type": "survivor-benefits",
+      "name": "The STRS Ohio Survivor Benefits Guide: Claiming After a Member or Retiree Dies",
+      "url": "https://pensionstartguide.com/us/ohio/strs-survivor-benefits/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Pennsylvania",
+      "guide_type": "retirement-application",
+      "name": "The Pennsylvania PSERS Retirement Guide: Application, Payment Options & Membership Classes",
+      "url": "https://pensionstartguide.com/us/pennsylvania/psers-retirement/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Texas",
+      "guide_type": "retirement-application",
+      "name": "The Texas TRS Retirement Guide: Application, Annuity Options & First Payment",
+      "url": "https://pensionstartguide.com/us/texas/trs-retirement/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Texas",
+      "guide_type": "survivor-benefits",
+      "name": "The Texas TRS Survivor Benefits Guide: Claiming After a Member or Retiree Dies",
+      "url": "https://pensionstartguide.com/us/texas/trs-survivor-benefits/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Virginia",
+      "guide_type": "retirement-application",
+      "name": "The Virginia VRS Retirement Guide: Plan 1, Plan 2 & Hybrid Application and Payout Options",
+      "url": "https://pensionstartguide.com/us/virginia/vrs-retirement/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Washington",
+      "guide_type": "retirement-application",
+      "name": "The Washington DRS Retirement Guide: PERS & TRS Plans 1, 2 & 3 Application and Benefit Options",
+      "url": "https://pensionstartguide.com/us/washington/drs-retirement/"
+    }
+  ]
+}
