@@ -1,0 +1,2293 @@
+{
+  "umbrella": "first-home",
+  "site_name": "First Home Start Guide",
+  "domain": "firsthomestartguide.com",
+  "canonical_directory": "https://firsthomestartguide.com/blog/first-home-reference-directory-2026",
+  "updated": "2026-12-09",
+  "license": "CC-BY-4.0",
+  "record_count": 326,
+  "records": [
+    {
+      "country": "AE",
+      "jurisdiction": "UAE",
+      "guide_type": "expat-buying",
+      "name": "Buying Property in Dubai & UAE \u2014 Expat Guide",
+      "url": "https://firsthomestartguide.com/uae/buying-property-expat-guide/"
+    },
+    {
+      "country": "AE",
+      "jurisdiction": "UAE",
+      "guide_type": "investment",
+      "name": "\u062f\u0644\u064a\u0644 \u0627\u0644\u0627\u0633\u062a\u062b\u0645\u0627\u0631 \u0627\u0644\u0639\u0642\u0627\u0631\u064a \u0641\u064a \u0627\u0644\u0625\u0645\u0627\u0631\u0627\u062a",
+      "url": "https://firsthomestartguide.com/ae/property-investment/"
+    },
+    {
+      "country": "AE",
+      "jurisdiction": "UAE",
+      "guide_type": "first-home",
+      "name": "\u062f\u0644\u064a\u0644 \u0634\u0631\u0627\u0621 \u0627\u0644\u0639\u0642\u0627\u0631 \u0627\u0644\u0623\u0648\u0644 \u0641\u064a \u0627\u0644\u0625\u0645\u0627\u0631\u0627\u062a",
+      "url": "https://firsthomestartguide.com/ae/buying-first-property/"
+    },
+    {
+      "country": "ALL",
+      "jurisdiction": "Universal",
+      "guide_type": "toolkit",
+      "name": "Bidding War Strategy Playbook",
+      "url": "https://firsthomestartguide.com/tools/bidding-war-strategy/"
+    },
+    {
+      "country": "ALL",
+      "jurisdiction": "Universal",
+      "guide_type": "toolkit",
+      "name": "Buying in Flood, Fire & Natural Disaster Zones",
+      "url": "https://firsthomestartguide.com/tools/natural-disaster-zone-guide/"
+    },
+    {
+      "country": "ALL",
+      "jurisdiction": "Universal",
+      "guide_type": "toolkit",
+      "name": "Closing Day Checklist & Wire Fraud Prevention",
+      "url": "https://firsthomestartguide.com/tools/closing-day-checklist/"
+    },
+    {
+      "country": "ALL",
+      "jurisdiction": "Universal",
+      "guide_type": "toolkit",
+      "name": "Down Payment Savings Plan & Strategy Guide",
+      "url": "https://firsthomestartguide.com/tools/down-payment-savings-plan/"
+    },
+    {
+      "country": "ALL",
+      "jurisdiction": "Universal",
+      "guide_type": "toolkit",
+      "name": "First-Year Homeowner Maintenance Calendar",
+      "url": "https://firsthomestartguide.com/tools/first-year-maintenance/"
+    },
+    {
+      "country": "ALL",
+      "jurisdiction": "Universal",
+      "guide_type": "toolkit",
+      "name": "For Sale By Owner (FSBO) Complete Guide",
+      "url": "https://firsthomestartguide.com/tools/fsbo-guide/"
+    },
+    {
+      "country": "ALL",
+      "jurisdiction": "Universal",
+      "guide_type": "toolkit",
+      "name": "HOA Survival Guide \u2014 Rights, Rules & Finances",
+      "url": "https://firsthomestartguide.com/tools/hoa-survival-guide/"
+    },
+    {
+      "country": "ALL",
+      "jurisdiction": "Universal",
+      "guide_type": "toolkit",
+      "name": "Home Equity & HELOC Planning Guide",
+      "url": "https://firsthomestartguide.com/tools/home-equity-planning/"
+    },
+    {
+      "country": "ALL",
+      "jurisdiction": "Universal",
+      "guide_type": "toolkit",
+      "name": "Home Inspection Checklist & Red Flag Guide",
+      "url": "https://firsthomestartguide.com/tools/home-inspection-checklist/"
+    },
+    {
+      "country": "ALL",
+      "jurisdiction": "Universal",
+      "guide_type": "toolkit",
+      "name": "Home Office Tax Deduction Guide",
+      "url": "https://firsthomestartguide.com/tools/home-office-deduction/"
+    },
+    {
+      "country": "ALL",
+      "jurisdiction": "Universal",
+      "guide_type": "toolkit",
+      "name": "Home Purchase Negotiation Scripts & Templates",
+      "url": "https://firsthomestartguide.com/tools/negotiation-scripts/"
+    },
+    {
+      "country": "ALL",
+      "jurisdiction": "Universal",
+      "guide_type": "toolkit",
+      "name": "Home Warranty Comparison & Decision Guide",
+      "url": "https://firsthomestartguide.com/tools/home-warranty-comparison/"
+    },
+    {
+      "country": "ALL",
+      "jurisdiction": "Universal",
+      "guide_type": "toolkit",
+      "name": "Mortgage Math & Affordability Calculator Toolkit",
+      "url": "https://firsthomestartguide.com/tools/mortgage-math-calculator/"
+    },
+    {
+      "country": "ALL",
+      "jurisdiction": "Universal",
+      "guide_type": "toolkit",
+      "name": "Moving Day Toolkit \u2014 Timeline, Checklists & Budget",
+      "url": "https://firsthomestartguide.com/tools/moving-day-toolkit/"
+    },
+    {
+      "country": "ALL",
+      "jurisdiction": "Universal",
+      "guide_type": "toolkit",
+      "name": "Offer Letter Templates & Strategy Guide",
+      "url": "https://firsthomestartguide.com/tools/offer-letter-templates/"
+    },
+    {
+      "country": "ALL",
+      "jurisdiction": "Universal",
+      "guide_type": "toolkit",
+      "name": "Property Tax Assessment Appeals Kit",
+      "url": "https://firsthomestartguide.com/tools/property-tax-appeals/"
+    },
+    {
+      "country": "ALL",
+      "jurisdiction": "Universal",
+      "guide_type": "toolkit",
+      "name": "Refinancing Decision Worksheet & Break-Even Calculator",
+      "url": "https://firsthomestartguide.com/tools/refinancing-decision/"
+    },
+    {
+      "country": "ALL",
+      "jurisdiction": "Universal",
+      "guide_type": "toolkit",
+      "name": "Renovation Budget Planner & ROI Calculator",
+      "url": "https://firsthomestartguide.com/tools/renovation-budget-planner/"
+    },
+    {
+      "country": "ALL",
+      "jurisdiction": "Universal",
+      "guide_type": "toolkit",
+      "name": "Rental Income Starter Kit \u2014 Landlord Essentials",
+      "url": "https://firsthomestartguide.com/tools/rental-income-starter/"
+    },
+    {
+      "country": "ALL",
+      "jurisdiction": "Universal",
+      "guide_type": "toolkit",
+      "name": "Title Insurance Explainer & Comparison Guide",
+      "url": "https://firsthomestartguide.com/tools/title-insurance-guide/"
+    },
+    {
+      "country": "AR",
+      "jurisdiction": "Argentina",
+      "guide_type": "expat-buying",
+      "name": "Buying Property in Argentina \u2014 Expat Guide",
+      "url": "https://firsthomestartguide.com/argentina/buying-property-expat-guide/"
+    },
+    {
+      "country": "AR",
+      "jurisdiction": "Argentina",
+      "guide_type": "investment",
+      "name": "Gu\u00eda de Inversi\u00f3n Inmobiliaria en Argentina",
+      "url": "https://firsthomestartguide.com/ar/inversion-inmobiliaria/"
+    },
+    {
+      "country": "AR",
+      "jurisdiction": "Argentina",
+      "guide_type": "first-home",
+      "name": "Gu\u00eda para Comprar tu Primera Propiedad en Argentina",
+      "url": "https://firsthomestartguide.com/ar/comprar-primera-propiedad/"
+    },
+    {
+      "country": "AT",
+      "jurisdiction": "Austria",
+      "guide_type": "expat-buying",
+      "name": "Buying Property in Austria \u2014 Expat Guide",
+      "url": "https://firsthomestartguide.com/austria/buying-property-expat-guide/"
+    },
+    {
+      "country": "AT",
+      "jurisdiction": "Austria",
+      "guide_type": "first-home",
+      "name": "Ratgeber Erste Immobilie Kaufen in \u00d6sterreich",
+      "url": "https://firsthomestartguide.com/at/erste-immobilie-kaufen/"
+    },
+    {
+      "country": "AT",
+      "jurisdiction": "Austria",
+      "guide_type": "investment",
+      "name": "Ratgeber Immobilieninvestition in \u00d6sterreich",
+      "url": "https://firsthomestartguide.com/at/immobilieninvestition/"
+    },
+    {
+      "country": "AU",
+      "jurisdiction": "Australian Capital Territory",
+      "guide_type": "first-home",
+      "name": "Australian Capital Territory First Home Buyer Guide",
+      "url": "https://firsthomestartguide.com/au/australian-capital-territory/first-home/"
+    },
+    {
+      "country": "AU",
+      "jurisdiction": "Australian Capital Territory",
+      "guide_type": "investment",
+      "name": "Australian Capital Territory Investment Property Guide",
+      "url": "https://firsthomestartguide.com/au/australian-capital-territory/investment-property/"
+    },
+    {
+      "country": "AU",
+      "jurisdiction": "New South Wales",
+      "guide_type": "first-home",
+      "name": "New South Wales First Home Buyer Guide",
+      "url": "https://firsthomestartguide.com/au/new-south-wales/first-home/"
+    },
+    {
+      "country": "AU",
+      "jurisdiction": "New South Wales",
+      "guide_type": "investment",
+      "name": "New South Wales Investment Property Guide",
+      "url": "https://firsthomestartguide.com/au/new-south-wales/investment-property/"
+    },
+    {
+      "country": "AU",
+      "jurisdiction": "Northern Territory",
+      "guide_type": "first-home",
+      "name": "Northern Territory First Home Buyer Guide",
+      "url": "https://firsthomestartguide.com/au/northern-territory/first-home/"
+    },
+    {
+      "country": "AU",
+      "jurisdiction": "Northern Territory",
+      "guide_type": "investment",
+      "name": "Northern Territory Investment Property Guide",
+      "url": "https://firsthomestartguide.com/au/northern-territory/investment-property/"
+    },
+    {
+      "country": "AU",
+      "jurisdiction": "Queensland",
+      "guide_type": "first-home",
+      "name": "Queensland First Home Buyer Guide",
+      "url": "https://firsthomestartguide.com/au/queensland/first-home/"
+    },
+    {
+      "country": "AU",
+      "jurisdiction": "Queensland",
+      "guide_type": "investment",
+      "name": "Queensland Investment Property Guide",
+      "url": "https://firsthomestartguide.com/au/queensland/investment-property/"
+    },
+    {
+      "country": "AU",
+      "jurisdiction": "South Australia",
+      "guide_type": "first-home",
+      "name": "South Australia First Home Buyer Guide",
+      "url": "https://firsthomestartguide.com/au/south-australia/first-home/"
+    },
+    {
+      "country": "AU",
+      "jurisdiction": "South Australia",
+      "guide_type": "investment",
+      "name": "South Australia Investment Property Guide",
+      "url": "https://firsthomestartguide.com/au/south-australia/investment-property/"
+    },
+    {
+      "country": "AU",
+      "jurisdiction": "Tasmania",
+      "guide_type": "first-home",
+      "name": "Tasmania First Home Buyer Guide",
+      "url": "https://firsthomestartguide.com/au/tasmania/first-home/"
+    },
+    {
+      "country": "AU",
+      "jurisdiction": "Tasmania",
+      "guide_type": "investment",
+      "name": "Tasmania Investment Property Guide",
+      "url": "https://firsthomestartguide.com/au/tasmania/investment-property/"
+    },
+    {
+      "country": "AU",
+      "jurisdiction": "Victoria",
+      "guide_type": "first-home",
+      "name": "Victoria First Home Buyer Guide",
+      "url": "https://firsthomestartguide.com/au/victoria/first-home/"
+    },
+    {
+      "country": "AU",
+      "jurisdiction": "Victoria",
+      "guide_type": "investment",
+      "name": "Victoria Investment Property Guide",
+      "url": "https://firsthomestartguide.com/au/victoria/investment-property/"
+    },
+    {
+      "country": "AU",
+      "jurisdiction": "Western Australia",
+      "guide_type": "first-home",
+      "name": "Western Australia First Home Buyer Guide",
+      "url": "https://firsthomestartguide.com/au/western-australia/first-home/"
+    },
+    {
+      "country": "AU",
+      "jurisdiction": "Western Australia",
+      "guide_type": "investment",
+      "name": "Western Australia Investment Property Guide",
+      "url": "https://firsthomestartguide.com/au/western-australia/investment-property/"
+    },
+    {
+      "country": "BE",
+      "jurisdiction": "Belgium",
+      "guide_type": "expat-buying",
+      "name": "Buying Property in Belgium \u2014 Expat Guide",
+      "url": "https://firsthomestartguide.com/belgium/buying-property-expat-guide/"
+    },
+    {
+      "country": "BE",
+      "jurisdiction": "Belgium",
+      "guide_type": "investment",
+      "name": "Gids voor Vastgoedbelegging in Belgi\u00eb",
+      "url": "https://firsthomestartguide.com/be/vastgoedbelegging/"
+    },
+    {
+      "country": "BE",
+      "jurisdiction": "Belgium",
+      "guide_type": "first-home",
+      "name": "Gids voor je Eerste Woning Kopen in Belgi\u00eb",
+      "url": "https://firsthomestartguide.com/be/eerste-woning-kopen/"
+    },
+    {
+      "country": "BH",
+      "jurisdiction": "Bahrain",
+      "guide_type": "expat-buying",
+      "name": "Buying Property in Bahrain \u2014 Expat Guide",
+      "url": "https://firsthomestartguide.com/bahrain/buying-property-expat-guide/"
+    },
+    {
+      "country": "BH",
+      "jurisdiction": "Bahrain",
+      "guide_type": "investment",
+      "name": "\u062f\u0644\u064a\u0644 \u0627\u0644\u0627\u0633\u062a\u062b\u0645\u0627\u0631 \u0627\u0644\u0639\u0642\u0627\u0631\u064a \u0641\u064a \u0627\u0644\u0628\u062d\u0631\u064a\u0646",
+      "url": "https://firsthomestartguide.com/bh/property-investment/"
+    },
+    {
+      "country": "BH",
+      "jurisdiction": "Bahrain",
+      "guide_type": "first-home",
+      "name": "\u062f\u0644\u064a\u0644 \u0634\u0631\u0627\u0621 \u0627\u0644\u0639\u0642\u0627\u0631 \u0627\u0644\u0623\u0648\u0644 \u0641\u064a \u0627\u0644\u0628\u062d\u0631\u064a\u0646",
+      "url": "https://firsthomestartguide.com/bh/buying-first-property/"
+    },
+    {
+      "country": "BR",
+      "jurisdiction": "Brazil",
+      "guide_type": "expat-buying",
+      "name": "Buying Property in Brazil \u2014 Expat Guide",
+      "url": "https://firsthomestartguide.com/brazil/buying-property-expat-guide/"
+    },
+    {
+      "country": "BR",
+      "jurisdiction": "Brazil",
+      "guide_type": "investment",
+      "name": "Guia de Investimento Imobili\u00e1rio no Brasil",
+      "url": "https://firsthomestartguide.com/br/investimento-imobiliario/"
+    },
+    {
+      "country": "BR",
+      "jurisdiction": "Brazil",
+      "guide_type": "first-home",
+      "name": "Guia para Comprar seu Primeiro Im\u00f3vel no Brasil",
+      "url": "https://firsthomestartguide.com/br/comprar-primeiro-imovel/"
+    },
+    {
+      "country": "BZ",
+      "jurisdiction": "Belize",
+      "guide_type": "first-home",
+      "name": "Belize First-Time Home Buyer Guide",
+      "url": "https://firsthomestartguide.com/bz/first-home/"
+    },
+    {
+      "country": "BZ",
+      "jurisdiction": "Belize",
+      "guide_type": "investment",
+      "name": "Belize Investment Property Guide",
+      "url": "https://firsthomestartguide.com/bz/investment-property/"
+    },
+    {
+      "country": "CA",
+      "jurisdiction": "Alberta",
+      "guide_type": "first-home",
+      "name": "Alberta First-Time Home Buyer Guide",
+      "url": "https://firsthomestartguide.com/ca/alberta/first-home/"
+    },
+    {
+      "country": "CA",
+      "jurisdiction": "Alberta",
+      "guide_type": "investment",
+      "name": "Alberta Investment Property Guide",
+      "url": "https://firsthomestartguide.com/ca/alberta/investment-property/"
+    },
+    {
+      "country": "CA",
+      "jurisdiction": "British Columbia",
+      "guide_type": "first-home",
+      "name": "British Columbia First-Time Home Buyer Guide",
+      "url": "https://firsthomestartguide.com/ca/british-columbia/first-home/"
+    },
+    {
+      "country": "CA",
+      "jurisdiction": "British Columbia",
+      "guide_type": "investment",
+      "name": "British Columbia Investment Property Guide",
+      "url": "https://firsthomestartguide.com/ca/british-columbia/investment-property/"
+    },
+    {
+      "country": "CA",
+      "jurisdiction": "Manitoba",
+      "guide_type": "first-home",
+      "name": "Manitoba First-Time Home Buyer Guide",
+      "url": "https://firsthomestartguide.com/ca/manitoba/first-home/"
+    },
+    {
+      "country": "CA",
+      "jurisdiction": "Manitoba",
+      "guide_type": "investment",
+      "name": "Manitoba Investment Property Guide",
+      "url": "https://firsthomestartguide.com/ca/manitoba/investment-property/"
+    },
+    {
+      "country": "CA",
+      "jurisdiction": "New Brunswick",
+      "guide_type": "first-home",
+      "name": "New Brunswick First-Time Home Buyer Guide",
+      "url": "https://firsthomestartguide.com/ca/new-brunswick/first-home/"
+    },
+    {
+      "country": "CA",
+      "jurisdiction": "New Brunswick",
+      "guide_type": "investment",
+      "name": "New Brunswick Investment Property Guide",
+      "url": "https://firsthomestartguide.com/ca/new-brunswick/investment-property/"
+    },
+    {
+      "country": "CA",
+      "jurisdiction": "Newfoundland and Labrador",
+      "guide_type": "first-home",
+      "name": "Newfoundland and Labrador First-Time Home Buyer Guide",
+      "url": "https://firsthomestartguide.com/ca/newfoundland-and-labrador/first-home/"
+    },
+    {
+      "country": "CA",
+      "jurisdiction": "Newfoundland and Labrador",
+      "guide_type": "investment",
+      "name": "Newfoundland and Labrador Investment Property Guide",
+      "url": "https://firsthomestartguide.com/ca/newfoundland-and-labrador/investment-property/"
+    },
+    {
+      "country": "CA",
+      "jurisdiction": "Northwest Territories",
+      "guide_type": "first-home",
+      "name": "Northwest Territories First-Time Home Buyer Guide",
+      "url": "https://firsthomestartguide.com/ca/northwest-territories/first-home/"
+    },
+    {
+      "country": "CA",
+      "jurisdiction": "Northwest Territories",
+      "guide_type": "investment",
+      "name": "Northwest Territories Investment Property Guide",
+      "url": "https://firsthomestartguide.com/ca/northwest-territories/investment-property/"
+    },
+    {
+      "country": "CA",
+      "jurisdiction": "Nova Scotia",
+      "guide_type": "first-home",
+      "name": "Nova Scotia First-Time Home Buyer Guide",
+      "url": "https://firsthomestartguide.com/ca/nova-scotia/first-home/"
+    },
+    {
+      "country": "CA",
+      "jurisdiction": "Nova Scotia",
+      "guide_type": "investment",
+      "name": "Nova Scotia Investment Property Guide",
+      "url": "https://firsthomestartguide.com/ca/nova-scotia/investment-property/"
+    },
+    {
+      "country": "CA",
+      "jurisdiction": "Nunavut",
+      "guide_type": "first-home",
+      "name": "Nunavut First-Time Home Buyer Guide",
+      "url": "https://firsthomestartguide.com/ca/nunavut/first-home/"
+    },
+    {
+      "country": "CA",
+      "jurisdiction": "Nunavut",
+      "guide_type": "investment",
+      "name": "Nunavut Investment Property Guide",
+      "url": "https://firsthomestartguide.com/ca/nunavut/investment-property/"
+    },
+    {
+      "country": "CA",
+      "jurisdiction": "Ontario",
+      "guide_type": "first-home",
+      "name": "Ontario First-Time Home Buyer Guide",
+      "url": "https://firsthomestartguide.com/ca/ontario/first-home/"
+    },
+    {
+      "country": "CA",
+      "jurisdiction": "Ontario",
+      "guide_type": "investment",
+      "name": "Ontario Investment Property Guide",
+      "url": "https://firsthomestartguide.com/ca/ontario/investment-property/"
+    },
+    {
+      "country": "CA",
+      "jurisdiction": "Prince Edward Island",
+      "guide_type": "first-home",
+      "name": "Prince Edward Island First-Time Home Buyer Guide",
+      "url": "https://firsthomestartguide.com/ca/prince-edward-island/first-home/"
+    },
+    {
+      "country": "CA",
+      "jurisdiction": "Prince Edward Island",
+      "guide_type": "investment",
+      "name": "Prince Edward Island Investment Property Guide",
+      "url": "https://firsthomestartguide.com/ca/prince-edward-island/investment-property/"
+    },
+    {
+      "country": "CA",
+      "jurisdiction": "Quebec",
+      "guide_type": "first-home",
+      "name": "Quebec First-Time Home Buyer Guide",
+      "url": "https://firsthomestartguide.com/ca/quebec/first-home/"
+    },
+    {
+      "country": "CA",
+      "jurisdiction": "Quebec",
+      "guide_type": "investment",
+      "name": "Quebec Investment Property Guide",
+      "url": "https://firsthomestartguide.com/ca/quebec/investment-property/"
+    },
+    {
+      "country": "CA",
+      "jurisdiction": "Saskatchewan",
+      "guide_type": "first-home",
+      "name": "Saskatchewan First-Time Home Buyer Guide",
+      "url": "https://firsthomestartguide.com/ca/saskatchewan/first-home/"
+    },
+    {
+      "country": "CA",
+      "jurisdiction": "Saskatchewan",
+      "guide_type": "investment",
+      "name": "Saskatchewan Investment Property Guide",
+      "url": "https://firsthomestartguide.com/ca/saskatchewan/investment-property/"
+    },
+    {
+      "country": "CA",
+      "jurisdiction": "Yukon",
+      "guide_type": "first-home",
+      "name": "Yukon First-Time Home Buyer Guide",
+      "url": "https://firsthomestartguide.com/ca/yukon/first-home/"
+    },
+    {
+      "country": "CA",
+      "jurisdiction": "Yukon",
+      "guide_type": "investment",
+      "name": "Yukon Investment Property Guide",
+      "url": "https://firsthomestartguide.com/ca/yukon/investment-property/"
+    },
+    {
+      "country": "CH",
+      "jurisdiction": "Switzerland",
+      "guide_type": "expat-buying",
+      "name": "Buying Property in Switzerland \u2014 Expat Guide",
+      "url": "https://firsthomestartguide.com/switzerland/buying-property-expat-guide/"
+    },
+    {
+      "country": "CH",
+      "jurisdiction": "Switzerland",
+      "guide_type": "first-home",
+      "name": "Ratgeber Eigenheim Kaufen in der Schweiz",
+      "url": "https://firsthomestartguide.com/ch/eigenheim-kaufen/"
+    },
+    {
+      "country": "CH",
+      "jurisdiction": "Switzerland",
+      "guide_type": "investment",
+      "name": "Ratgeber Immobilieninvestition in der Schweiz",
+      "url": "https://firsthomestartguide.com/ch/immobilieninvestition/"
+    },
+    {
+      "country": "CL",
+      "jurisdiction": "Chile",
+      "guide_type": "expat-buying",
+      "name": "Buying Property in Chile \u2014 Expat Guide",
+      "url": "https://firsthomestartguide.com/chile/buying-property-expat-guide/"
+    },
+    {
+      "country": "CL",
+      "jurisdiction": "Chile",
+      "guide_type": "investment",
+      "name": "Gu\u00eda de Inversi\u00f3n Inmobiliaria en Chile",
+      "url": "https://firsthomestartguide.com/cl/inversion-inmobiliaria/"
+    },
+    {
+      "country": "CL",
+      "jurisdiction": "Chile",
+      "guide_type": "first-home",
+      "name": "Gu\u00eda para Comprar tu Primera Vivienda en Chile",
+      "url": "https://firsthomestartguide.com/cl/comprar-primera-vivienda/"
+    },
+    {
+      "country": "CN",
+      "jurisdiction": "China",
+      "guide_type": "investment",
+      "name": "\u623f\u5730\u4ea7\u6295\u8d44\u6307\u5357",
+      "url": "https://firsthomestartguide.com/cn/property-investment/"
+    },
+    {
+      "country": "CN",
+      "jurisdiction": "China",
+      "guide_type": "first-home",
+      "name": "\u9996\u6b21\u8d2d\u623f\u6307\u5357",
+      "url": "https://firsthomestartguide.com/cn/first-home-guide/"
+    },
+    {
+      "country": "CO",
+      "jurisdiction": "Colombia",
+      "guide_type": "expat-buying",
+      "name": "Buying Property in Colombia \u2014 Expat Guide",
+      "url": "https://firsthomestartguide.com/colombia/buying-property-expat-guide/"
+    },
+    {
+      "country": "CO",
+      "jurisdiction": "Colombia",
+      "guide_type": "investment",
+      "name": "Gu\u00eda de Inversi\u00f3n Inmobiliaria en Colombia",
+      "url": "https://firsthomestartguide.com/co/inversion-inmobiliaria/"
+    },
+    {
+      "country": "CO",
+      "jurisdiction": "Colombia",
+      "guide_type": "first-home",
+      "name": "Gu\u00eda para Comprar tu Primera Vivienda en Colombia",
+      "url": "https://firsthomestartguide.com/co/comprar-primera-vivienda/"
+    },
+    {
+      "country": "CR",
+      "jurisdiction": "Costa Rica",
+      "guide_type": "expat-buying",
+      "name": "Buying Property in Costa Rica \u2014 Expat Guide",
+      "url": "https://firsthomestartguide.com/costa-rica/buying-property-expat-guide/"
+    },
+    {
+      "country": "CR",
+      "jurisdiction": "Costa Rica",
+      "guide_type": "investment",
+      "name": "Gu\u00eda de Inversi\u00f3n Inmobiliaria en Costa Rica",
+      "url": "https://firsthomestartguide.com/cr/inversion-inmobiliaria/"
+    },
+    {
+      "country": "CR",
+      "jurisdiction": "Costa Rica",
+      "guide_type": "first-home",
+      "name": "Gu\u00eda para Comprar tu Primera Casa en Costa Rica",
+      "url": "https://firsthomestartguide.com/cr/comprar-primera-casa/"
+    },
+    {
+      "country": "CY",
+      "jurisdiction": "Cyprus",
+      "guide_type": "expat-buying",
+      "name": "Buying Property in Cyprus \u2014 Expat Guide",
+      "url": "https://firsthomestartguide.com/cyprus/buying-property-expat-guide/"
+    },
+    {
+      "country": "CY",
+      "jurisdiction": "Cyprus",
+      "guide_type": "first-home",
+      "name": "\u039f\u03b4\u03b7\u03b3\u03cc\u03c2 \u0391\u03b3\u03bf\u03c1\u03ac\u03c2 \u03a0\u03c1\u03ce\u03c4\u03b7\u03c2 \u039a\u03b1\u03c4\u03bf\u03b9\u03ba\u03af\u03b1\u03c2 \u03c3\u03c4\u03b7\u03bd \u039a\u03cd\u03c0\u03c1\u03bf",
+      "url": "https://firsthomestartguide.com/cy/agora-protis-katoikias/"
+    },
+    {
+      "country": "CY",
+      "jurisdiction": "Cyprus",
+      "guide_type": "investment",
+      "name": "\u039f\u03b4\u03b7\u03b3\u03cc\u03c2 \u0395\u03c0\u03ad\u03bd\u03b4\u03c5\u03c3\u03b7\u03c2 \u03c3\u03b5 \u0391\u03ba\u03af\u03bd\u03b7\u03c4\u03b1 \u03c3\u03c4\u03b7\u03bd \u039a\u03cd\u03c0\u03c1\u03bf",
+      "url": "https://firsthomestartguide.com/cy/ependysi-akinita/"
+    },
+    {
+      "country": "CZ",
+      "jurisdiction": "Czech Republic",
+      "guide_type": "expat-buying",
+      "name": "Buying Property in Czech Republic \u2014 Expat Guide",
+      "url": "https://firsthomestartguide.com/czech-republic/buying-property-expat-guide/"
+    },
+    {
+      "country": "CZ",
+      "jurisdiction": "Czech Republic",
+      "guide_type": "investment",
+      "name": "Pr\u016fvodce Investic\u00ed do Nemovitost\u00ed v \u010cesku",
+      "url": "https://firsthomestartguide.com/cz/investice-nemovitosti/"
+    },
+    {
+      "country": "CZ",
+      "jurisdiction": "Czech Republic",
+      "guide_type": "first-home",
+      "name": "Pr\u016fvodce Koup\u00ed Prvn\u00edho Bydlen\u00ed v \u010cesku",
+      "url": "https://firsthomestartguide.com/cz/koupeni-prvniho-bytu/"
+    },
+    {
+      "country": "DE",
+      "jurisdiction": "Germany",
+      "guide_type": "expat-buying",
+      "name": "Buying Property in Germany \u2014 Expat Guide",
+      "url": "https://firsthomestartguide.com/germany/buying-property-expat-guide/"
+    },
+    {
+      "country": "DE",
+      "jurisdiction": "Germany",
+      "guide_type": "first-home",
+      "name": "Ratgeber Erste Immobilie Kaufen in Deutschland",
+      "url": "https://firsthomestartguide.com/de/erste-immobilie-kaufen/"
+    },
+    {
+      "country": "DE",
+      "jurisdiction": "Germany",
+      "guide_type": "investment",
+      "name": "Ratgeber Immobilie als Kapitalanlage",
+      "url": "https://firsthomestartguide.com/de/immobilie-kapitalanlage/"
+    },
+    {
+      "country": "DK",
+      "jurisdiction": "Denmark",
+      "guide_type": "expat-buying",
+      "name": "Buying Property in Denmark \u2014 Expat Guide",
+      "url": "https://firsthomestartguide.com/denmark/buying-property-expat-guide/"
+    },
+    {
+      "country": "DK",
+      "jurisdiction": "Denmark",
+      "guide_type": "investment",
+      "name": "Guide til Ejendomsinvestering i Danmark",
+      "url": "https://firsthomestartguide.com/dk/ejendomsinvestering/"
+    },
+    {
+      "country": "DK",
+      "jurisdiction": "Denmark",
+      "guide_type": "first-home",
+      "name": "Guide til at K\u00f8be din F\u00f8rste Bolig i Danmark",
+      "url": "https://firsthomestartguide.com/dk/koebe-foerste-bolig/"
+    },
+    {
+      "country": "DO",
+      "jurisdiction": "Dominican Republic",
+      "guide_type": "expat-buying",
+      "name": "Buying Property in Dominican Republic \u2014 Expat Guide",
+      "url": "https://firsthomestartguide.com/dominican-republic/buying-property-expat-guide/"
+    },
+    {
+      "country": "DO",
+      "jurisdiction": "Dominican Republic",
+      "guide_type": "investment",
+      "name": "Gu\u00eda de Inversi\u00f3n Inmobiliaria en Rep\u00fablica Dominicana",
+      "url": "https://firsthomestartguide.com/do/inversion-inmobiliaria/"
+    },
+    {
+      "country": "DO",
+      "jurisdiction": "Dominican Republic",
+      "guide_type": "first-home",
+      "name": "Gu\u00eda para Comprar tu Primera Propiedad en Rep\u00fablica Dominicana",
+      "url": "https://firsthomestartguide.com/do/comprar-primera-propiedad/"
+    },
+    {
+      "country": "EC",
+      "jurisdiction": "Ecuador",
+      "guide_type": "expat-buying",
+      "name": "Buying Property in Ecuador \u2014 Expat Guide",
+      "url": "https://firsthomestartguide.com/ecuador/buying-property-expat-guide/"
+    },
+    {
+      "country": "EC",
+      "jurisdiction": "Ecuador",
+      "guide_type": "investment",
+      "name": "Gu\u00eda de Inversi\u00f3n Inmobiliaria en Ecuador",
+      "url": "https://firsthomestartguide.com/ec/inversion-inmobiliaria/"
+    },
+    {
+      "country": "EC",
+      "jurisdiction": "Ecuador",
+      "guide_type": "first-home",
+      "name": "Gu\u00eda para Comprar tu Primera Casa en Ecuador",
+      "url": "https://firsthomestartguide.com/ec/comprar-primera-casa/"
+    },
+    {
+      "country": "ES",
+      "jurisdiction": "Spain",
+      "guide_type": "expat-buying",
+      "name": "Buying Property in Spain \u2014 Expat Guide",
+      "url": "https://firsthomestartguide.com/spain/buying-property-expat-guide/"
+    },
+    {
+      "country": "ES",
+      "jurisdiction": "Spain",
+      "guide_type": "investment",
+      "name": "Gu\u00eda de Inversi\u00f3n Inmobiliaria en Espa\u00f1a",
+      "url": "https://firsthomestartguide.com/es/inversion-inmobiliaria/"
+    },
+    {
+      "country": "ES",
+      "jurisdiction": "Spain",
+      "guide_type": "first-home",
+      "name": "Gu\u00eda para Comprar tu Primera Vivienda en Espa\u00f1a",
+      "url": "https://firsthomestartguide.com/es/comprar-primera-vivienda/"
+    },
+    {
+      "country": "FR",
+      "jurisdiction": "France",
+      "guide_type": "expat-buying",
+      "name": "Buying Property in France \u2014 Expat Guide",
+      "url": "https://firsthomestartguide.com/france/buying-property-expat-guide/"
+    },
+    {
+      "country": "FR",
+      "jurisdiction": "France",
+      "guide_type": "investment",
+      "name": "Guide Investissement Locatif en France",
+      "url": "https://firsthomestartguide.com/fr/investissement-locatif/"
+    },
+    {
+      "country": "FR",
+      "jurisdiction": "France",
+      "guide_type": "first-home",
+      "name": "Guide Premier Achat Immobilier en France",
+      "url": "https://firsthomestartguide.com/fr/premier-achat-immobilier/"
+    },
+    {
+      "country": "GR",
+      "jurisdiction": "Greece",
+      "guide_type": "expat-buying",
+      "name": "Buying Property in Greece \u2014 Expat Guide",
+      "url": "https://firsthomestartguide.com/greece/buying-property-expat-guide/"
+    },
+    {
+      "country": "GR",
+      "jurisdiction": "Greece",
+      "guide_type": "first-home",
+      "name": "\u039f\u03b4\u03b7\u03b3\u03cc\u03c2 \u0391\u03b3\u03bf\u03c1\u03ac\u03c2 \u03a0\u03c1\u03ce\u03c4\u03b7\u03c2 \u039a\u03b1\u03c4\u03bf\u03b9\u03ba\u03af\u03b1\u03c2 \u03c3\u03c4\u03b7\u03bd \u0395\u03bb\u03bb\u03ac\u03b4\u03b1",
+      "url": "https://firsthomestartguide.com/gr/agora-protis-katoikias/"
+    },
+    {
+      "country": "GR",
+      "jurisdiction": "Greece",
+      "guide_type": "investment",
+      "name": "\u039f\u03b4\u03b7\u03b3\u03cc\u03c2 \u0395\u03c0\u03ad\u03bd\u03b4\u03c5\u03c3\u03b7\u03c2 \u03c3\u03b5 \u0391\u03ba\u03af\u03bd\u03b7\u03c4\u03b1 \u03c3\u03c4\u03b7\u03bd \u0395\u03bb\u03bb\u03ac\u03b4\u03b1",
+      "url": "https://firsthomestartguide.com/gr/ependysi-akinita/"
+    },
+    {
+      "country": "HK",
+      "jurisdiction": "Hong Kong",
+      "guide_type": "first-home",
+      "name": "Hong Kong First-Time Home Buyer Guide",
+      "url": "https://firsthomestartguide.com/hk/first-home/"
+    },
+    {
+      "country": "HK",
+      "jurisdiction": "Hong Kong",
+      "guide_type": "investment",
+      "name": "Hong Kong Investment Property Guide",
+      "url": "https://firsthomestartguide.com/hk/investment-property/"
+    },
+    {
+      "country": "HR",
+      "jurisdiction": "Croatia",
+      "guide_type": "expat-buying",
+      "name": "Buying Property in Croatia \u2014 Expat Guide",
+      "url": "https://firsthomestartguide.com/croatia/buying-property-expat-guide/"
+    },
+    {
+      "country": "HR",
+      "jurisdiction": "Croatia",
+      "guide_type": "first-home",
+      "name": "Vodi\u010d za Kupnju Prvog Stana u Hrvatskoj",
+      "url": "https://firsthomestartguide.com/hr/kupnja-prvog-stana/"
+    },
+    {
+      "country": "HR",
+      "jurisdiction": "Croatia",
+      "guide_type": "investment",
+      "name": "Vodi\u010d za Ulaganje u Nekretnine u Hrvatskoj",
+      "url": "https://firsthomestartguide.com/hr/ulaganje-nekretnine/"
+    },
+    {
+      "country": "ID",
+      "jurisdiction": "Indonesia",
+      "guide_type": "expat-buying",
+      "name": "Buying Property in Indonesia \u2014 Foreigner's Guide",
+      "url": "https://firsthomestartguide.com/indonesia/buying-property-foreigner-guide/"
+    },
+    {
+      "country": "ID",
+      "jurisdiction": "Indonesia",
+      "guide_type": "investment",
+      "name": "Panduan Investasi Properti di Indonesia",
+      "url": "https://firsthomestartguide.com/id/investasi-properti/"
+    },
+    {
+      "country": "ID",
+      "jurisdiction": "Indonesia",
+      "guide_type": "first-home",
+      "name": "Panduan Membeli Rumah Pertama di Indonesia",
+      "url": "https://firsthomestartguide.com/id/beli-rumah-pertama/"
+    },
+    {
+      "country": "IE",
+      "jurisdiction": "Ireland",
+      "guide_type": "first-home",
+      "name": "Ireland First-Time Home Buyer Guide",
+      "url": "https://firsthomestartguide.com/ie/first-home/"
+    },
+    {
+      "country": "IE",
+      "jurisdiction": "Ireland",
+      "guide_type": "investment",
+      "name": "Ireland Investment Property Guide",
+      "url": "https://firsthomestartguide.com/ie/investment-property/"
+    },
+    {
+      "country": "IL",
+      "jurisdiction": "Israel",
+      "guide_type": "expat-buying",
+      "name": "Buying Property in Israel \u2014 Expat Guide",
+      "url": "https://firsthomestartguide.com/israel/buying-property-expat-guide/"
+    },
+    {
+      "country": "IL",
+      "jurisdiction": "Israel",
+      "guide_type": "investment",
+      "name": "\u05de\u05d3\u05e8\u05d9\u05da \u05dc\u05d4\u05e9\u05e7\u05e2\u05d4 \u05d1\u05e0\u05d3\u05dc\u05f4\u05df \u05d1\u05d9\u05e9\u05e8\u05d0\u05dc",
+      "url": "https://firsthomestartguide.com/il/real-estate-investment/"
+    },
+    {
+      "country": "IL",
+      "jurisdiction": "Israel",
+      "guide_type": "first-home",
+      "name": "\u05de\u05d3\u05e8\u05d9\u05da \u05dc\u05e8\u05db\u05d9\u05e9\u05ea \u05d3\u05d9\u05e8\u05d4 \u05e8\u05d0\u05e9\u05d5\u05e0\u05d4 \u05d1\u05d9\u05e9\u05e8\u05d0\u05dc",
+      "url": "https://firsthomestartguide.com/il/first-apartment-guide/"
+    },
+    {
+      "country": "IN",
+      "jurisdiction": "India",
+      "guide_type": "expat-buying",
+      "name": "Buying Property in India \u2014 NRI/OCI Guide",
+      "url": "https://firsthomestartguide.com/india/buying-property-nri-guide/"
+    },
+    {
+      "country": "IN",
+      "jurisdiction": "India",
+      "guide_type": "first-home",
+      "name": "\u092a\u0939\u0932\u093e \u0918\u0930 \u0916\u0930\u0940\u0926\u0928\u0947 \u0915\u0940 \u092a\u0942\u0930\u0940 \u0917\u093e\u0907\u0921",
+      "url": "https://firsthomestartguide.com/in/pehla-ghar-guide/"
+    },
+    {
+      "country": "IN",
+      "jurisdiction": "India",
+      "guide_type": "investment",
+      "name": "\u0930\u093f\u092f\u0932 \u090f\u0938\u094d\u091f\u0947\u091f \u0928\u093f\u0935\u0947\u0936 \u0917\u093e\u0907\u0921",
+      "url": "https://firsthomestartguide.com/in/real-estate-investment/"
+    },
+    {
+      "country": "IT",
+      "jurisdiction": "Italy",
+      "guide_type": "expat-buying",
+      "name": "Buying Property in Italy \u2014 Expat Guide",
+      "url": "https://firsthomestartguide.com/italy/buying-property-expat-guide/"
+    },
+    {
+      "country": "IT",
+      "jurisdiction": "Italy",
+      "guide_type": "first-home",
+      "name": "Guida all'Acquisto della Prima Casa in Italia",
+      "url": "https://firsthomestartguide.com/it/acquisto-prima-casa/"
+    },
+    {
+      "country": "IT",
+      "jurisdiction": "Italy",
+      "guide_type": "investment",
+      "name": "Guida all'Investimento Immobiliare in Italia",
+      "url": "https://firsthomestartguide.com/it/investimento-immobiliare/"
+    },
+    {
+      "country": "JM",
+      "jurisdiction": "Jamaica",
+      "guide_type": "first-home",
+      "name": "Jamaica First-Time Home Buyer Guide",
+      "url": "https://firsthomestartguide.com/jm/first-home/"
+    },
+    {
+      "country": "JM",
+      "jurisdiction": "Jamaica",
+      "guide_type": "investment",
+      "name": "Jamaica Investment Property Guide",
+      "url": "https://firsthomestartguide.com/jm/investment-property/"
+    },
+    {
+      "country": "JP",
+      "jurisdiction": "Japan",
+      "guide_type": "expat-buying",
+      "name": "Buying Property in Japan \u2014 Expat Guide",
+      "url": "https://firsthomestartguide.com/japan/buying-property-expat-guide/"
+    },
+    {
+      "country": "JP",
+      "jurisdiction": "Japan",
+      "guide_type": "investment",
+      "name": "\u4e0d\u52d5\u7523\u6295\u8cc7\u30b9\u30bf\u30fc\u30c8\u30ac\u30a4\u30c9",
+      "url": "https://firsthomestartguide.com/jp/fudosan-toshi/"
+    },
+    {
+      "country": "JP",
+      "jurisdiction": "Japan",
+      "guide_type": "first-home",
+      "name": "\u521d\u3081\u3066\u306e\u30de\u30a4\u30db\u30fc\u30e0\u8cfc\u5165\u30ac\u30a4\u30c9",
+      "url": "https://firsthomestartguide.com/jp/hajimete-myhome/"
+    },
+    {
+      "country": "KH",
+      "jurisdiction": "Cambodia",
+      "guide_type": "expat-buying",
+      "name": "Buying Property in Cambodia \u2014 Foreigner's Guide",
+      "url": "https://firsthomestartguide.com/cambodia/buying-property-foreigner-guide/"
+    },
+    {
+      "country": "KR",
+      "jurisdiction": "South Korea",
+      "guide_type": "expat-buying",
+      "name": "Buying Property in South Korea \u2014 Expat Guide",
+      "url": "https://firsthomestartguide.com/south-korea/buying-property-expat-guide/"
+    },
+    {
+      "country": "KR",
+      "jurisdiction": "South Korea",
+      "guide_type": "investment",
+      "name": "\ubd80\ub3d9\uc0b0 \ud22c\uc790 \uac00\uc774\ub4dc",
+      "url": "https://firsthomestartguide.com/kr/real-estate-investment/"
+    },
+    {
+      "country": "KR",
+      "jurisdiction": "South Korea",
+      "guide_type": "first-home",
+      "name": "\uccab \uc8fc\ud0dd \uad6c\ub9e4 \uac00\uc774\ub4dc",
+      "url": "https://firsthomestartguide.com/kr/first-home-guide/"
+    },
+    {
+      "country": "MA",
+      "jurisdiction": "Morocco",
+      "guide_type": "expat-buying",
+      "name": "Buying Property in Morocco \u2014 Expat Guide",
+      "url": "https://firsthomestartguide.com/morocco/buying-property-expat-guide/"
+    },
+    {
+      "country": "MA",
+      "jurisdiction": "Morocco",
+      "guide_type": "first-home",
+      "name": "Guide d'Achat de votre Premier Bien Immobilier au Maroc",
+      "url": "https://firsthomestartguide.com/ma/achat-premier-bien-immobilier/"
+    },
+    {
+      "country": "MA",
+      "jurisdiction": "Morocco",
+      "guide_type": "investment",
+      "name": "Guide d'Investissement Immobilier au Maroc",
+      "url": "https://firsthomestartguide.com/ma/investissement-immobilier/"
+    },
+    {
+      "country": "MX",
+      "jurisdiction": "Mexico",
+      "guide_type": "expat-buying",
+      "name": "Buying Property in Mexico \u2014 Foreigner's Guide",
+      "url": "https://firsthomestartguide.com/mexico/buying-property-foreigner-guide/"
+    },
+    {
+      "country": "MX",
+      "jurisdiction": "Mexico",
+      "guide_type": "investment",
+      "name": "Gu\u00eda de Inversi\u00f3n Inmobiliaria en M\u00e9xico",
+      "url": "https://firsthomestartguide.com/mx/inversion-inmobiliaria/"
+    },
+    {
+      "country": "MX",
+      "jurisdiction": "Mexico",
+      "guide_type": "first-home",
+      "name": "Gu\u00eda para Comprar tu Primera Casa en M\u00e9xico",
+      "url": "https://firsthomestartguide.com/mx/comprar-primera-casa/"
+    },
+    {
+      "country": "MY",
+      "jurisdiction": "Malaysia",
+      "guide_type": "expat-buying",
+      "name": "Buying Property in Malaysia \u2014 Foreigner's Guide",
+      "url": "https://firsthomestartguide.com/malaysia/buying-property-foreigner-guide/"
+    },
+    {
+      "country": "MY",
+      "jurisdiction": "Malaysia",
+      "guide_type": "first-home",
+      "name": "Panduan Membeli Rumah Pertama di Malaysia",
+      "url": "https://firsthomestartguide.com/my/beli-rumah-pertama/"
+    },
+    {
+      "country": "MY",
+      "jurisdiction": "Malaysia",
+      "guide_type": "investment",
+      "name": "Panduan Pelaburan Hartanah di Malaysia",
+      "url": "https://firsthomestartguide.com/my/pelaburan-hartanah/"
+    },
+    {
+      "country": "NA",
+      "jurisdiction": "Namibia",
+      "guide_type": "first-home",
+      "name": "Namibia First-Time Home Buyer Guide",
+      "url": "https://firsthomestartguide.com/na/first-home/"
+    },
+    {
+      "country": "NA",
+      "jurisdiction": "Namibia",
+      "guide_type": "investment",
+      "name": "Namibia Investment Property Guide",
+      "url": "https://firsthomestartguide.com/na/investment-property/"
+    },
+    {
+      "country": "NL",
+      "jurisdiction": "Netherlands",
+      "guide_type": "expat-buying",
+      "name": "Buying Property in the Netherlands \u2014 Expat Guide",
+      "url": "https://firsthomestartguide.com/netherlands/buying-property-expat-guide/"
+    },
+    {
+      "country": "NL",
+      "jurisdiction": "Netherlands",
+      "guide_type": "investment",
+      "name": "Gids voor Vastgoedbelegging in Nederland",
+      "url": "https://firsthomestartguide.com/nl/vastgoedbelegging/"
+    },
+    {
+      "country": "NL",
+      "jurisdiction": "Netherlands",
+      "guide_type": "first-home",
+      "name": "Gids voor je Eerste Woning Kopen in Nederland",
+      "url": "https://firsthomestartguide.com/nl/eerste-woning-kopen/"
+    },
+    {
+      "country": "NO",
+      "jurisdiction": "Norway",
+      "guide_type": "expat-buying",
+      "name": "Buying Property in Norway \u2014 Expat Guide",
+      "url": "https://firsthomestartguide.com/norway/buying-property-expat-guide/"
+    },
+    {
+      "country": "NO",
+      "jurisdiction": "Norway",
+      "guide_type": "investment",
+      "name": "Guide til Eiendomsinvestering i Norge",
+      "url": "https://firsthomestartguide.com/no/eiendomsinvestering/"
+    },
+    {
+      "country": "NO",
+      "jurisdiction": "Norway",
+      "guide_type": "first-home",
+      "name": "Guide til \u00e5 Kj\u00f8pe din F\u00f8rste Bolig i Norge",
+      "url": "https://firsthomestartguide.com/no/kjope-forste-bolig/"
+    },
+    {
+      "country": "NZ",
+      "jurisdiction": "New Zealand",
+      "guide_type": "first-home",
+      "name": "New Zealand First-Time Home Buyer Guide",
+      "url": "https://firsthomestartguide.com/nz/first-home/"
+    },
+    {
+      "country": "NZ",
+      "jurisdiction": "New Zealand",
+      "guide_type": "investment",
+      "name": "New Zealand Investment Property Guide",
+      "url": "https://firsthomestartguide.com/nz/investment-property/"
+    },
+    {
+      "country": "PA",
+      "jurisdiction": "Panama",
+      "guide_type": "expat-buying",
+      "name": "Buying Property in Panama \u2014 Expat Guide",
+      "url": "https://firsthomestartguide.com/panama/buying-property-expat-guide/"
+    },
+    {
+      "country": "PA",
+      "jurisdiction": "Panama",
+      "guide_type": "investment",
+      "name": "Gu\u00eda de Inversi\u00f3n Inmobiliaria en Panam\u00e1",
+      "url": "https://firsthomestartguide.com/pa/inversion-inmobiliaria/"
+    },
+    {
+      "country": "PA",
+      "jurisdiction": "Panama",
+      "guide_type": "first-home",
+      "name": "Gu\u00eda para Comprar tu Primera Propiedad en Panam\u00e1",
+      "url": "https://firsthomestartguide.com/pa/comprar-primera-propiedad/"
+    },
+    {
+      "country": "PH",
+      "jurisdiction": "Philippines",
+      "guide_type": "expat-buying",
+      "name": "Buying Property in the Philippines \u2014 Foreigner's Guide",
+      "url": "https://firsthomestartguide.com/philippines/buying-property-foreigner-guide/"
+    },
+    {
+      "country": "PH",
+      "jurisdiction": "Philippines",
+      "guide_type": "first-home",
+      "name": "Gabay sa Pagbili ng Unang Bahay sa Pilipinas",
+      "url": "https://firsthomestartguide.com/ph/gabay-unang-bahay/"
+    },
+    {
+      "country": "PH",
+      "jurisdiction": "Philippines",
+      "guide_type": "investment",
+      "name": "Gabay sa Real Estate Investment sa Pilipinas",
+      "url": "https://firsthomestartguide.com/ph/real-estate-investment/"
+    },
+    {
+      "country": "PL",
+      "jurisdiction": "Poland",
+      "guide_type": "expat-buying",
+      "name": "Buying Property in Poland \u2014 Expat Guide",
+      "url": "https://firsthomestartguide.com/poland/buying-property-expat-guide/"
+    },
+    {
+      "country": "PL",
+      "jurisdiction": "Poland",
+      "guide_type": "investment",
+      "name": "Poradnik Inwestowania w Nieruchomo\u015bci w Polsce",
+      "url": "https://firsthomestartguide.com/pl/inwestowanie-nieruchomosci/"
+    },
+    {
+      "country": "PL",
+      "jurisdiction": "Poland",
+      "guide_type": "first-home",
+      "name": "Poradnik Kupna Pierwszego Mieszkania w Polsce",
+      "url": "https://firsthomestartguide.com/pl/kupno-pierwszego-mieszkania/"
+    },
+    {
+      "country": "PT",
+      "jurisdiction": "Portugal",
+      "guide_type": "expat-buying",
+      "name": "Buying Property in Portugal \u2014 Expat Guide",
+      "url": "https://firsthomestartguide.com/portugal/buying-property-expat-guide/"
+    },
+    {
+      "country": "PT",
+      "jurisdiction": "Portugal",
+      "guide_type": "investment",
+      "name": "Guia de Investimento Imobili\u00e1rio em Portugal",
+      "url": "https://firsthomestartguide.com/pt/investimento-imobiliario/"
+    },
+    {
+      "country": "PT",
+      "jurisdiction": "Portugal",
+      "guide_type": "first-home",
+      "name": "Guia para Comprar a Primeira Casa em Portugal",
+      "url": "https://firsthomestartguide.com/pt/comprar-primeira-casa/"
+    },
+    {
+      "country": "QA",
+      "jurisdiction": "Qatar",
+      "guide_type": "expat-buying",
+      "name": "Buying Property in Qatar \u2014 Expat Guide",
+      "url": "https://firsthomestartguide.com/qatar/buying-property-expat-guide/"
+    },
+    {
+      "country": "QA",
+      "jurisdiction": "Qatar",
+      "guide_type": "investment",
+      "name": "\u062f\u0644\u064a\u0644 \u0627\u0644\u0627\u0633\u062a\u062b\u0645\u0627\u0631 \u0627\u0644\u0639\u0642\u0627\u0631\u064a \u0641\u064a \u0642\u0637\u0631",
+      "url": "https://firsthomestartguide.com/qa/property-investment/"
+    },
+    {
+      "country": "QA",
+      "jurisdiction": "Qatar",
+      "guide_type": "first-home",
+      "name": "\u062f\u0644\u064a\u0644 \u0634\u0631\u0627\u0621 \u0627\u0644\u0639\u0642\u0627\u0631 \u0627\u0644\u0623\u0648\u0644 \u0641\u064a \u0642\u0637\u0631",
+      "url": "https://firsthomestartguide.com/qa/buying-first-property/"
+    },
+    {
+      "country": "SA",
+      "jurisdiction": "Saudi Arabia",
+      "guide_type": "expat-buying",
+      "name": "Buying Property in Saudi Arabia \u2014 Expat Guide",
+      "url": "https://firsthomestartguide.com/saudi-arabia/buying-property-expat-guide/"
+    },
+    {
+      "country": "SA",
+      "jurisdiction": "Saudi Arabia",
+      "guide_type": "investment",
+      "name": "\u062f\u0644\u064a\u0644 \u0627\u0644\u0627\u0633\u062a\u062b\u0645\u0627\u0631 \u0627\u0644\u0639\u0642\u0627\u0631\u064a \u0641\u064a \u0627\u0644\u0633\u0639\u0648\u062f\u064a\u0629",
+      "url": "https://firsthomestartguide.com/sa/property-investment/"
+    },
+    {
+      "country": "SA",
+      "jurisdiction": "Saudi Arabia",
+      "guide_type": "first-home",
+      "name": "\u062f\u0644\u064a\u0644 \u0634\u0631\u0627\u0621 \u0627\u0644\u0645\u0646\u0632\u0644 \u0627\u0644\u0623\u0648\u0644 \u0641\u064a \u0627\u0644\u0633\u0639\u0648\u062f\u064a\u0629",
+      "url": "https://firsthomestartguide.com/sa/buying-first-home/"
+    },
+    {
+      "country": "SE",
+      "jurisdiction": "Sweden",
+      "guide_type": "expat-buying",
+      "name": "Buying Property in Sweden \u2014 Expat Guide",
+      "url": "https://firsthomestartguide.com/sweden/buying-property-expat-guide/"
+    },
+    {
+      "country": "SE",
+      "jurisdiction": "Sweden",
+      "guide_type": "investment",
+      "name": "Guide till Fastighetsinvestering i Sverige",
+      "url": "https://firsthomestartguide.com/se/fastighetsinvestering/"
+    },
+    {
+      "country": "SE",
+      "jurisdiction": "Sweden",
+      "guide_type": "first-home",
+      "name": "Guide till att K\u00f6pa din F\u00f6rsta Bostad i Sverige",
+      "url": "https://firsthomestartguide.com/se/kopa-forsta-bostad/"
+    },
+    {
+      "country": "SG",
+      "jurisdiction": "Singapore",
+      "guide_type": "first-home",
+      "name": "Singapore First-Time Home Buyer Guide",
+      "url": "https://firsthomestartguide.com/sg/first-home/"
+    },
+    {
+      "country": "SG",
+      "jurisdiction": "Singapore",
+      "guide_type": "investment",
+      "name": "Singapore Investment Property Guide",
+      "url": "https://firsthomestartguide.com/sg/investment-property/"
+    },
+    {
+      "country": "TH",
+      "jurisdiction": "Thailand",
+      "guide_type": "expat-buying",
+      "name": "Buying Property in Thailand \u2014 Foreigner's Guide",
+      "url": "https://firsthomestartguide.com/thailand/buying-property-foreigner-guide/"
+    },
+    {
+      "country": "TH",
+      "jurisdiction": "Thailand",
+      "guide_type": "first-home",
+      "name": "\u0e04\u0e39\u0e48\u0e21\u0e37\u0e2d\u0e0b\u0e37\u0e49\u0e2d\u0e1a\u0e49\u0e32\u0e19\u0e2b\u0e25\u0e31\u0e07\u0e41\u0e23\u0e01",
+      "url": "https://firsthomestartguide.com/th/guide-first-home/"
+    },
+    {
+      "country": "TH",
+      "jurisdiction": "Thailand",
+      "guide_type": "investment",
+      "name": "\u0e04\u0e39\u0e48\u0e21\u0e37\u0e2d\u0e25\u0e07\u0e17\u0e38\u0e19\u0e2d\u0e2a\u0e31\u0e07\u0e2b\u0e32\u0e23\u0e34\u0e21\u0e17\u0e23\u0e31\u0e1e\u0e22\u0e4c",
+      "url": "https://firsthomestartguide.com/th/investment-property-guide/"
+    },
+    {
+      "country": "TR",
+      "jurisdiction": "Turkey",
+      "guide_type": "expat-buying",
+      "name": "Buying Property in Turkey \u2014 Foreigner's Guide",
+      "url": "https://firsthomestartguide.com/turkey/buying-property-foreigner-guide/"
+    },
+    {
+      "country": "TR",
+      "jurisdiction": "Turkey",
+      "guide_type": "investment",
+      "name": "T\u00fcrkiye'de Gayrimenkul Yat\u0131r\u0131m Rehberi",
+      "url": "https://firsthomestartguide.com/tr/gayrimenkul-yatirim/"
+    },
+    {
+      "country": "TR",
+      "jurisdiction": "Turkey",
+      "guide_type": "first-home",
+      "name": "T\u00fcrkiye'de \u0130lk Ev Sat\u0131n Alma Rehberi",
+      "url": "https://firsthomestartguide.com/tr/ilk-ev-satin-alma/"
+    },
+    {
+      "country": "TW",
+      "jurisdiction": "Taiwan",
+      "guide_type": "expat-buying",
+      "name": "Buying Property in Taiwan \u2014 Expat Guide",
+      "url": "https://firsthomestartguide.com/taiwan/buying-property-expat-guide/"
+    },
+    {
+      "country": "TW",
+      "jurisdiction": "Taiwan",
+      "guide_type": "investment",
+      "name": "\u623f\u5730\u7522\u6295\u8cc7\u6307\u5357",
+      "url": "https://firsthomestartguide.com/tw/real-estate-investment/"
+    },
+    {
+      "country": "TW",
+      "jurisdiction": "Taiwan",
+      "guide_type": "first-home",
+      "name": "\u9996\u8cfc\u65cf\u8cb7\u623f\u6307\u5357",
+      "url": "https://firsthomestartguide.com/tw/first-home-guide/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "England",
+      "guide_type": "first-home",
+      "name": "England First-Time Buyer Guide",
+      "url": "https://firsthomestartguide.com/uk/england/first-time-buyer/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "England",
+      "guide_type": "investment",
+      "name": "England Property Investment Guide",
+      "url": "https://firsthomestartguide.com/uk/england/property-investment/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "Northern Ireland",
+      "guide_type": "first-home",
+      "name": "Northern Ireland First-Time Buyer Guide",
+      "url": "https://firsthomestartguide.com/uk/northern-ireland/first-time-buyer/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "Northern Ireland",
+      "guide_type": "investment",
+      "name": "Northern Ireland Property Investment Guide",
+      "url": "https://firsthomestartguide.com/uk/northern-ireland/property-investment/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "Scotland",
+      "guide_type": "first-home",
+      "name": "Scotland First-Time Buyer Guide",
+      "url": "https://firsthomestartguide.com/uk/scotland/first-time-buyer/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "Scotland",
+      "guide_type": "investment",
+      "name": "Scotland Property Investment Guide",
+      "url": "https://firsthomestartguide.com/uk/scotland/property-investment/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "Wales",
+      "guide_type": "first-home",
+      "name": "Wales First-Time Buyer Guide",
+      "url": "https://firsthomestartguide.com/uk/wales/first-time-buyer/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "Wales",
+      "guide_type": "investment",
+      "name": "Wales Property Investment Guide",
+      "url": "https://firsthomestartguide.com/uk/wales/property-investment/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Alabama",
+      "guide_type": "first-home",
+      "name": "Alabama First-Time Home Buyer Guide",
+      "url": "https://firsthomestartguide.com/us/alabama/first-home/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Alabama",
+      "guide_type": "investment",
+      "name": "Alabama Investment Property Guide",
+      "url": "https://firsthomestartguide.com/us/alabama/investment-property/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Alaska",
+      "guide_type": "first-home",
+      "name": "Alaska First-Time Home Buyer Guide",
+      "url": "https://firsthomestartguide.com/us/alaska/first-home/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Alaska",
+      "guide_type": "investment",
+      "name": "Alaska Investment Property Guide",
+      "url": "https://firsthomestartguide.com/us/alaska/investment-property/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Arizona",
+      "guide_type": "first-home",
+      "name": "Arizona First-Time Home Buyer Guide",
+      "url": "https://firsthomestartguide.com/us/arizona/first-home/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Arizona",
+      "guide_type": "investment",
+      "name": "Arizona Investment Property Guide",
+      "url": "https://firsthomestartguide.com/us/arizona/investment-property/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Arkansas",
+      "guide_type": "first-home",
+      "name": "Arkansas First-Time Home Buyer Guide",
+      "url": "https://firsthomestartguide.com/us/arkansas/first-home/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Arkansas",
+      "guide_type": "investment",
+      "name": "Arkansas Investment Property Guide",
+      "url": "https://firsthomestartguide.com/us/arkansas/investment-property/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "California",
+      "guide_type": "first-home",
+      "name": "California First-Time Home Buyer Guide",
+      "url": "https://firsthomestartguide.com/us/california/first-home/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "California",
+      "guide_type": "investment",
+      "name": "California Investment Property Guide",
+      "url": "https://firsthomestartguide.com/us/california/investment-property/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Colorado",
+      "guide_type": "first-home",
+      "name": "Colorado First-Time Home Buyer Guide",
+      "url": "https://firsthomestartguide.com/us/colorado/first-home/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Colorado",
+      "guide_type": "investment",
+      "name": "Colorado Investment Property Guide",
+      "url": "https://firsthomestartguide.com/us/colorado/investment-property/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Connecticut",
+      "guide_type": "first-home",
+      "name": "Connecticut First-Time Home Buyer Guide",
+      "url": "https://firsthomestartguide.com/us/connecticut/first-home/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Connecticut",
+      "guide_type": "investment",
+      "name": "Connecticut Investment Property Guide",
+      "url": "https://firsthomestartguide.com/us/connecticut/investment-property/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Delaware",
+      "guide_type": "first-home",
+      "name": "Delaware First-Time Home Buyer Guide",
+      "url": "https://firsthomestartguide.com/us/delaware/first-home/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Delaware",
+      "guide_type": "investment",
+      "name": "Delaware Investment Property Guide",
+      "url": "https://firsthomestartguide.com/us/delaware/investment-property/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "District of Columbia",
+      "guide_type": "first-home",
+      "name": "District of Columbia First-Time Home Buyer Guide",
+      "url": "https://firsthomestartguide.com/us/district-of-columbia/first-home/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "District of Columbia",
+      "guide_type": "investment",
+      "name": "District of Columbia Investment Property Guide",
+      "url": "https://firsthomestartguide.com/us/district-of-columbia/investment-property/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Florida",
+      "guide_type": "first-home",
+      "name": "Florida First-Time Home Buyer Guide",
+      "url": "https://firsthomestartguide.com/us/florida/first-home/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Florida",
+      "guide_type": "investment",
+      "name": "Florida Investment Property Guide",
+      "url": "https://firsthomestartguide.com/us/florida/investment-property/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Georgia",
+      "guide_type": "first-home",
+      "name": "Georgia First-Time Home Buyer Guide",
+      "url": "https://firsthomestartguide.com/us/georgia/first-home/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Georgia",
+      "guide_type": "investment",
+      "name": "Georgia Investment Property Guide",
+      "url": "https://firsthomestartguide.com/us/georgia/investment-property/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Hawaii",
+      "guide_type": "first-home",
+      "name": "Hawaii First-Time Home Buyer Guide",
+      "url": "https://firsthomestartguide.com/us/hawaii/first-home/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Hawaii",
+      "guide_type": "investment",
+      "name": "Hawaii Investment Property Guide",
+      "url": "https://firsthomestartguide.com/us/hawaii/investment-property/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Idaho",
+      "guide_type": "first-home",
+      "name": "Idaho First-Time Home Buyer Guide",
+      "url": "https://firsthomestartguide.com/us/idaho/first-home/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Idaho",
+      "guide_type": "investment",
+      "name": "Idaho Investment Property Guide",
+      "url": "https://firsthomestartguide.com/us/idaho/investment-property/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Illinois",
+      "guide_type": "first-home",
+      "name": "Illinois First-Time Home Buyer Guide",
+      "url": "https://firsthomestartguide.com/us/illinois/first-home/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Illinois",
+      "guide_type": "investment",
+      "name": "Illinois Investment Property Guide",
+      "url": "https://firsthomestartguide.com/us/illinois/investment-property/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Indiana",
+      "guide_type": "first-home",
+      "name": "Indiana First-Time Home Buyer Guide",
+      "url": "https://firsthomestartguide.com/us/indiana/first-home/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Indiana",
+      "guide_type": "investment",
+      "name": "Indiana Investment Property Guide",
+      "url": "https://firsthomestartguide.com/us/indiana/investment-property/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Iowa",
+      "guide_type": "first-home",
+      "name": "Iowa First-Time Home Buyer Guide",
+      "url": "https://firsthomestartguide.com/us/iowa/first-home/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Iowa",
+      "guide_type": "investment",
+      "name": "Iowa Investment Property Guide",
+      "url": "https://firsthomestartguide.com/us/iowa/investment-property/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Kansas",
+      "guide_type": "first-home",
+      "name": "Kansas First-Time Home Buyer Guide",
+      "url": "https://firsthomestartguide.com/us/kansas/first-home/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Kansas",
+      "guide_type": "investment",
+      "name": "Kansas Investment Property Guide",
+      "url": "https://firsthomestartguide.com/us/kansas/investment-property/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Kentucky",
+      "guide_type": "first-home",
+      "name": "Kentucky First-Time Home Buyer Guide",
+      "url": "https://firsthomestartguide.com/us/kentucky/first-home/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Kentucky",
+      "guide_type": "investment",
+      "name": "Kentucky Investment Property Guide",
+      "url": "https://firsthomestartguide.com/us/kentucky/investment-property/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Louisiana",
+      "guide_type": "first-home",
+      "name": "Louisiana First-Time Home Buyer Guide",
+      "url": "https://firsthomestartguide.com/us/louisiana/first-home/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Louisiana",
+      "guide_type": "investment",
+      "name": "Louisiana Investment Property Guide",
+      "url": "https://firsthomestartguide.com/us/louisiana/investment-property/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Maine",
+      "guide_type": "first-home",
+      "name": "Maine First-Time Home Buyer Guide",
+      "url": "https://firsthomestartguide.com/us/maine/first-home/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Maine",
+      "guide_type": "investment",
+      "name": "Maine Investment Property Guide",
+      "url": "https://firsthomestartguide.com/us/maine/investment-property/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Maryland",
+      "guide_type": "first-home",
+      "name": "Maryland First-Time Home Buyer Guide",
+      "url": "https://firsthomestartguide.com/us/maryland/first-home/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Maryland",
+      "guide_type": "investment",
+      "name": "Maryland Investment Property Guide",
+      "url": "https://firsthomestartguide.com/us/maryland/investment-property/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Massachusetts",
+      "guide_type": "first-home",
+      "name": "Massachusetts First-Time Home Buyer Guide",
+      "url": "https://firsthomestartguide.com/us/massachusetts/first-home/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Massachusetts",
+      "guide_type": "investment",
+      "name": "Massachusetts Investment Property Guide",
+      "url": "https://firsthomestartguide.com/us/massachusetts/investment-property/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Michigan",
+      "guide_type": "first-home",
+      "name": "Michigan First-Time Home Buyer Guide",
+      "url": "https://firsthomestartguide.com/us/michigan/first-home/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Michigan",
+      "guide_type": "investment",
+      "name": "Michigan Investment Property Guide",
+      "url": "https://firsthomestartguide.com/us/michigan/investment-property/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Minnesota",
+      "guide_type": "first-home",
+      "name": "Minnesota First-Time Home Buyer Guide",
+      "url": "https://firsthomestartguide.com/us/minnesota/first-home/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Minnesota",
+      "guide_type": "investment",
+      "name": "Minnesota Investment Property Guide",
+      "url": "https://firsthomestartguide.com/us/minnesota/investment-property/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Mississippi",
+      "guide_type": "first-home",
+      "name": "Mississippi First-Time Home Buyer Guide",
+      "url": "https://firsthomestartguide.com/us/mississippi/first-home/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Mississippi",
+      "guide_type": "investment",
+      "name": "Mississippi Investment Property Guide",
+      "url": "https://firsthomestartguide.com/us/mississippi/investment-property/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Missouri",
+      "guide_type": "first-home",
+      "name": "Missouri First-Time Home Buyer Guide",
+      "url": "https://firsthomestartguide.com/us/missouri/first-home/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Missouri",
+      "guide_type": "investment",
+      "name": "Missouri Investment Property Guide",
+      "url": "https://firsthomestartguide.com/us/missouri/investment-property/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Montana",
+      "guide_type": "first-home",
+      "name": "Montana First-Time Home Buyer Guide",
+      "url": "https://firsthomestartguide.com/us/montana/first-home/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Montana",
+      "guide_type": "investment",
+      "name": "Montana Investment Property Guide",
+      "url": "https://firsthomestartguide.com/us/montana/investment-property/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "National",
+      "guide_type": "guide",
+      "name": "Closing Cost Guide",
+      "url": "https://firsthomestartguide.com/closing-cost-guide/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "National",
+      "guide_type": "guide",
+      "name": "Home Inspection Checklist",
+      "url": "https://firsthomestartguide.com/home-inspection-checklist/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "National",
+      "guide_type": "guide",
+      "name": "Home Maintenance Guide",
+      "url": "https://firsthomestartguide.com/home-maintenance-guide/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "National",
+      "guide_type": "guide",
+      "name": "Homebuyer Checklist",
+      "url": "https://firsthomestartguide.com/homebuyer-checklist/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "National",
+      "guide_type": "guide",
+      "name": "Mortgage Worksheet",
+      "url": "https://firsthomestartguide.com/mortgage-worksheet/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "National",
+      "guide_type": "guide",
+      "name": "Moving Checklist",
+      "url": "https://firsthomestartguide.com/moving-checklist/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Nebraska",
+      "guide_type": "first-home",
+      "name": "Nebraska First-Time Home Buyer Guide",
+      "url": "https://firsthomestartguide.com/us/nebraska/first-home/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Nebraska",
+      "guide_type": "investment",
+      "name": "Nebraska Investment Property Guide",
+      "url": "https://firsthomestartguide.com/us/nebraska/investment-property/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Nevada",
+      "guide_type": "first-home",
+      "name": "Nevada First-Time Home Buyer Guide",
+      "url": "https://firsthomestartguide.com/us/nevada/first-home/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Nevada",
+      "guide_type": "investment",
+      "name": "Nevada Investment Property Guide",
+      "url": "https://firsthomestartguide.com/us/nevada/investment-property/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "New Hampshire",
+      "guide_type": "first-home",
+      "name": "New Hampshire First-Time Home Buyer Guide",
+      "url": "https://firsthomestartguide.com/us/new-hampshire/first-home/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "New Hampshire",
+      "guide_type": "investment",
+      "name": "New Hampshire Investment Property Guide",
+      "url": "https://firsthomestartguide.com/us/new-hampshire/investment-property/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "New Jersey",
+      "guide_type": "first-home",
+      "name": "New Jersey First-Time Home Buyer Guide",
+      "url": "https://firsthomestartguide.com/us/new-jersey/first-home/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "New Jersey",
+      "guide_type": "investment",
+      "name": "New Jersey Investment Property Guide",
+      "url": "https://firsthomestartguide.com/us/new-jersey/investment-property/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "New Mexico",
+      "guide_type": "first-home",
+      "name": "New Mexico First-Time Home Buyer Guide",
+      "url": "https://firsthomestartguide.com/us/new-mexico/first-home/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "New Mexico",
+      "guide_type": "investment",
+      "name": "New Mexico Investment Property Guide",
+      "url": "https://firsthomestartguide.com/us/new-mexico/investment-property/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "New York",
+      "guide_type": "first-home",
+      "name": "New York First-Time Home Buyer Guide",
+      "url": "https://firsthomestartguide.com/us/new-york/first-home/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "New York",
+      "guide_type": "investment",
+      "name": "New York Investment Property Guide",
+      "url": "https://firsthomestartguide.com/us/new-york/investment-property/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "North Carolina",
+      "guide_type": "first-home",
+      "name": "North Carolina First-Time Home Buyer Guide",
+      "url": "https://firsthomestartguide.com/us/north-carolina/first-home/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "North Carolina",
+      "guide_type": "investment",
+      "name": "North Carolina Investment Property Guide",
+      "url": "https://firsthomestartguide.com/us/north-carolina/investment-property/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "North Dakota",
+      "guide_type": "first-home",
+      "name": "North Dakota First-Time Home Buyer Guide",
+      "url": "https://firsthomestartguide.com/us/north-dakota/first-home/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "North Dakota",
+      "guide_type": "investment",
+      "name": "North Dakota Investment Property Guide",
+      "url": "https://firsthomestartguide.com/us/north-dakota/investment-property/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Ohio",
+      "guide_type": "first-home",
+      "name": "Ohio First-Time Home Buyer Guide",
+      "url": "https://firsthomestartguide.com/us/ohio/first-home/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Ohio",
+      "guide_type": "investment",
+      "name": "Ohio Investment Property Guide",
+      "url": "https://firsthomestartguide.com/us/ohio/investment-property/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Oklahoma",
+      "guide_type": "first-home",
+      "name": "Oklahoma First-Time Home Buyer Guide",
+      "url": "https://firsthomestartguide.com/us/oklahoma/first-home/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Oklahoma",
+      "guide_type": "investment",
+      "name": "Oklahoma Investment Property Guide",
+      "url": "https://firsthomestartguide.com/us/oklahoma/investment-property/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Oregon",
+      "guide_type": "first-home",
+      "name": "Oregon First-Time Home Buyer Guide",
+      "url": "https://firsthomestartguide.com/us/oregon/first-home/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Oregon",
+      "guide_type": "investment",
+      "name": "Oregon Investment Property Guide",
+      "url": "https://firsthomestartguide.com/us/oregon/investment-property/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Pennsylvania",
+      "guide_type": "first-home",
+      "name": "Pennsylvania First-Time Home Buyer Guide",
+      "url": "https://firsthomestartguide.com/us/pennsylvania/first-home/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Pennsylvania",
+      "guide_type": "investment",
+      "name": "Pennsylvania Investment Property Guide",
+      "url": "https://firsthomestartguide.com/us/pennsylvania/investment-property/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Rhode Island",
+      "guide_type": "first-home",
+      "name": "Rhode Island First-Time Home Buyer Guide",
+      "url": "https://firsthomestartguide.com/us/rhode-island/first-home/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Rhode Island",
+      "guide_type": "investment",
+      "name": "Rhode Island Investment Property Guide",
+      "url": "https://firsthomestartguide.com/us/rhode-island/investment-property/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "South Carolina",
+      "guide_type": "first-home",
+      "name": "South Carolina First-Time Home Buyer Guide",
+      "url": "https://firsthomestartguide.com/us/south-carolina/first-home/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "South Carolina",
+      "guide_type": "investment",
+      "name": "South Carolina Investment Property Guide",
+      "url": "https://firsthomestartguide.com/us/south-carolina/investment-property/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "South Dakota",
+      "guide_type": "first-home",
+      "name": "South Dakota First-Time Home Buyer Guide",
+      "url": "https://firsthomestartguide.com/us/south-dakota/first-home/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "South Dakota",
+      "guide_type": "investment",
+      "name": "South Dakota Investment Property Guide",
+      "url": "https://firsthomestartguide.com/us/south-dakota/investment-property/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Tennessee",
+      "guide_type": "first-home",
+      "name": "Tennessee First-Time Home Buyer Guide",
+      "url": "https://firsthomestartguide.com/us/tennessee/first-home/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Tennessee",
+      "guide_type": "investment",
+      "name": "Tennessee Investment Property Guide",
+      "url": "https://firsthomestartguide.com/us/tennessee/investment-property/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Texas",
+      "guide_type": "first-home",
+      "name": "Texas First-Time Home Buyer Guide",
+      "url": "https://firsthomestartguide.com/us/texas/first-home/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Texas",
+      "guide_type": "investment",
+      "name": "Texas Investment Property Guide",
+      "url": "https://firsthomestartguide.com/us/texas/investment-property/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Utah",
+      "guide_type": "first-home",
+      "name": "Utah First-Time Home Buyer Guide",
+      "url": "https://firsthomestartguide.com/us/utah/first-home/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Utah",
+      "guide_type": "investment",
+      "name": "Utah Investment Property Guide",
+      "url": "https://firsthomestartguide.com/us/utah/investment-property/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Vermont",
+      "guide_type": "first-home",
+      "name": "Vermont First-Time Home Buyer Guide",
+      "url": "https://firsthomestartguide.com/us/vermont/first-home/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Vermont",
+      "guide_type": "investment",
+      "name": "Vermont Investment Property Guide",
+      "url": "https://firsthomestartguide.com/us/vermont/investment-property/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Virginia",
+      "guide_type": "first-home",
+      "name": "Virginia First-Time Home Buyer Guide",
+      "url": "https://firsthomestartguide.com/us/virginia/first-home/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Virginia",
+      "guide_type": "investment",
+      "name": "Virginia Investment Property Guide",
+      "url": "https://firsthomestartguide.com/us/virginia/investment-property/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Washington",
+      "guide_type": "first-home",
+      "name": "Washington First-Time Home Buyer Guide",
+      "url": "https://firsthomestartguide.com/us/washington/first-home/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Washington",
+      "guide_type": "investment",
+      "name": "Washington Investment Property Guide",
+      "url": "https://firsthomestartguide.com/us/washington/investment-property/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "West Virginia",
+      "guide_type": "first-home",
+      "name": "West Virginia First-Time Home Buyer Guide",
+      "url": "https://firsthomestartguide.com/us/west-virginia/first-home/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "West Virginia",
+      "guide_type": "investment",
+      "name": "West Virginia Investment Property Guide",
+      "url": "https://firsthomestartguide.com/us/west-virginia/investment-property/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Wisconsin",
+      "guide_type": "first-home",
+      "name": "Wisconsin First-Time Home Buyer Guide",
+      "url": "https://firsthomestartguide.com/us/wisconsin/first-home/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Wisconsin",
+      "guide_type": "investment",
+      "name": "Wisconsin Investment Property Guide",
+      "url": "https://firsthomestartguide.com/us/wisconsin/investment-property/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Wyoming",
+      "guide_type": "first-home",
+      "name": "Wyoming First-Time Home Buyer Guide",
+      "url": "https://firsthomestartguide.com/us/wyoming/first-home/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Wyoming",
+      "guide_type": "investment",
+      "name": "Wyoming Investment Property Guide",
+      "url": "https://firsthomestartguide.com/us/wyoming/investment-property/"
+    },
+    {
+      "country": "UY",
+      "jurisdiction": "Uruguay",
+      "guide_type": "expat-buying",
+      "name": "Buying Property in Uruguay \u2014 Expat Guide",
+      "url": "https://firsthomestartguide.com/uruguay/buying-property-expat-guide/"
+    },
+    {
+      "country": "UY",
+      "jurisdiction": "Uruguay",
+      "guide_type": "investment",
+      "name": "Gu\u00eda de Inversi\u00f3n Inmobiliaria en Uruguay",
+      "url": "https://firsthomestartguide.com/uy/inversion-inmobiliaria/"
+    },
+    {
+      "country": "UY",
+      "jurisdiction": "Uruguay",
+      "guide_type": "first-home",
+      "name": "Gu\u00eda para Comprar tu Primera Vivienda en Uruguay",
+      "url": "https://firsthomestartguide.com/uy/comprar-primera-vivienda/"
+    },
+    {
+      "country": "VN",
+      "jurisdiction": "Vietnam",
+      "guide_type": "expat-buying",
+      "name": "Buying Property in Vietnam \u2014 Foreigner's Guide",
+      "url": "https://firsthomestartguide.com/vietnam/buying-property-foreigner-guide/"
+    },
+    {
+      "country": "VN",
+      "jurisdiction": "Vietnam",
+      "guide_type": "first-home",
+      "name": "H\u01b0\u1edbng D\u1eabn Mua Nh\u00e0 L\u1ea7n \u0110\u1ea7u t\u1ea1i Vi\u1ec7t Nam",
+      "url": "https://firsthomestartguide.com/vn/mua-nha-lan-dau/"
+    },
+    {
+      "country": "VN",
+      "jurisdiction": "Vietnam",
+      "guide_type": "investment",
+      "name": "H\u01b0\u1edbng D\u1eabn \u0110\u1ea7u T\u01b0 B\u1ea5t \u0110\u1ed9ng S\u1ea3n t\u1ea1i Vi\u1ec7t Nam",
+      "url": "https://firsthomestartguide.com/vn/dau-tu-bat-dong-san/"
+    },
+    {
+      "country": "ZA",
+      "jurisdiction": "South Africa",
+      "guide_type": "first-home",
+      "name": "South Africa First-Time Home Buyer Guide",
+      "url": "https://firsthomestartguide.com/za/first-home/"
+    },
+    {
+      "country": "ZA",
+      "jurisdiction": "South Africa",
+      "guide_type": "investment",
+      "name": "South Africa Investment Property Guide",
+      "url": "https://firsthomestartguide.com/za/investment-property/"
+    }
+  ]
+}

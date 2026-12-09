@@ -1,0 +1,25 @@
+{
+  "umbrella": "wage-claims",
+  "site_name": "Wage Claim Start Guide",
+  "domain": "wageclaimstartguide.com",
+  "canonical_directory": "https://wageclaimstartguide.com/blog/wage-claims-reference-directory-2026",
+  "updated": "2026-12-09",
+  "license": "CC-BY-4.0",
+  "record_count": 2,
+  "records": [
+    {
+      "country": "UK",
+      "jurisdiction": "United Kingdom",
+      "guide_type": "tribunal-claims",
+      "name": "UK ACAS Early Conciliation: 12-Week Notification, Time Limits and Certificate",
+      "url": "https://wageclaimstartguide.com/uk/acas-early-conciliation/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "United Kingdom",
+      "guide_type": "tribunal-claims",
+      "name": "UK Employment Tribunal ET1 Form: Filing an Unpaid Wages Claim Step by Step",
+      "url": "https://wageclaimstartguide.com/uk/et1-unpaid-wages-claim/"
+    }
+  ]
+}

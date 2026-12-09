@@ -1,0 +1,1012 @@
+{
+  "umbrella": "unemployment",
+  "site_name": "Unemployment Start Guide",
+  "domain": "unemploymentstartguide.com",
+  "canonical_directory": "https://unemploymentstartguide.com/blog/unemployment-reference-directory-2026",
+  "updated": "2026-12-09",
+  "license": "CC-BY-4.0",
+  "record_count": 143,
+  "records": [
+    {
+      "country": "AU",
+      "jurisdiction": "Australia",
+      "guide_type": "appeal",
+      "name": "Centrelink Debts After JobSeeker: Checking, Challenging and Repaying",
+      "url": "https://unemploymentstartguide.com/au/centrelink-debts/"
+    },
+    {
+      "country": "AU",
+      "jurisdiction": "Australia",
+      "guide_type": "appeal",
+      "name": "Challenging a Centrelink Decision: Internal Review and the Administrative Review Tribunal",
+      "url": "https://unemploymentstartguide.com/au/centrelink-review-and-art/"
+    },
+    {
+      "country": "AU",
+      "jurisdiction": "Australia",
+      "guide_type": "claim",
+      "name": "Claiming JobSeeker Payment in Australia: A Step-by-Step Guide",
+      "url": "https://unemploymentstartguide.com/au/jobseeker-payment/"
+    },
+    {
+      "country": "AU",
+      "jurisdiction": "Australia",
+      "guide_type": "claim",
+      "name": "Mutual Obligations on JobSeeker: Workforce Australia, Points and Payment Suspensions",
+      "url": "https://unemploymentstartguide.com/au/mutual-obligations/"
+    },
+    {
+      "country": "CA",
+      "jurisdiction": "Canada",
+      "guide_type": "claim",
+      "name": "Applying for EI Regular Benefits in Canada: A Step-by-Step Guide",
+      "url": "https://unemploymentstartguide.com/ca/ei-regular-benefits/"
+    },
+    {
+      "country": "CA",
+      "jurisdiction": "Canada",
+      "guide_type": "situation",
+      "name": "EI After Quitting or Being Fired: Just Cause and Misconduct Rules in Canada",
+      "url": "https://unemploymentstartguide.com/ca/ei-after-quitting-or-dismissal/"
+    },
+    {
+      "country": "CA",
+      "jurisdiction": "Canada",
+      "guide_type": "appeal",
+      "name": "EI Overpayments in Canada: Notices of Debt, Write-Offs and Repayment",
+      "url": "https://unemploymentstartguide.com/ca/ei-overpayments/"
+    },
+    {
+      "country": "CA",
+      "jurisdiction": "Canada",
+      "guide_type": "appeal",
+      "name": "EI Reconsideration and the Social Security Tribunal: Appealing an EI Decision",
+      "url": "https://unemploymentstartguide.com/ca/ei-reconsideration-and-tribunal/"
+    },
+    {
+      "country": "CA",
+      "jurisdiction": "Canada",
+      "guide_type": "situation",
+      "name": "EI and Severance, Vacation Pay and Separation Money in Canada",
+      "url": "https://unemploymentstartguide.com/ca/ei-severance-and-vacation-pay/"
+    },
+    {
+      "country": "CA",
+      "jurisdiction": "Canada",
+      "guide_type": "claim",
+      "name": "Record of Employment Problems and Your EI Claim: Missing, Late or Wrong ROEs",
+      "url": "https://unemploymentstartguide.com/ca/record-of-employment-problems/"
+    },
+    {
+      "country": "IE",
+      "jurisdiction": "Ireland",
+      "guide_type": "appeal",
+      "name": "Appealing a Jobseeker Decision in Ireland: Review and the Social Welfare Appeals Office",
+      "url": "https://unemploymentstartguide.com/ie/social-welfare-appeals/"
+    },
+    {
+      "country": "IE",
+      "jurisdiction": "Ireland",
+      "guide_type": "claim",
+      "name": "Jobseeker's Allowance in Ireland: The Means Test and How to Claim",
+      "url": "https://unemploymentstartguide.com/ie/jobseekers-allowance/"
+    },
+    {
+      "country": "IE",
+      "jurisdiction": "Ireland",
+      "guide_type": "claim",
+      "name": "Jobseeker's Benefit and Pay-Related Benefit in Ireland: How to Claim",
+      "url": "https://unemploymentstartguide.com/ie/jobseekers-benefit/"
+    },
+    {
+      "country": "NZ",
+      "jurisdiction": "New Zealand",
+      "guide_type": "claim",
+      "name": "Applying for Jobseeker Support in New Zealand: A Step-by-Step Guide",
+      "url": "https://unemploymentstartguide.com/nz/jobseeker-support/"
+    },
+    {
+      "country": "NZ",
+      "jurisdiction": "New Zealand",
+      "guide_type": "appeal",
+      "name": "Challenging a Work and Income Decision: Review of Decision and the Appeal Authority",
+      "url": "https://unemploymentstartguide.com/nz/review-of-decision/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "United Kingdom",
+      "guide_type": "claim",
+      "name": "New Style Jobseeker's Allowance: How to Claim After Losing Your Job",
+      "url": "https://unemploymentstartguide.com/uk/new-style-jsa/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "United Kingdom",
+      "guide_type": "claim",
+      "name": "Universal Credit After Losing Your Job: Claiming, Payments and Work Search",
+      "url": "https://unemploymentstartguide.com/uk/universal-credit-after-job-loss/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "United Kingdom",
+      "guide_type": "appeal",
+      "name": "Universal Credit Overpayments: Challenging and Repaying a DWP Debt",
+      "url": "https://unemploymentstartguide.com/uk/universal-credit-overpayments/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "United Kingdom",
+      "guide_type": "appeal",
+      "name": "Universal Credit and JSA Sanctions: Mandatory Reconsideration and Appeals",
+      "url": "https://unemploymentstartguide.com/uk/sanctions-and-mandatory-reconsideration/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Alabama",
+      "guide_type": "claim",
+      "name": "Filing for Unemployment in Alabama: Claims, Weekly Certification and Work Search",
+      "url": "https://unemploymentstartguide.com/us/alabama/claim/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Alabama",
+      "guide_type": "appeal",
+      "name": "Unemployment Appeals in Alabama: Denials, Hearings and Overpayments",
+      "url": "https://unemploymentstartguide.com/us/alabama/appeal/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Alaska",
+      "guide_type": "claim",
+      "name": "Filing for Unemployment in Alaska: Claims, Weekly Certification and Work Search",
+      "url": "https://unemploymentstartguide.com/us/alaska/claim/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Alaska",
+      "guide_type": "appeal",
+      "name": "Unemployment Appeals in Alaska: Denials, Hearings and Overpayments",
+      "url": "https://unemploymentstartguide.com/us/alaska/appeal/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Arizona",
+      "guide_type": "claim",
+      "name": "Filing for Unemployment in Arizona: Claims, Weekly Certification and Work Search",
+      "url": "https://unemploymentstartguide.com/us/arizona/claim/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Arizona",
+      "guide_type": "appeal",
+      "name": "Unemployment Appeals in Arizona: Denials, Hearings and Overpayments",
+      "url": "https://unemploymentstartguide.com/us/arizona/appeal/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Arkansas",
+      "guide_type": "claim",
+      "name": "Filing for Unemployment in Arkansas: Claims, Weekly Certification and Work Search",
+      "url": "https://unemploymentstartguide.com/us/arkansas/claim/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Arkansas",
+      "guide_type": "appeal",
+      "name": "Unemployment Appeals in Arkansas: Denials, Hearings and Overpayments",
+      "url": "https://unemploymentstartguide.com/us/arkansas/appeal/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "California",
+      "guide_type": "disability-insurance",
+      "name": "California SDI Claim: Filing with EDD, the Medical Certification and Getting Paid",
+      "url": "https://unemploymentstartguide.com/us/california/disability-insurance-claim/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "California",
+      "guide_type": "disability-insurance",
+      "name": "California SDI Denied: Appealing an EDD Disability Decision to the CUIAB",
+      "url": "https://unemploymentstartguide.com/us/california/disability-insurance-appeal/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "California",
+      "guide_type": "disability-insurance",
+      "name": "California SDI Overpayment Notice: Appeals, Waivers and Repayment",
+      "url": "https://unemploymentstartguide.com/us/california/disability-insurance-overpayment/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "California",
+      "guide_type": "disability-insurance",
+      "name": "California SDI Pending, Independent Medical Exam or Running Out: Extensions and Re-Certification",
+      "url": "https://unemploymentstartguide.com/us/california/disability-insurance-ime-extension/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "California",
+      "guide_type": "claim",
+      "name": "Filing for Unemployment in California: Claims, Weekly Certification and Work Search",
+      "url": "https://unemploymentstartguide.com/us/california/claim/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "California",
+      "guide_type": "appeal",
+      "name": "Unemployment Appeals in California: Denials, Hearings and Overpayments",
+      "url": "https://unemploymentstartguide.com/us/california/appeal/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Colorado",
+      "guide_type": "disability-insurance",
+      "name": "Colorado FAMLI Medical Leave for Your Own Health: The Claim, Certification and Appeals",
+      "url": "https://unemploymentstartguide.com/us/colorado/paid-medical-leave/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Colorado",
+      "guide_type": "claim",
+      "name": "Filing for Unemployment in Colorado: Claims, Weekly Certification and Work Search",
+      "url": "https://unemploymentstartguide.com/us/colorado/claim/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Colorado",
+      "guide_type": "appeal",
+      "name": "Unemployment Appeals in Colorado: Denials, Hearings and Overpayments",
+      "url": "https://unemploymentstartguide.com/us/colorado/appeal/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Connecticut",
+      "guide_type": "claim",
+      "name": "Filing for Unemployment in Connecticut: Claims, Weekly Certification and Work Search",
+      "url": "https://unemploymentstartguide.com/us/connecticut/claim/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Connecticut",
+      "guide_type": "appeal",
+      "name": "Unemployment Appeals in Connecticut: Denials, Hearings and Overpayments",
+      "url": "https://unemploymentstartguide.com/us/connecticut/appeal/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Delaware",
+      "guide_type": "claim",
+      "name": "Filing for Unemployment in Delaware: Claims, Weekly Certification and Work Search",
+      "url": "https://unemploymentstartguide.com/us/delaware/claim/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Delaware",
+      "guide_type": "appeal",
+      "name": "Unemployment Appeals in Delaware: Denials, Hearings and Overpayments",
+      "url": "https://unemploymentstartguide.com/us/delaware/appeal/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "District of Columbia",
+      "guide_type": "claim",
+      "name": "Filing for Unemployment in District of Columbia: Claims, Weekly Certification and Work Search",
+      "url": "https://unemploymentstartguide.com/us/district-of-columbia/claim/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "District of Columbia",
+      "guide_type": "appeal",
+      "name": "Unemployment Appeals in District of Columbia: Denials, Hearings and Overpayments",
+      "url": "https://unemploymentstartguide.com/us/district-of-columbia/appeal/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Florida",
+      "guide_type": "claim",
+      "name": "Filing for Unemployment in Florida: Claims, Weekly Certification and Work Search",
+      "url": "https://unemploymentstartguide.com/us/florida/claim/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Florida",
+      "guide_type": "appeal",
+      "name": "Unemployment Appeals in Florida: Denials, Hearings and Overpayments",
+      "url": "https://unemploymentstartguide.com/us/florida/appeal/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Georgia",
+      "guide_type": "claim",
+      "name": "Filing for Unemployment in Georgia: Claims, Weekly Certification and Work Search",
+      "url": "https://unemploymentstartguide.com/us/georgia/claim/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Georgia",
+      "guide_type": "appeal",
+      "name": "Unemployment Appeals in Georgia: Denials, Hearings and Overpayments",
+      "url": "https://unemploymentstartguide.com/us/georgia/appeal/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Hawaii",
+      "guide_type": "claim",
+      "name": "Filing for Unemployment in Hawaii: Claims, Weekly Certification and Work Search",
+      "url": "https://unemploymentstartguide.com/us/hawaii/claim/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Hawaii",
+      "guide_type": "disability-insurance",
+      "name": "Hawaii Temporary Disability Insurance: The TDI-45 Claim, a Carrier's Denial and the DLIR Route",
+      "url": "https://unemploymentstartguide.com/us/hawaii/temporary-disability/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Hawaii",
+      "guide_type": "appeal",
+      "name": "Unemployment Appeals in Hawaii: Denials, Hearings and Overpayments",
+      "url": "https://unemploymentstartguide.com/us/hawaii/appeal/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Idaho",
+      "guide_type": "claim",
+      "name": "Filing for Unemployment in Idaho: Claims, Weekly Certification and Work Search",
+      "url": "https://unemploymentstartguide.com/us/idaho/claim/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Idaho",
+      "guide_type": "appeal",
+      "name": "Unemployment Appeals in Idaho: Denials, Hearings and Overpayments",
+      "url": "https://unemploymentstartguide.com/us/idaho/appeal/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Illinois",
+      "guide_type": "claim",
+      "name": "Filing for Unemployment in Illinois: Claims, Weekly Certification and Work Search",
+      "url": "https://unemploymentstartguide.com/us/illinois/claim/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Illinois",
+      "guide_type": "appeal",
+      "name": "Unemployment Appeals in Illinois: Denials, Hearings and Overpayments",
+      "url": "https://unemploymentstartguide.com/us/illinois/appeal/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Indiana",
+      "guide_type": "claim",
+      "name": "Filing for Unemployment in Indiana: Claims, Weekly Certification and Work Search",
+      "url": "https://unemploymentstartguide.com/us/indiana/claim/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Indiana",
+      "guide_type": "appeal",
+      "name": "Unemployment Appeals in Indiana: Denials, Hearings and Overpayments",
+      "url": "https://unemploymentstartguide.com/us/indiana/appeal/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Iowa",
+      "guide_type": "claim",
+      "name": "Filing for Unemployment in Iowa: Claims, Weekly Certification and Work Search",
+      "url": "https://unemploymentstartguide.com/us/iowa/claim/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Iowa",
+      "guide_type": "appeal",
+      "name": "Unemployment Appeals in Iowa: Denials, Hearings and Overpayments",
+      "url": "https://unemploymentstartguide.com/us/iowa/appeal/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Kansas",
+      "guide_type": "claim",
+      "name": "Filing for Unemployment in Kansas: Claims, Weekly Certification and Work Search",
+      "url": "https://unemploymentstartguide.com/us/kansas/claim/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Kansas",
+      "guide_type": "appeal",
+      "name": "Unemployment Appeals in Kansas: Denials, Hearings and Overpayments",
+      "url": "https://unemploymentstartguide.com/us/kansas/appeal/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Kentucky",
+      "guide_type": "claim",
+      "name": "Filing for Unemployment in Kentucky: Claims, Weekly Certification and Work Search",
+      "url": "https://unemploymentstartguide.com/us/kentucky/claim/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Kentucky",
+      "guide_type": "appeal",
+      "name": "Unemployment Appeals in Kentucky: Denials, Hearings and Overpayments",
+      "url": "https://unemploymentstartguide.com/us/kentucky/appeal/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Louisiana",
+      "guide_type": "claim",
+      "name": "Filing for Unemployment in Louisiana: Claims, Weekly Certification and Work Search",
+      "url": "https://unemploymentstartguide.com/us/louisiana/claim/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Louisiana",
+      "guide_type": "appeal",
+      "name": "Unemployment Appeals in Louisiana: Denials, Hearings and Overpayments",
+      "url": "https://unemploymentstartguide.com/us/louisiana/appeal/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Maine",
+      "guide_type": "claim",
+      "name": "Filing for Unemployment in Maine: Claims, Weekly Certification and Work Search",
+      "url": "https://unemploymentstartguide.com/us/maine/claim/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Maine",
+      "guide_type": "appeal",
+      "name": "Unemployment Appeals in Maine: Denials, Hearings and Overpayments",
+      "url": "https://unemploymentstartguide.com/us/maine/appeal/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Maryland",
+      "guide_type": "claim",
+      "name": "Filing for Unemployment in Maryland: Claims, Weekly Certification and Work Search",
+      "url": "https://unemploymentstartguide.com/us/maryland/claim/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Maryland",
+      "guide_type": "appeal",
+      "name": "Unemployment Appeals in Maryland: Denials, Hearings and Overpayments",
+      "url": "https://unemploymentstartguide.com/us/maryland/appeal/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Massachusetts",
+      "guide_type": "claim",
+      "name": "Filing for Unemployment in Massachusetts: Claims, Weekly Certification and Work Search",
+      "url": "https://unemploymentstartguide.com/us/massachusetts/claim/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Massachusetts",
+      "guide_type": "appeal",
+      "name": "Unemployment Appeals in Massachusetts: Denials, Hearings and Overpayments",
+      "url": "https://unemploymentstartguide.com/us/massachusetts/appeal/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Michigan",
+      "guide_type": "claim",
+      "name": "Filing for Unemployment in Michigan: Claims, Weekly Certification and Work Search",
+      "url": "https://unemploymentstartguide.com/us/michigan/claim/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Michigan",
+      "guide_type": "appeal",
+      "name": "Unemployment Appeals in Michigan: Denials, Hearings and Overpayments",
+      "url": "https://unemploymentstartguide.com/us/michigan/appeal/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Minnesota",
+      "guide_type": "claim",
+      "name": "Filing for Unemployment in Minnesota: Claims, Weekly Certification and Work Search",
+      "url": "https://unemploymentstartguide.com/us/minnesota/claim/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Minnesota",
+      "guide_type": "appeal",
+      "name": "Unemployment Appeals in Minnesota: Denials, Hearings and Overpayments",
+      "url": "https://unemploymentstartguide.com/us/minnesota/appeal/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Mississippi",
+      "guide_type": "claim",
+      "name": "Filing for Unemployment in Mississippi: Claims, Weekly Certification and Work Search",
+      "url": "https://unemploymentstartguide.com/us/mississippi/claim/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Mississippi",
+      "guide_type": "appeal",
+      "name": "Unemployment Appeals in Mississippi: Denials, Hearings and Overpayments",
+      "url": "https://unemploymentstartguide.com/us/mississippi/appeal/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Missouri",
+      "guide_type": "claim",
+      "name": "Filing for Unemployment in Missouri: Claims, Weekly Certification and Work Search",
+      "url": "https://unemploymentstartguide.com/us/missouri/claim/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Missouri",
+      "guide_type": "appeal",
+      "name": "Unemployment Appeals in Missouri: Denials, Hearings and Overpayments",
+      "url": "https://unemploymentstartguide.com/us/missouri/appeal/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Montana",
+      "guide_type": "claim",
+      "name": "Filing for Unemployment in Montana: Claims, Weekly Certification and Work Search",
+      "url": "https://unemploymentstartguide.com/us/montana/claim/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Montana",
+      "guide_type": "appeal",
+      "name": "Unemployment Appeals in Montana: Denials, Hearings and Overpayments",
+      "url": "https://unemploymentstartguide.com/us/montana/appeal/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Nebraska",
+      "guide_type": "claim",
+      "name": "Filing for Unemployment in Nebraska: Claims, Weekly Certification and Work Search",
+      "url": "https://unemploymentstartguide.com/us/nebraska/claim/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Nebraska",
+      "guide_type": "appeal",
+      "name": "Unemployment Appeals in Nebraska: Denials, Hearings and Overpayments",
+      "url": "https://unemploymentstartguide.com/us/nebraska/appeal/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Nevada",
+      "guide_type": "claim",
+      "name": "Filing for Unemployment in Nevada: Claims, Weekly Certification and Work Search",
+      "url": "https://unemploymentstartguide.com/us/nevada/claim/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Nevada",
+      "guide_type": "appeal",
+      "name": "Unemployment Appeals in Nevada: Denials, Hearings and Overpayments",
+      "url": "https://unemploymentstartguide.com/us/nevada/appeal/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "New Hampshire",
+      "guide_type": "claim",
+      "name": "Filing for Unemployment in New Hampshire: Claims, Weekly Certification and Work Search",
+      "url": "https://unemploymentstartguide.com/us/new-hampshire/claim/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "New Hampshire",
+      "guide_type": "appeal",
+      "name": "Unemployment Appeals in New Hampshire: Denials, Hearings and Overpayments",
+      "url": "https://unemploymentstartguide.com/us/new-hampshire/appeal/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "New Jersey",
+      "guide_type": "claim",
+      "name": "Filing for Unemployment in New Jersey: Claims, Weekly Certification and Work Search",
+      "url": "https://unemploymentstartguide.com/us/new-jersey/claim/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "New Jersey",
+      "guide_type": "disability-insurance",
+      "name": "New Jersey Temporary Disability Benefits: State Plan or Private Plan, the Claim and the Appeal",
+      "url": "https://unemploymentstartguide.com/us/new-jersey/temporary-disability/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "New Jersey",
+      "guide_type": "appeal",
+      "name": "Unemployment Appeals in New Jersey: Denials, Hearings and Overpayments",
+      "url": "https://unemploymentstartguide.com/us/new-jersey/appeal/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "New Mexico",
+      "guide_type": "claim",
+      "name": "Filing for Unemployment in New Mexico: Claims, Weekly Certification and Work Search",
+      "url": "https://unemploymentstartguide.com/us/new-mexico/claim/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "New Mexico",
+      "guide_type": "appeal",
+      "name": "Unemployment Appeals in New Mexico: Denials, Hearings and Overpayments",
+      "url": "https://unemploymentstartguide.com/us/new-mexico/appeal/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "New York",
+      "guide_type": "claim",
+      "name": "Filing for Unemployment in New York: Claims, Weekly Certification and Work Search",
+      "url": "https://unemploymentstartguide.com/us/new-york/claim/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "New York",
+      "guide_type": "disability-insurance",
+      "name": "New York Disability Benefits (DBL): The DB-450 Claim and a Rejected Claim",
+      "url": "https://unemploymentstartguide.com/us/new-york/disability-benefits/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "New York",
+      "guide_type": "appeal",
+      "name": "Unemployment Appeals in New York: Denials, Hearings and Overpayments",
+      "url": "https://unemploymentstartguide.com/us/new-york/appeal/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "North Carolina",
+      "guide_type": "claim",
+      "name": "Filing for Unemployment in North Carolina: Claims, Weekly Certification and Work Search",
+      "url": "https://unemploymentstartguide.com/us/north-carolina/claim/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "North Carolina",
+      "guide_type": "appeal",
+      "name": "Unemployment Appeals in North Carolina: Denials, Hearings and Overpayments",
+      "url": "https://unemploymentstartguide.com/us/north-carolina/appeal/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "North Dakota",
+      "guide_type": "claim",
+      "name": "Filing for Unemployment in North Dakota: Claims, Weekly Certification and Work Search",
+      "url": "https://unemploymentstartguide.com/us/north-dakota/claim/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "North Dakota",
+      "guide_type": "appeal",
+      "name": "Unemployment Appeals in North Dakota: Denials, Hearings and Overpayments",
+      "url": "https://unemploymentstartguide.com/us/north-dakota/appeal/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Ohio",
+      "guide_type": "claim",
+      "name": "Filing for Unemployment in Ohio: Claims, Weekly Certification and Work Search",
+      "url": "https://unemploymentstartguide.com/us/ohio/claim/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Ohio",
+      "guide_type": "appeal",
+      "name": "Unemployment Appeals in Ohio: Denials, Hearings and Overpayments",
+      "url": "https://unemploymentstartguide.com/us/ohio/appeal/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Oklahoma",
+      "guide_type": "claim",
+      "name": "Filing for Unemployment in Oklahoma: Claims, Weekly Certification and Work Search",
+      "url": "https://unemploymentstartguide.com/us/oklahoma/claim/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Oklahoma",
+      "guide_type": "appeal",
+      "name": "Unemployment Appeals in Oklahoma: Denials, Hearings and Overpayments",
+      "url": "https://unemploymentstartguide.com/us/oklahoma/appeal/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Oregon",
+      "guide_type": "claim",
+      "name": "Filing for Unemployment in Oregon: Claims, Weekly Certification and Work Search",
+      "url": "https://unemploymentstartguide.com/us/oregon/claim/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Oregon",
+      "guide_type": "disability-insurance",
+      "name": "Paid Leave Oregon for Your Own Health: The Claim, Certification and Appeals",
+      "url": "https://unemploymentstartguide.com/us/oregon/paid-medical-leave/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Oregon",
+      "guide_type": "appeal",
+      "name": "Unemployment Appeals in Oregon: Denials, Hearings and Overpayments",
+      "url": "https://unemploymentstartguide.com/us/oregon/appeal/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Pennsylvania",
+      "guide_type": "claim",
+      "name": "Filing for Unemployment in Pennsylvania: Claims, Weekly Certification and Work Search",
+      "url": "https://unemploymentstartguide.com/us/pennsylvania/claim/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Pennsylvania",
+      "guide_type": "appeal",
+      "name": "Unemployment Appeals in Pennsylvania: Denials, Hearings and Overpayments",
+      "url": "https://unemploymentstartguide.com/us/pennsylvania/appeal/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Rhode Island",
+      "guide_type": "claim",
+      "name": "Filing for Unemployment in Rhode Island: Claims, Weekly Certification and Work Search",
+      "url": "https://unemploymentstartguide.com/us/rhode-island/claim/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Rhode Island",
+      "guide_type": "disability-insurance",
+      "name": "Rhode Island Temporary Disability Insurance: The Claim, Medical Certification and Appeals",
+      "url": "https://unemploymentstartguide.com/us/rhode-island/temporary-disability/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Rhode Island",
+      "guide_type": "appeal",
+      "name": "Unemployment Appeals in Rhode Island: Denials, Hearings and Overpayments",
+      "url": "https://unemploymentstartguide.com/us/rhode-island/appeal/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "South Carolina",
+      "guide_type": "claim",
+      "name": "Filing for Unemployment in South Carolina: Claims, Weekly Certification and Work Search",
+      "url": "https://unemploymentstartguide.com/us/south-carolina/claim/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "South Carolina",
+      "guide_type": "appeal",
+      "name": "Unemployment Appeals in South Carolina: Denials, Hearings and Overpayments",
+      "url": "https://unemploymentstartguide.com/us/south-carolina/appeal/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "South Dakota",
+      "guide_type": "claim",
+      "name": "Filing for Unemployment in South Dakota: Claims, Weekly Certification and Work Search",
+      "url": "https://unemploymentstartguide.com/us/south-dakota/claim/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "South Dakota",
+      "guide_type": "appeal",
+      "name": "Unemployment Appeals in South Dakota: Denials, Hearings and Overpayments",
+      "url": "https://unemploymentstartguide.com/us/south-dakota/appeal/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Tennessee",
+      "guide_type": "claim",
+      "name": "Filing for Unemployment in Tennessee: Claims, Weekly Certification and Work Search",
+      "url": "https://unemploymentstartguide.com/us/tennessee/claim/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Tennessee",
+      "guide_type": "appeal",
+      "name": "Unemployment Appeals in Tennessee: Denials, Hearings and Overpayments",
+      "url": "https://unemploymentstartguide.com/us/tennessee/appeal/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Texas",
+      "guide_type": "claim",
+      "name": "Filing for Unemployment in Texas: Claims, Weekly Certification and Work Search",
+      "url": "https://unemploymentstartguide.com/us/texas/claim/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Texas",
+      "guide_type": "appeal",
+      "name": "Unemployment Appeals in Texas: Denials, Hearings and Overpayments",
+      "url": "https://unemploymentstartguide.com/us/texas/appeal/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "United States",
+      "guide_type": "situation",
+      "name": "Fired From a Job and Unemployment Benefits: Misconduct Rules by State",
+      "url": "https://unemploymentstartguide.com/us/fired-for-misconduct/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "United States",
+      "guide_type": "situation",
+      "name": "Laid Off on a Work Visa: Unemployment Benefits Process for Noncitizens",
+      "url": "https://unemploymentstartguide.com/us/laid-off-on-a-visa/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "United States",
+      "guide_type": "situation",
+      "name": "Part-Time Work and Unemployment Benefits: Partial Claims and Earnings Rules",
+      "url": "https://unemploymentstartguide.com/us/part-time-work-and-benefits/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "United States",
+      "guide_type": "situation",
+      "name": "Quitting a Job and Unemployment Benefits: Good Cause Rules by State",
+      "url": "https://unemploymentstartguide.com/us/quit-for-good-cause/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "United States",
+      "guide_type": "situation",
+      "name": "Severance, Vacation Pay and Unemployment Benefits: How States Count Them",
+      "url": "https://unemploymentstartguide.com/us/severance-and-vacation-pay/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "United States",
+      "guide_type": "situation",
+      "name": "Someone Filed for Unemployment in Your Name: Reporting Identity Theft",
+      "url": "https://unemploymentstartguide.com/us/identity-theft-claim-in-your-name/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "United States",
+      "guide_type": "situation",
+      "name": "Unemployment Benefits After Leaving the Military (UCX): A Step-by-Step Guide",
+      "url": "https://unemploymentstartguide.com/us/ex-military-ucx/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "United States",
+      "guide_type": "situation",
+      "name": "Unemployment Benefits and Taxes: Withholding, Form 1099-G and State Rules",
+      "url": "https://unemploymentstartguide.com/us/unemployment-taxes-1099-g/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "United States",
+      "guide_type": "situation",
+      "name": "Unemployment Benefits for Federal Employees (UCFE): Layoffs, RIFs and Shutdowns",
+      "url": "https://unemploymentstartguide.com/us/federal-employees-ucfe/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "United States",
+      "guide_type": "situation",
+      "name": "Unemployment Benefits for Gig Workers, Freelancers and 1099 Contractors",
+      "url": "https://unemploymentstartguide.com/us/gig-and-1099-workers/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "United States",
+      "guide_type": "situation",
+      "name": "Worked in More Than One State? Filing a Combined Unemployment Claim",
+      "url": "https://unemploymentstartguide.com/us/worked-in-more-than-one-state/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Utah",
+      "guide_type": "claim",
+      "name": "Filing for Unemployment in Utah: Claims, Weekly Certification and Work Search",
+      "url": "https://unemploymentstartguide.com/us/utah/claim/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Utah",
+      "guide_type": "appeal",
+      "name": "Unemployment Appeals in Utah: Denials, Hearings and Overpayments",
+      "url": "https://unemploymentstartguide.com/us/utah/appeal/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Vermont",
+      "guide_type": "claim",
+      "name": "Filing for Unemployment in Vermont: Claims, Weekly Certification and Work Search",
+      "url": "https://unemploymentstartguide.com/us/vermont/claim/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Vermont",
+      "guide_type": "appeal",
+      "name": "Unemployment Appeals in Vermont: Denials, Hearings and Overpayments",
+      "url": "https://unemploymentstartguide.com/us/vermont/appeal/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Virginia",
+      "guide_type": "claim",
+      "name": "Filing for Unemployment in Virginia: Claims, Weekly Certification and Work Search",
+      "url": "https://unemploymentstartguide.com/us/virginia/claim/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Virginia",
+      "guide_type": "appeal",
+      "name": "Unemployment Appeals in Virginia: Denials, Hearings and Overpayments",
+      "url": "https://unemploymentstartguide.com/us/virginia/appeal/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Washington",
+      "guide_type": "claim",
+      "name": "Filing for Unemployment in Washington: Claims, Weekly Certification and Work Search",
+      "url": "https://unemploymentstartguide.com/us/washington/claim/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Washington",
+      "guide_type": "appeal",
+      "name": "Unemployment Appeals in Washington: Denials, Hearings and Overpayments",
+      "url": "https://unemploymentstartguide.com/us/washington/appeal/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Washington",
+      "guide_type": "disability-insurance",
+      "name": "Washington Paid Medical Leave for Your Own Health: The Claim, Certification and Appeals",
+      "url": "https://unemploymentstartguide.com/us/washington/paid-medical-leave/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "West Virginia",
+      "guide_type": "claim",
+      "name": "Filing for Unemployment in West Virginia: Claims, Weekly Certification and Work Search",
+      "url": "https://unemploymentstartguide.com/us/west-virginia/claim/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "West Virginia",
+      "guide_type": "appeal",
+      "name": "Unemployment Appeals in West Virginia: Denials, Hearings and Overpayments",
+      "url": "https://unemploymentstartguide.com/us/west-virginia/appeal/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Wisconsin",
+      "guide_type": "claim",
+      "name": "Filing for Unemployment in Wisconsin: Claims, Weekly Certification and Work Search",
+      "url": "https://unemploymentstartguide.com/us/wisconsin/claim/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Wisconsin",
+      "guide_type": "appeal",
+      "name": "Unemployment Appeals in Wisconsin: Denials, Hearings and Overpayments",
+      "url": "https://unemploymentstartguide.com/us/wisconsin/appeal/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Wyoming",
+      "guide_type": "claim",
+      "name": "Filing for Unemployment in Wyoming: Claims, Weekly Certification and Work Search",
+      "url": "https://unemploymentstartguide.com/us/wyoming/claim/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Wyoming",
+      "guide_type": "appeal",
+      "name": "Unemployment Appeals in Wyoming: Denials, Hearings and Overpayments",
+      "url": "https://unemploymentstartguide.com/us/wyoming/appeal/"
+    }
+  ]
+}

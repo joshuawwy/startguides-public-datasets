@@ -1,0 +1,942 @@
+{
+  "umbrella": "landlord",
+  "site_name": "Landlord Start Guide",
+  "domain": "landlordstartguide.com",
+  "canonical_directory": "https://landlordstartguide.com/blog/landlord-reference-directory-2026",
+  "updated": "2026-12-09",
+  "license": "CC-BY-4.0",
+  "record_count": 133,
+  "records": [
+    {
+      "country": "AU",
+      "jurisdiction": "Australian Capital Territory",
+      "guide_type": "ending-tenancy",
+      "name": "Ending a Tenancy in the Australian Capital Territory: A Landlord's Guide to Notices and Process",
+      "url": "https://landlordstartguide.com/au/australian-capital-territory/ending-a-tenancy/"
+    },
+    {
+      "country": "AU",
+      "jurisdiction": "Australian Capital Territory",
+      "guide_type": "deposits-money",
+      "name": "Rental Bonds in the Australian Capital Territory: A Landlord's Step-by-Step Guide",
+      "url": "https://landlordstartguide.com/au/australian-capital-territory/rental-bond/"
+    },
+    {
+      "country": "AU",
+      "jurisdiction": "Australian Capital Territory",
+      "guide_type": "standards-safety",
+      "name": "Rental Minimum Standards in the Australian Capital Territory: A Landlord's Compliance Guide",
+      "url": "https://landlordstartguide.com/au/australian-capital-territory/rental-minimum-standards/"
+    },
+    {
+      "country": "AU",
+      "jurisdiction": "New South Wales",
+      "guide_type": "ending-tenancy",
+      "name": "Ending a Tenancy in New South Wales: A Landlord's Guide to Notices and Process",
+      "url": "https://landlordstartguide.com/au/new-south-wales/ending-a-tenancy/"
+    },
+    {
+      "country": "AU",
+      "jurisdiction": "New South Wales",
+      "guide_type": "deposits-money",
+      "name": "Rental Bonds in New South Wales: A Landlord's Step-by-Step Guide",
+      "url": "https://landlordstartguide.com/au/new-south-wales/rental-bond/"
+    },
+    {
+      "country": "AU",
+      "jurisdiction": "New South Wales",
+      "guide_type": "standards-safety",
+      "name": "Rental Minimum Standards in New South Wales: A Landlord's Compliance Guide",
+      "url": "https://landlordstartguide.com/au/new-south-wales/rental-minimum-standards/"
+    },
+    {
+      "country": "AU",
+      "jurisdiction": "Northern Territory",
+      "guide_type": "ending-tenancy",
+      "name": "Ending a Tenancy in the Northern Territory: A Landlord's Guide to Notices and Process",
+      "url": "https://landlordstartguide.com/au/northern-territory/ending-a-tenancy/"
+    },
+    {
+      "country": "AU",
+      "jurisdiction": "Northern Territory",
+      "guide_type": "deposits-money",
+      "name": "Rental Bonds in the Northern Territory: A Landlord's Step-by-Step Guide",
+      "url": "https://landlordstartguide.com/au/northern-territory/rental-bond/"
+    },
+    {
+      "country": "AU",
+      "jurisdiction": "Northern Territory",
+      "guide_type": "standards-safety",
+      "name": "Rental Minimum Standards in the Northern Territory: A Landlord's Compliance Guide",
+      "url": "https://landlordstartguide.com/au/northern-territory/rental-minimum-standards/"
+    },
+    {
+      "country": "AU",
+      "jurisdiction": "Queensland",
+      "guide_type": "ending-tenancy",
+      "name": "Ending a Tenancy in Queensland: A Landlord's Guide to Notices and Process",
+      "url": "https://landlordstartguide.com/au/queensland/ending-a-tenancy/"
+    },
+    {
+      "country": "AU",
+      "jurisdiction": "Queensland",
+      "guide_type": "deposits-money",
+      "name": "Rental Bonds in Queensland: A Landlord's Step-by-Step Guide",
+      "url": "https://landlordstartguide.com/au/queensland/rental-bond/"
+    },
+    {
+      "country": "AU",
+      "jurisdiction": "Queensland",
+      "guide_type": "standards-safety",
+      "name": "Rental Minimum Standards in Queensland: A Landlord's Compliance Guide",
+      "url": "https://landlordstartguide.com/au/queensland/rental-minimum-standards/"
+    },
+    {
+      "country": "AU",
+      "jurisdiction": "South Australia",
+      "guide_type": "ending-tenancy",
+      "name": "Ending a Tenancy in South Australia: A Landlord's Guide to Notices and Process",
+      "url": "https://landlordstartguide.com/au/south-australia/ending-a-tenancy/"
+    },
+    {
+      "country": "AU",
+      "jurisdiction": "South Australia",
+      "guide_type": "deposits-money",
+      "name": "Rental Bonds in South Australia: A Landlord's Step-by-Step Guide",
+      "url": "https://landlordstartguide.com/au/south-australia/rental-bond/"
+    },
+    {
+      "country": "AU",
+      "jurisdiction": "South Australia",
+      "guide_type": "standards-safety",
+      "name": "Rental Minimum Standards in South Australia: A Landlord's Compliance Guide",
+      "url": "https://landlordstartguide.com/au/south-australia/rental-minimum-standards/"
+    },
+    {
+      "country": "AU",
+      "jurisdiction": "Tasmania",
+      "guide_type": "ending-tenancy",
+      "name": "Ending a Tenancy in Tasmania: A Landlord's Guide to Notices and Process",
+      "url": "https://landlordstartguide.com/au/tasmania/ending-a-tenancy/"
+    },
+    {
+      "country": "AU",
+      "jurisdiction": "Tasmania",
+      "guide_type": "deposits-money",
+      "name": "Rental Bonds in Tasmania: A Landlord's Step-by-Step Guide",
+      "url": "https://landlordstartguide.com/au/tasmania/rental-bond/"
+    },
+    {
+      "country": "AU",
+      "jurisdiction": "Tasmania",
+      "guide_type": "standards-safety",
+      "name": "Rental Minimum Standards in Tasmania: A Landlord's Compliance Guide",
+      "url": "https://landlordstartguide.com/au/tasmania/rental-minimum-standards/"
+    },
+    {
+      "country": "AU",
+      "jurisdiction": "Victoria",
+      "guide_type": "ending-tenancy",
+      "name": "Ending a Tenancy in Victoria: A Landlord's Guide to Notices and Process",
+      "url": "https://landlordstartguide.com/au/victoria/ending-a-tenancy/"
+    },
+    {
+      "country": "AU",
+      "jurisdiction": "Victoria",
+      "guide_type": "deposits-money",
+      "name": "Rental Bonds in Victoria: A Landlord's Step-by-Step Guide",
+      "url": "https://landlordstartguide.com/au/victoria/rental-bond/"
+    },
+    {
+      "country": "AU",
+      "jurisdiction": "Victoria",
+      "guide_type": "standards-safety",
+      "name": "Rental Minimum Standards in Victoria: A Landlord's Compliance Guide",
+      "url": "https://landlordstartguide.com/au/victoria/rental-minimum-standards/"
+    },
+    {
+      "country": "AU",
+      "jurisdiction": "Western Australia",
+      "guide_type": "ending-tenancy",
+      "name": "Ending a Tenancy in Western Australia: A Landlord's Guide to Notices and Process",
+      "url": "https://landlordstartguide.com/au/western-australia/ending-a-tenancy/"
+    },
+    {
+      "country": "AU",
+      "jurisdiction": "Western Australia",
+      "guide_type": "deposits-money",
+      "name": "Rental Bonds in Western Australia: A Landlord's Step-by-Step Guide",
+      "url": "https://landlordstartguide.com/au/western-australia/rental-bond/"
+    },
+    {
+      "country": "AU",
+      "jurisdiction": "Western Australia",
+      "guide_type": "standards-safety",
+      "name": "Rental Minimum Standards in Western Australia: A Landlord's Compliance Guide",
+      "url": "https://landlordstartguide.com/au/western-australia/rental-minimum-standards/"
+    },
+    {
+      "country": "CA",
+      "jurisdiction": "Alberta",
+      "guide_type": "ending-tenancy",
+      "name": "Ending a Tenancy in Alberta: A Landlord's Guide to Notices and Forms",
+      "url": "https://landlordstartguide.com/ca/alberta/ending-a-tenancy/"
+    },
+    {
+      "country": "CA",
+      "jurisdiction": "Alberta",
+      "guide_type": "rent-increases",
+      "name": "Rent Increases in Alberta: A Landlord's Step-by-Step Guide",
+      "url": "https://landlordstartguide.com/ca/alberta/rent-increases/"
+    },
+    {
+      "country": "CA",
+      "jurisdiction": "British Columbia",
+      "guide_type": "ending-tenancy",
+      "name": "Ending a Tenancy in British Columbia: A Landlord's Guide to Notices and Forms",
+      "url": "https://landlordstartguide.com/ca/british-columbia/ending-a-tenancy/"
+    },
+    {
+      "country": "CA",
+      "jurisdiction": "British Columbia",
+      "guide_type": "rent-increases",
+      "name": "Rent Increases in British Columbia: A Landlord's Step-by-Step Guide",
+      "url": "https://landlordstartguide.com/ca/british-columbia/rent-increases/"
+    },
+    {
+      "country": "CA",
+      "jurisdiction": "Manitoba",
+      "guide_type": "ending-tenancy",
+      "name": "Ending a Tenancy in Manitoba: A Landlord's Guide to Notices and Forms",
+      "url": "https://landlordstartguide.com/ca/manitoba/ending-a-tenancy/"
+    },
+    {
+      "country": "CA",
+      "jurisdiction": "Manitoba",
+      "guide_type": "rent-increases",
+      "name": "Rent Increases in Manitoba: A Landlord's Step-by-Step Guide",
+      "url": "https://landlordstartguide.com/ca/manitoba/rent-increases/"
+    },
+    {
+      "country": "CA",
+      "jurisdiction": "New Brunswick",
+      "guide_type": "ending-tenancy",
+      "name": "Ending a Tenancy in New Brunswick: A Landlord's Guide to Notices and Forms",
+      "url": "https://landlordstartguide.com/ca/new-brunswick/ending-a-tenancy/"
+    },
+    {
+      "country": "CA",
+      "jurisdiction": "New Brunswick",
+      "guide_type": "rent-increases",
+      "name": "Rent Increases in New Brunswick: A Landlord's Step-by-Step Guide",
+      "url": "https://landlordstartguide.com/ca/new-brunswick/rent-increases/"
+    },
+    {
+      "country": "CA",
+      "jurisdiction": "Newfoundland and Labrador",
+      "guide_type": "ending-tenancy",
+      "name": "Ending a Tenancy in Newfoundland and Labrador: A Landlord's Guide to Notices and Forms",
+      "url": "https://landlordstartguide.com/ca/newfoundland-and-labrador/ending-a-tenancy/"
+    },
+    {
+      "country": "CA",
+      "jurisdiction": "Newfoundland and Labrador",
+      "guide_type": "rent-increases",
+      "name": "Rent Increases in Newfoundland and Labrador: A Landlord's Step-by-Step Guide",
+      "url": "https://landlordstartguide.com/ca/newfoundland-and-labrador/rent-increases/"
+    },
+    {
+      "country": "CA",
+      "jurisdiction": "Northwest Territories",
+      "guide_type": "ending-tenancy",
+      "name": "Ending a Tenancy in the Northwest Territories: A Landlord's Guide to Notices and Forms",
+      "url": "https://landlordstartguide.com/ca/northwest-territories/ending-a-tenancy/"
+    },
+    {
+      "country": "CA",
+      "jurisdiction": "Northwest Territories",
+      "guide_type": "rent-increases",
+      "name": "Rent Increases in the Northwest Territories: A Landlord's Step-by-Step Guide",
+      "url": "https://landlordstartguide.com/ca/northwest-territories/rent-increases/"
+    },
+    {
+      "country": "CA",
+      "jurisdiction": "Nova Scotia",
+      "guide_type": "ending-tenancy",
+      "name": "Ending a Tenancy in Nova Scotia: A Landlord's Guide to Notices and Forms",
+      "url": "https://landlordstartguide.com/ca/nova-scotia/ending-a-tenancy/"
+    },
+    {
+      "country": "CA",
+      "jurisdiction": "Nova Scotia",
+      "guide_type": "rent-increases",
+      "name": "Rent Increases in Nova Scotia: A Landlord's Step-by-Step Guide",
+      "url": "https://landlordstartguide.com/ca/nova-scotia/rent-increases/"
+    },
+    {
+      "country": "CA",
+      "jurisdiction": "Ontario",
+      "guide_type": "ending-tenancy",
+      "name": "Ending a Tenancy in Ontario: A Landlord's Guide to N4, N12 and Other Notices",
+      "url": "https://landlordstartguide.com/ca/ontario/ending-a-tenancy/"
+    },
+    {
+      "country": "CA",
+      "jurisdiction": "Ontario",
+      "guide_type": "rent-increases",
+      "name": "Rent Increases in Ontario: A Landlord's Guide to the Guideline and the N1 Notice",
+      "url": "https://landlordstartguide.com/ca/ontario/rent-increases/"
+    },
+    {
+      "country": "CA",
+      "jurisdiction": "Prince Edward Island",
+      "guide_type": "ending-tenancy",
+      "name": "Ending a Tenancy in Prince Edward Island: A Landlord's Guide to Notices and Forms",
+      "url": "https://landlordstartguide.com/ca/prince-edward-island/ending-a-tenancy/"
+    },
+    {
+      "country": "CA",
+      "jurisdiction": "Prince Edward Island",
+      "guide_type": "rent-increases",
+      "name": "Rent Increases in Prince Edward Island: A Landlord's Step-by-Step Guide",
+      "url": "https://landlordstartguide.com/ca/prince-edward-island/rent-increases/"
+    },
+    {
+      "country": "CA",
+      "jurisdiction": "Quebec",
+      "guide_type": "rent-increases",
+      "name": "Rent Increases in Quebec: A Landlord's Guide to Lease Renewal Notices",
+      "url": "https://landlordstartguide.com/ca/quebec/rent-increases/"
+    },
+    {
+      "country": "CA",
+      "jurisdiction": "Quebec",
+      "guide_type": "ending-tenancy",
+      "name": "Repossessing or Ending a Lease in Quebec: A Landlord's Guide to Notices",
+      "url": "https://landlordstartguide.com/ca/quebec/ending-a-tenancy/"
+    },
+    {
+      "country": "CA",
+      "jurisdiction": "Saskatchewan",
+      "guide_type": "ending-tenancy",
+      "name": "Ending a Tenancy in Saskatchewan: A Landlord's Guide to Notices and Forms",
+      "url": "https://landlordstartguide.com/ca/saskatchewan/ending-a-tenancy/"
+    },
+    {
+      "country": "CA",
+      "jurisdiction": "Saskatchewan",
+      "guide_type": "rent-increases",
+      "name": "Rent Increases in Saskatchewan: A Landlord's Step-by-Step Guide",
+      "url": "https://landlordstartguide.com/ca/saskatchewan/rent-increases/"
+    },
+    {
+      "country": "CA",
+      "jurisdiction": "Yukon",
+      "guide_type": "ending-tenancy",
+      "name": "Ending a Tenancy in Yukon: A Landlord's Guide to Notices and Forms",
+      "url": "https://landlordstartguide.com/ca/yukon/ending-a-tenancy/"
+    },
+    {
+      "country": "CA",
+      "jurisdiction": "Yukon",
+      "guide_type": "rent-increases",
+      "name": "Rent Increases in Yukon: A Landlord's Step-by-Step Guide",
+      "url": "https://landlordstartguide.com/ca/yukon/rent-increases/"
+    },
+    {
+      "country": "NZ",
+      "jurisdiction": "New Zealand",
+      "guide_type": "deposits-money",
+      "name": "Bond Lodgement in New Zealand: A Landlord's Step-by-Step Guide",
+      "url": "https://landlordstartguide.com/nz/bond-lodgement/"
+    },
+    {
+      "country": "NZ",
+      "jurisdiction": "New Zealand",
+      "guide_type": "ending-tenancy",
+      "name": "Ending a Tenancy in New Zealand: A Landlord's Guide to the 90-Day Notice and Other Notices",
+      "url": "https://landlordstartguide.com/nz/ending-a-tenancy/"
+    },
+    {
+      "country": "NZ",
+      "jurisdiction": "New Zealand",
+      "guide_type": "standards-safety",
+      "name": "Healthy Homes Standards in New Zealand: A Landlord's Compliance Guide",
+      "url": "https://landlordstartguide.com/nz/healthy-homes-standards/"
+    },
+    {
+      "country": "NZ",
+      "jurisdiction": "New Zealand",
+      "guide_type": "tenancy-rules",
+      "name": "Pets in Rentals in New Zealand: A Landlord's Guide to Pet Requests and Pet Bonds",
+      "url": "https://landlordstartguide.com/nz/pets-in-rentals/"
+    },
+    {
+      "country": "NZ",
+      "jurisdiction": "New Zealand",
+      "guide_type": "rent-increases",
+      "name": "Rent Increases in New Zealand: A Landlord's Step-by-Step Guide",
+      "url": "https://landlordstartguide.com/nz/rent-increases/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "England",
+      "guide_type": "tenancy-rules",
+      "name": "Advertising and Choosing Tenants in England: A Landlord's Guide to the 2026 Letting Rules",
+      "url": "https://landlordstartguide.com/uk/england/letting-rules/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "England",
+      "guide_type": "tenancy-rules",
+      "name": "Assured Periodic Tenancies in England: A Landlord's Guide to the 2026 Switch",
+      "url": "https://landlordstartguide.com/uk/england/assured-periodic-tenancies/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "England",
+      "guide_type": "tenancy-rules",
+      "name": "Becoming a Landlord in England: A Step-by-Step Legal Checklist for First-Time Landlords",
+      "url": "https://landlordstartguide.com/uk/england/becoming-a-landlord/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "England",
+      "guide_type": "standards-safety",
+      "name": "EPC and Minimum Energy Efficiency Rules for Landlords in England: A Compliance Guide",
+      "url": "https://landlordstartguide.com/uk/england/epc-energy-efficiency/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "England",
+      "guide_type": "standards-safety",
+      "name": "Electrical Safety (EICR) for Landlords in England: A Step-by-Step Compliance Guide",
+      "url": "https://landlordstartguide.com/uk/england/electrical-safety/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "England",
+      "guide_type": "standards-safety",
+      "name": "Landlord Gas Safety Certificates in England: A Step-by-Step Compliance Guide",
+      "url": "https://landlordstartguide.com/uk/england/gas-safety/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "England",
+      "guide_type": "property-licensing",
+      "name": "Landlord Licensing in Barking and Dagenham: A Step-by-Step Guide for Private Landlords",
+      "url": "https://landlordstartguide.com/uk/england/barking-and-dagenham-landlord-licensing/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "England",
+      "guide_type": "property-licensing",
+      "name": "Landlord Licensing in Barnet: A Step-by-Step Guide for Private Landlords",
+      "url": "https://landlordstartguide.com/uk/england/barnet-landlord-licensing/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "England",
+      "guide_type": "property-licensing",
+      "name": "Landlord Licensing in Birmingham: A Step-by-Step Guide for Private Landlords",
+      "url": "https://landlordstartguide.com/uk/england/birmingham-landlord-licensing/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "England",
+      "guide_type": "property-licensing",
+      "name": "Landlord Licensing in Blackpool: A Step-by-Step Guide for Private Landlords",
+      "url": "https://landlordstartguide.com/uk/england/blackpool-landlord-licensing/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "England",
+      "guide_type": "property-licensing",
+      "name": "Landlord Licensing in Brent: A Step-by-Step Guide for Private Landlords",
+      "url": "https://landlordstartguide.com/uk/england/brent-landlord-licensing/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "England",
+      "guide_type": "property-licensing",
+      "name": "Landlord Licensing in Brighton and Hove: A Step-by-Step Guide for Private Landlords",
+      "url": "https://landlordstartguide.com/uk/england/brighton-and-hove-landlord-licensing/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "England",
+      "guide_type": "property-licensing",
+      "name": "Landlord Licensing in Bristol: A Step-by-Step Guide for Private Landlords",
+      "url": "https://landlordstartguide.com/uk/england/bristol-landlord-licensing/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "England",
+      "guide_type": "property-licensing",
+      "name": "Landlord Licensing in Camden: A Step-by-Step Guide for Private Landlords",
+      "url": "https://landlordstartguide.com/uk/england/camden-landlord-licensing/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "England",
+      "guide_type": "property-licensing",
+      "name": "Landlord Licensing in Coventry: A Step-by-Step Guide for Private Landlords",
+      "url": "https://landlordstartguide.com/uk/england/coventry-landlord-licensing/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "England",
+      "guide_type": "property-licensing",
+      "name": "Landlord Licensing in Croydon: A Step-by-Step Guide for Private Landlords",
+      "url": "https://landlordstartguide.com/uk/england/croydon-landlord-licensing/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "England",
+      "guide_type": "property-licensing",
+      "name": "Landlord Licensing in Ealing: A Step-by-Step Guide for Private Landlords",
+      "url": "https://landlordstartguide.com/uk/england/ealing-landlord-licensing/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "England",
+      "guide_type": "property-licensing",
+      "name": "Landlord Licensing in Enfield: A Step-by-Step Guide for Private Landlords",
+      "url": "https://landlordstartguide.com/uk/england/enfield-landlord-licensing/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "England",
+      "guide_type": "property-licensing",
+      "name": "Landlord Licensing in Gateshead: A Step-by-Step Guide for Private Landlords",
+      "url": "https://landlordstartguide.com/uk/england/gateshead-landlord-licensing/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "England",
+      "guide_type": "property-licensing",
+      "name": "Landlord Licensing in Greenwich: A Step-by-Step Guide for Private Landlords",
+      "url": "https://landlordstartguide.com/uk/england/greenwich-landlord-licensing/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "England",
+      "guide_type": "property-licensing",
+      "name": "Landlord Licensing in Hackney: A Step-by-Step Guide for Private Landlords",
+      "url": "https://landlordstartguide.com/uk/england/hackney-landlord-licensing/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "England",
+      "guide_type": "property-licensing",
+      "name": "Landlord Licensing in Hammersmith and Fulham: A Step-by-Step Guide for Private Landlords",
+      "url": "https://landlordstartguide.com/uk/england/hammersmith-and-fulham-landlord-licensing/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "England",
+      "guide_type": "property-licensing",
+      "name": "Landlord Licensing in Haringey: A Step-by-Step Guide for Private Landlords",
+      "url": "https://landlordstartguide.com/uk/england/haringey-landlord-licensing/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "England",
+      "guide_type": "property-licensing",
+      "name": "Landlord Licensing in Harrow: A Step-by-Step Guide for Private Landlords",
+      "url": "https://landlordstartguide.com/uk/england/harrow-landlord-licensing/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "England",
+      "guide_type": "property-licensing",
+      "name": "Landlord Licensing in Havering: A Step-by-Step Guide for Private Landlords",
+      "url": "https://landlordstartguide.com/uk/england/havering-landlord-licensing/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "England",
+      "guide_type": "property-licensing",
+      "name": "Landlord Licensing in Hounslow: A Step-by-Step Guide for Private Landlords",
+      "url": "https://landlordstartguide.com/uk/england/hounslow-landlord-licensing/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "England",
+      "guide_type": "property-licensing",
+      "name": "Landlord Licensing in Islington: A Step-by-Step Guide for Private Landlords",
+      "url": "https://landlordstartguide.com/uk/england/islington-landlord-licensing/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "England",
+      "guide_type": "property-licensing",
+      "name": "Landlord Licensing in Lambeth: A Step-by-Step Guide for Private Landlords",
+      "url": "https://landlordstartguide.com/uk/england/lambeth-landlord-licensing/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "England",
+      "guide_type": "property-licensing",
+      "name": "Landlord Licensing in Leeds: A Step-by-Step Guide for Private Landlords",
+      "url": "https://landlordstartguide.com/uk/england/leeds-landlord-licensing/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "England",
+      "guide_type": "property-licensing",
+      "name": "Landlord Licensing in Leicester: A Step-by-Step Guide for Private Landlords",
+      "url": "https://landlordstartguide.com/uk/england/leicester-landlord-licensing/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "England",
+      "guide_type": "property-licensing",
+      "name": "Landlord Licensing in Lewisham: A Step-by-Step Guide for Private Landlords",
+      "url": "https://landlordstartguide.com/uk/england/lewisham-landlord-licensing/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "England",
+      "guide_type": "property-licensing",
+      "name": "Landlord Licensing in Liverpool: A Step-by-Step Guide for Private Landlords",
+      "url": "https://landlordstartguide.com/uk/england/liverpool-landlord-licensing/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "England",
+      "guide_type": "property-licensing",
+      "name": "Landlord Licensing in Manchester: A Step-by-Step Guide for Private Landlords",
+      "url": "https://landlordstartguide.com/uk/england/manchester-landlord-licensing/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "England",
+      "guide_type": "property-licensing",
+      "name": "Landlord Licensing in Middlesbrough: A Step-by-Step Guide for Private Landlords",
+      "url": "https://landlordstartguide.com/uk/england/middlesbrough-landlord-licensing/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "England",
+      "guide_type": "property-licensing",
+      "name": "Landlord Licensing in Newham: A Step-by-Step Guide for Private Landlords",
+      "url": "https://landlordstartguide.com/uk/england/newham-landlord-licensing/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "England",
+      "guide_type": "property-licensing",
+      "name": "Landlord Licensing in Nottingham: A Step-by-Step Guide for Private Landlords",
+      "url": "https://landlordstartguide.com/uk/england/nottingham-landlord-licensing/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "England",
+      "guide_type": "property-licensing",
+      "name": "Landlord Licensing in Oxford: A Step-by-Step Guide for Private Landlords",
+      "url": "https://landlordstartguide.com/uk/england/oxford-landlord-licensing/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "England",
+      "guide_type": "property-licensing",
+      "name": "Landlord Licensing in Peterborough: A Step-by-Step Guide for Private Landlords",
+      "url": "https://landlordstartguide.com/uk/england/peterborough-landlord-licensing/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "England",
+      "guide_type": "property-licensing",
+      "name": "Landlord Licensing in Portsmouth: A Step-by-Step Guide for Private Landlords",
+      "url": "https://landlordstartguide.com/uk/england/portsmouth-landlord-licensing/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "England",
+      "guide_type": "property-licensing",
+      "name": "Landlord Licensing in Redbridge: A Step-by-Step Guide for Private Landlords",
+      "url": "https://landlordstartguide.com/uk/england/redbridge-landlord-licensing/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "England",
+      "guide_type": "property-licensing",
+      "name": "Landlord Licensing in Salford: A Step-by-Step Guide for Private Landlords",
+      "url": "https://landlordstartguide.com/uk/england/salford-landlord-licensing/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "England",
+      "guide_type": "property-licensing",
+      "name": "Landlord Licensing in Sheffield: A Step-by-Step Guide for Private Landlords",
+      "url": "https://landlordstartguide.com/uk/england/sheffield-landlord-licensing/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "England",
+      "guide_type": "property-licensing",
+      "name": "Landlord Licensing in Southampton: A Step-by-Step Guide for Private Landlords",
+      "url": "https://landlordstartguide.com/uk/england/southampton-landlord-licensing/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "England",
+      "guide_type": "property-licensing",
+      "name": "Landlord Licensing in Southwark: A Step-by-Step Guide for Private Landlords",
+      "url": "https://landlordstartguide.com/uk/england/southwark-landlord-licensing/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "England",
+      "guide_type": "property-licensing",
+      "name": "Landlord Licensing in Stoke-on-Trent: A Step-by-Step Guide for Private Landlords",
+      "url": "https://landlordstartguide.com/uk/england/stoke-on-trent-landlord-licensing/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "England",
+      "guide_type": "property-licensing",
+      "name": "Landlord Licensing in Sunderland: A Step-by-Step Guide for Private Landlords",
+      "url": "https://landlordstartguide.com/uk/england/sunderland-landlord-licensing/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "England",
+      "guide_type": "property-licensing",
+      "name": "Landlord Licensing in Thurrock: A Step-by-Step Guide for Private Landlords",
+      "url": "https://landlordstartguide.com/uk/england/thurrock-landlord-licensing/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "England",
+      "guide_type": "property-licensing",
+      "name": "Landlord Licensing in Tower Hamlets: A Step-by-Step Guide for Private Landlords",
+      "url": "https://landlordstartguide.com/uk/england/tower-hamlets-landlord-licensing/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "England",
+      "guide_type": "property-licensing",
+      "name": "Landlord Licensing in Waltham Forest: A Step-by-Step Guide for Private Landlords",
+      "url": "https://landlordstartguide.com/uk/england/waltham-forest-landlord-licensing/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "England",
+      "guide_type": "property-licensing",
+      "name": "Landlord Licensing in Wandsworth: A Step-by-Step Guide for Private Landlords",
+      "url": "https://landlordstartguide.com/uk/england/wandsworth-landlord-licensing/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "England",
+      "guide_type": "property-licensing",
+      "name": "Landlord Licensing in Westminster: A Step-by-Step Guide for Private Landlords",
+      "url": "https://landlordstartguide.com/uk/england/westminster-landlord-licensing/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "England",
+      "guide_type": "property-licensing",
+      "name": "Mandatory HMO Licensing in England: A Landlord's Step-by-Step Guide",
+      "url": "https://landlordstartguide.com/uk/england/hmo-licensing/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "England",
+      "guide_type": "landlord-registration",
+      "name": "Private Rented Sector Database Registration in England: A Landlord's Guide",
+      "url": "https://landlordstartguide.com/uk/england/prs-database-registration/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "England",
+      "guide_type": "tenancy-rules",
+      "name": "Right to Rent Checks in England: A Landlord's Step-by-Step Guide",
+      "url": "https://landlordstartguide.com/uk/england/right-to-rent-checks/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "England",
+      "guide_type": "rent-increases",
+      "name": "Section 13 Rent Increases in England: A Landlord's Step-by-Step Guide",
+      "url": "https://landlordstartguide.com/uk/england/section-13-rent-increase/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "England",
+      "guide_type": "ending-tenancy",
+      "name": "Section 8 Notices in England After the Renters' Rights Act: A Landlord's Guide",
+      "url": "https://landlordstartguide.com/uk/england/section-8-notice/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "England",
+      "guide_type": "standards-safety",
+      "name": "Smoke and Carbon Monoxide Alarm Rules for Landlords in England: A Compliance Guide",
+      "url": "https://landlordstartguide.com/uk/england/smoke-co-alarms/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "England",
+      "guide_type": "deposits-money",
+      "name": "Tenancy Deposit Protection in England: A Landlord's Step-by-Step Guide",
+      "url": "https://landlordstartguide.com/uk/england/tenancy-deposit-protection/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "England",
+      "guide_type": "tenancy-rules",
+      "name": "Tenant Pet Requests in England: A Landlord's Guide to the New Rules",
+      "url": "https://landlordstartguide.com/uk/england/tenant-pet-requests/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "England",
+      "guide_type": "standards-safety",
+      "name": "The Decent Homes Standard and Awaab's Law for Private Landlords in England",
+      "url": "https://landlordstartguide.com/uk/england/decent-homes-awaabs-law/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "England",
+      "guide_type": "landlord-registration",
+      "name": "The PRS Landlord Ombudsman in England: A Landlord's Guide to Membership",
+      "url": "https://landlordstartguide.com/uk/england/landlord-ombudsman/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "England",
+      "guide_type": "tenancy-rules",
+      "name": "The Renters' Rights Act for Landlords in England: What Changes and When",
+      "url": "https://landlordstartguide.com/uk/england/renters-rights-act/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "Northern Ireland",
+      "guide_type": "landlord-registration",
+      "name": "Landlord Registration in Northern Ireland: A Step-by-Step Guide",
+      "url": "https://landlordstartguide.com/uk/northern-ireland/landlord-registration/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "Northern Ireland",
+      "guide_type": "ending-tenancy",
+      "name": "Notice to Quit in Northern Ireland: A Landlord's Guide to Ending a Private Tenancy",
+      "url": "https://landlordstartguide.com/uk/northern-ireland/notice-to-quit/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "Northern Ireland",
+      "guide_type": "tenancy-rules",
+      "name": "Private Tenancy Rules in Northern Ireland: A Landlord's Compliance Guide",
+      "url": "https://landlordstartguide.com/uk/northern-ireland/private-tenancy-rules/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "Northern Ireland",
+      "guide_type": "deposits-money",
+      "name": "Tenancy Deposits in Northern Ireland: A Landlord's Step-by-Step Guide",
+      "url": "https://landlordstartguide.com/uk/northern-ireland/tenancy-deposits/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "Scotland",
+      "guide_type": "property-licensing",
+      "name": "HMO Licensing in Scotland: A Landlord's Step-by-Step Guide",
+      "url": "https://landlordstartguide.com/uk/scotland/hmo-licensing/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "Scotland",
+      "guide_type": "landlord-registration",
+      "name": "Landlord Registration in Scotland: A Step-by-Step Guide for Private Landlords",
+      "url": "https://landlordstartguide.com/uk/scotland/landlord-registration/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "Scotland",
+      "guide_type": "ending-tenancy",
+      "name": "Notice to Leave in Scotland: A Landlord's Guide to Ending a Private Residential Tenancy",
+      "url": "https://landlordstartguide.com/uk/scotland/notice-to-leave/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "Scotland",
+      "guide_type": "tenancy-rules",
+      "name": "Private Residential Tenancies in Scotland: A Landlord's Guide to Setting Up a Tenancy",
+      "url": "https://landlordstartguide.com/uk/scotland/private-residential-tenancy/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "Scotland",
+      "guide_type": "rent-increases",
+      "name": "Rent Increases in Scotland: A Landlord's Guide to Notices, Rent Control and Challenges",
+      "url": "https://landlordstartguide.com/uk/scotland/rent-increases/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "Scotland",
+      "guide_type": "deposits-money",
+      "name": "Tenancy Deposits in Scotland: A Landlord's Step-by-Step Guide",
+      "url": "https://landlordstartguide.com/uk/scotland/tenancy-deposits/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "Scotland",
+      "guide_type": "standards-safety",
+      "name": "The Repairing Standard in Scotland: A Landlord's Compliance Guide",
+      "url": "https://landlordstartguide.com/uk/scotland/repairing-standard/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "United Kingdom",
+      "guide_type": "deposits-money",
+      "name": "The Non-Resident Landlord Scheme: A Guide for UK Landlords Living Abroad",
+      "url": "https://landlordstartguide.com/uk/non-resident-landlord-scheme/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "Wales",
+      "guide_type": "landlord-registration",
+      "name": "A Landlord's Guide to Rent Smart Wales Registration and Licensing",
+      "url": "https://landlordstartguide.com/uk/wales/rent-smart-wales/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "Wales",
+      "guide_type": "ending-tenancy",
+      "name": "Ending an Occupation Contract in Wales: A Landlord's Guide to Notices and Process",
+      "url": "https://landlordstartguide.com/uk/wales/ending-occupation-contract/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "Wales",
+      "guide_type": "standards-safety",
+      "name": "Fitness for Human Habitation in Wales: A Landlord's Compliance Guide",
+      "url": "https://landlordstartguide.com/uk/wales/fitness-for-human-habitation/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "Wales",
+      "guide_type": "tenancy-rules",
+      "name": "Occupation Contracts in Wales: A Landlord's Guide to the Renting Homes Rules",
+      "url": "https://landlordstartguide.com/uk/wales/occupation-contracts/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "Wales",
+      "guide_type": "rent-increases",
+      "name": "Rent Increases in Wales: A Landlord's Guide to the Renting Homes Rules",
+      "url": "https://landlordstartguide.com/uk/wales/rent-increases/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "Wales",
+      "guide_type": "deposits-money",
+      "name": "Tenancy Deposit Protection in Wales: A Landlord's Step-by-Step Guide",
+      "url": "https://landlordstartguide.com/uk/wales/deposits/"
+    }
+  ]
+}

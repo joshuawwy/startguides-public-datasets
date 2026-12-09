@@ -1,0 +1,39 @@
+{
+  "umbrella": "unclaimed-money",
+  "site_name": "Unclaimed Start Guide",
+  "domain": "unclaimedstartguide.com",
+  "canonical_directory": "https://unclaimedstartguide.com/blog/unclaimed-money-reference-directory-2026",
+  "updated": "2026-12-09",
+  "license": "CC-BY-4.0",
+  "record_count": 4,
+  "records": [
+    {
+      "country": "US",
+      "jurisdiction": "United States",
+      "guide_type": "business-claims",
+      "name": "Active Business, LLC and Corporation Unclaimed Property Claims: EIN, Authority and Proof",
+      "url": "https://unclaimedstartguide.com/us/active-business-llc-corp/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "United States",
+      "guide_type": "complex-proof",
+      "name": "Escheated Stocks, Dividends and Liquidated Shares: Claiming Value and Reclaiming Securities",
+      "url": "https://unclaimedstartguide.com/us/escheated-stocks-liquidated-shares/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "United States",
+      "guide_type": "complex-proof",
+      "name": "Unclaimed Property Claim Rejected or Stuck in Review: Curing Deficiencies and Appeals",
+      "url": "https://unclaimedstartguide.com/us/claim-rejected-appeal/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "United States",
+      "guide_type": "complex-proof",
+      "name": "Unclaimed Property Missing Old Address Proof: Secondary Documents From 10 to 25 Years Ago",
+      "url": "https://unclaimedstartguide.com/us/missing-old-address-proof/"
+    }
+  ]
+}

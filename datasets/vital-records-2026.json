@@ -1,0 +1,32 @@
+{
+  "umbrella": "vital-records",
+  "site_name": "Vital Record Start Guide",
+  "domain": "vitalrecordstartguide.com",
+  "canonical_directory": "https://vitalrecordstartguide.com/blog/vital-records-reference-directory-2026",
+  "updated": "2026-12-09",
+  "license": "CC-BY-4.0",
+  "record_count": 3,
+  "records": [
+    {
+      "country": "UK",
+      "jurisdiction": "England and Wales",
+      "guide_type": "birth-correction",
+      "name": "England and Wales Birth Certificate Correction: GRO Errors, Proof and Fees",
+      "url": "https://vitalrecordstartguide.com/uk/england-wales/birth-certificate-correction/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "England and Wales",
+      "guide_type": "parentage-amendment",
+      "name": "England and Wales GRO Birth Re-Registration: Adding a Father or After Marriage",
+      "url": "https://vitalrecordstartguide.com/uk/gro-birth-re-registration/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "Scotland",
+      "guide_type": "birth-correction",
+      "name": "Scotland Birth Certificate Correction: NRS Process, RCE Entries and Proof",
+      "url": "https://vitalrecordstartguide.com/uk/scotland/birth-certificate-correction/"
+    }
+  ]
+}

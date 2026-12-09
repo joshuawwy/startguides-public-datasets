@@ -1,0 +1,32 @@
+{
+  "umbrella": "name-change",
+  "site_name": "Name Change Start Guide",
+  "domain": "namechangestartguide.com",
+  "canonical_directory": "https://namechangestartguide.com/blog/name-change-reference-directory-2026",
+  "updated": "2026-12-09",
+  "license": "CC-BY-4.0",
+  "record_count": 3,
+  "records": [
+    {
+      "country": "UK",
+      "jurisdiction": "England and Wales",
+      "guide_type": "uk-deed-poll",
+      "name": "England & Wales Adult Deed Poll: Unenrolled vs Enrolled, Witnesses and Free Wording",
+      "url": "https://namechangestartguide.com/uk/england-wales/deed-poll/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "England and Wales",
+      "guide_type": "uk-deed-poll",
+      "name": "UK Child Deed Poll: Parental Responsibility, Consent, Absent Parents and C100 Orders",
+      "url": "https://namechangestartguide.com/uk/england-wales/child-deed-poll/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "Scotland",
+      "guide_type": "uk-deed-poll",
+      "name": "Scotland Name Change: Statutory Declaration and NRS Recording (Form 24 & Form 23)",
+      "url": "https://namechangestartguide.com/uk/scotland/change-of-name/"
+    }
+  ]
+}

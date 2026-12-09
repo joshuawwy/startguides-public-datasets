@@ -1,0 +1,788 @@
+{
+  "umbrella": "charity",
+  "site_name": "Charity Start Guide",
+  "domain": "charitystartguide.com",
+  "canonical_directory": "https://charitystartguide.com/blog/charity-reference-directory-2026",
+  "updated": "2026-12-09",
+  "license": "CC-BY-4.0",
+  "record_count": 111,
+  "records": [
+    {
+      "country": "AU",
+      "jurisdiction": "Australia",
+      "guide_type": "registration",
+      "name": "ACNC Charity Registration: The Application, Charitable Purpose and Why Half Are Refused",
+      "url": "https://charitystartguide.com/au/acnc-charity-registration/"
+    },
+    {
+      "country": "AU",
+      "jurisdiction": "Australia",
+      "guide_type": "refusal",
+      "name": "ACNC Refused Your Charity Registration: Objection, Review and the Administrative Review Tribunal",
+      "url": "https://charitystartguide.com/au/acnc-refusal-objection/"
+    },
+    {
+      "country": "AU",
+      "jurisdiction": "Australia",
+      "guide_type": "fundraising",
+      "name": "Charity Fundraising Licences and Authorities in Australia: The State and Territory Rules",
+      "url": "https://charitystartguide.com/au/charity-fundraising-authorities/"
+    },
+    {
+      "country": "AU",
+      "jurisdiction": "Australia",
+      "guide_type": "registration",
+      "name": "DGR Endorsement From the ATO: Deductible Gift Recipient Categories, Application and Gift Funds",
+      "url": "https://charitystartguide.com/au/dgr-endorsement/"
+    },
+    {
+      "country": "AU",
+      "jurisdiction": "New South Wales",
+      "guide_type": "formation",
+      "name": "NSW Incorporated Association: Registering With NSW Fair Trading and the Model Constitution",
+      "url": "https://charitystartguide.com/au/new-south-wales/incorporated-association/"
+    },
+    {
+      "country": "AU",
+      "jurisdiction": "Queensland",
+      "guide_type": "formation",
+      "name": "Queensland Incorporated Association: Registering With the Office of Fair Trading",
+      "url": "https://charitystartguide.com/au/queensland/incorporated-association/"
+    },
+    {
+      "country": "AU",
+      "jurisdiction": "South Australia",
+      "guide_type": "formation",
+      "name": "South Australia Incorporated Association: Registering With Consumer and Business Services",
+      "url": "https://charitystartguide.com/au/south-australia/incorporated-association/"
+    },
+    {
+      "country": "AU",
+      "jurisdiction": "Victoria",
+      "guide_type": "formation",
+      "name": "Victorian Incorporated Association: Registering With Consumer Affairs Victoria",
+      "url": "https://charitystartguide.com/au/victoria/incorporated-association/"
+    },
+    {
+      "country": "AU",
+      "jurisdiction": "Western Australia",
+      "guide_type": "formation",
+      "name": "Western Australia Incorporated Association: Registering Under the 2015 Act",
+      "url": "https://charitystartguide.com/au/western-australia/incorporated-association/"
+    },
+    {
+      "country": "IE",
+      "jurisdiction": "Ireland",
+      "guide_type": "registration",
+      "name": "Charities Regulator Registration in Ireland and the Revenue CHY Tax Exemption",
+      "url": "https://charitystartguide.com/ie/charities-regulator-registration/"
+    },
+    {
+      "country": "IE",
+      "jurisdiction": "Ireland",
+      "guide_type": "refusal",
+      "name": "Irish Charities Regulator Refused Registration: Reasons, Reapplying and the Charity Appeals Tribunal",
+      "url": "https://charitystartguide.com/ie/charity-registration-refusal-appeal/"
+    },
+    {
+      "country": "IE",
+      "jurisdiction": "Ireland",
+      "guide_type": "formation",
+      "name": "Setting Up a Charity as a Company Limited by Guarantee in Ireland: CRO Form A1 and the Constitution",
+      "url": "https://charitystartguide.com/ie/charity-company-limited-by-guarantee/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "England and Wales",
+      "guide_type": "registration",
+      "name": "Registering a CIO With the Charity Commission for England and Wales: Constitution and Application",
+      "url": "https://charitystartguide.com/uk/england-wales/cio-registration/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "England and Wales",
+      "guide_type": "registration",
+      "name": "Registering a Charitable Company With Companies House and the Charity Commission (England and Wales)",
+      "url": "https://charitystartguide.com/uk/england-wales/charitable-company-registration/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "England and Wales",
+      "guide_type": "registration",
+      "name": "Registering a Charitable Trust or Association With the Charity Commission (England and Wales)",
+      "url": "https://charitystartguide.com/uk/england-wales/trust-association-registration/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "England and Wales",
+      "guide_type": "refusal",
+      "name": "When the Charity Commission Refuses or Queries Your Charity Application (England and Wales)",
+      "url": "https://charitystartguide.com/uk/england-wales/charity-commission-refusal/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "Northern Ireland",
+      "guide_type": "registration",
+      "name": "Registering a Charity With the Charity Commission for Northern Ireland (CCNI): Application Guide",
+      "url": "https://charitystartguide.com/uk/northern-ireland/ccni-registration/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "Scotland",
+      "guide_type": "registration",
+      "name": "OSCR Charity Application in Scotland: SCIOs, Charitable Purposes and the Charity Test",
+      "url": "https://charitystartguide.com/uk/scotland/oscr-charity-application/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "Scotland",
+      "guide_type": "refusal",
+      "name": "When OSCR Refuses a Charity Application in Scotland: Review and the Scottish Charity Appeals Panel",
+      "url": "https://charitystartguide.com/uk/scotland/oscr-refusal-review/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Alabama",
+      "guide_type": "fundraising",
+      "name": "Alabama Charity Registration With the Attorney General: Forms, Fees and Renewals",
+      "url": "https://charitystartguide.com/us/alabama/charity-registration/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Alabama",
+      "guide_type": "formation",
+      "name": "Alabama Nonprofit Incorporation: Articles, Registered Agent and State Tax Exemption",
+      "url": "https://charitystartguide.com/us/alabama/nonprofit-incorporation/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Alaska",
+      "guide_type": "formation",
+      "name": "Alaska Nonprofit Incorporation: Articles, Registered Agent and State Tax Exemption",
+      "url": "https://charitystartguide.com/us/alaska/nonprofit-incorporation/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Arizona",
+      "guide_type": "formation",
+      "name": "Arizona Nonprofit Incorporation: Articles, Registered Agent and State Tax Exemption",
+      "url": "https://charitystartguide.com/us/arizona/nonprofit-incorporation/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Arkansas",
+      "guide_type": "fundraising",
+      "name": "Arkansas Charity Registration With the Secretary of State: Forms, Fees and Renewals",
+      "url": "https://charitystartguide.com/us/arkansas/charity-registration/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Arkansas",
+      "guide_type": "formation",
+      "name": "Arkansas Nonprofit Incorporation: Articles, Registered Agent and State Tax Exemption",
+      "url": "https://charitystartguide.com/us/arkansas/nonprofit-incorporation/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "California",
+      "guide_type": "formation",
+      "name": "California Nonprofit Incorporation: Articles, Registered Agent and State Tax Exemption",
+      "url": "https://charitystartguide.com/us/california/nonprofit-incorporation/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "California",
+      "guide_type": "fundraising",
+      "name": "California Registry of Charities Registration: Form CT-TR-1, RRF-1 and Annual Renewals",
+      "url": "https://charitystartguide.com/us/california/charity-registration/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Colorado",
+      "guide_type": "fundraising",
+      "name": "Colorado Charity Registration With the Secretary of State: Forms, Fees and Renewals",
+      "url": "https://charitystartguide.com/us/colorado/charity-registration/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Colorado",
+      "guide_type": "formation",
+      "name": "Colorado Nonprofit Incorporation: Articles, Registered Agent and State Tax Exemption",
+      "url": "https://charitystartguide.com/us/colorado/nonprofit-incorporation/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Connecticut",
+      "guide_type": "fundraising",
+      "name": "Connecticut Charity Registration With the Department of Consumer Protection: Forms and Renewals",
+      "url": "https://charitystartguide.com/us/connecticut/charity-registration/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Connecticut",
+      "guide_type": "formation",
+      "name": "Connecticut Nonprofit Incorporation: Articles, Registered Agent and State Tax Exemption",
+      "url": "https://charitystartguide.com/us/connecticut/nonprofit-incorporation/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Delaware",
+      "guide_type": "formation",
+      "name": "Delaware Nonprofit Incorporation: Articles, Registered Agent and State Tax Exemption",
+      "url": "https://charitystartguide.com/us/delaware/nonprofit-incorporation/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "District of Columbia",
+      "guide_type": "fundraising",
+      "name": "District of Columbia Charitable Solicitation License (DLCP): Application, Fees and Renewal",
+      "url": "https://charitystartguide.com/us/district-of-columbia/charity-registration/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "District of Columbia",
+      "guide_type": "formation",
+      "name": "District of Columbia Nonprofit Incorporation: Articles, Registered Agent and DC Tax Exemption",
+      "url": "https://charitystartguide.com/us/district-of-columbia/nonprofit-incorporation/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Florida",
+      "guide_type": "fundraising",
+      "name": "Florida Charitable Solicitation Registration With FDACS: Application, Fees and Annual Renewal",
+      "url": "https://charitystartguide.com/us/florida/charity-registration/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Florida",
+      "guide_type": "formation",
+      "name": "Florida Nonprofit Incorporation: Articles, Registered Agent and State Tax Exemption",
+      "url": "https://charitystartguide.com/us/florida/nonprofit-incorporation/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Georgia",
+      "guide_type": "fundraising",
+      "name": "Georgia Charity Registration With the Secretary of State: Forms, Fees and Renewals",
+      "url": "https://charitystartguide.com/us/georgia/charity-registration/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Georgia",
+      "guide_type": "formation",
+      "name": "Georgia Nonprofit Incorporation: Articles, the Newspaper Notice of Intent and State Tax Exemption",
+      "url": "https://charitystartguide.com/us/georgia/nonprofit-incorporation/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Hawaii",
+      "guide_type": "fundraising",
+      "name": "Hawaii Charity Registration With the Attorney General: Forms, Fees and Renewals",
+      "url": "https://charitystartguide.com/us/hawaii/charity-registration/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Hawaii",
+      "guide_type": "formation",
+      "name": "Hawaii Nonprofit Incorporation: Articles, Registered Agent and State Tax Exemption",
+      "url": "https://charitystartguide.com/us/hawaii/nonprofit-incorporation/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Idaho",
+      "guide_type": "formation",
+      "name": "Idaho Nonprofit Incorporation: Articles, Registered Agent and State Tax Exemption",
+      "url": "https://charitystartguide.com/us/idaho/nonprofit-incorporation/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Illinois",
+      "guide_type": "fundraising",
+      "name": "Illinois Attorney General Charity Registration: Form CO-1, Annual Reports and Exemptions",
+      "url": "https://charitystartguide.com/us/illinois/charity-registration/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Illinois",
+      "guide_type": "formation",
+      "name": "Illinois Nonprofit Incorporation: Articles, Registered Agent and State Tax Exemption",
+      "url": "https://charitystartguide.com/us/illinois/nonprofit-incorporation/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Indiana",
+      "guide_type": "formation",
+      "name": "Indiana Nonprofit Incorporation: Articles, Registered Agent and State Tax Exemption",
+      "url": "https://charitystartguide.com/us/indiana/nonprofit-incorporation/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Iowa",
+      "guide_type": "formation",
+      "name": "Iowa Nonprofit Incorporation: Articles, Registered Agent and State Tax Exemption",
+      "url": "https://charitystartguide.com/us/iowa/nonprofit-incorporation/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Kansas",
+      "guide_type": "fundraising",
+      "name": "Kansas Charity Registration With the Secretary of State: Forms, Fees and Renewals",
+      "url": "https://charitystartguide.com/us/kansas/charity-registration/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Kansas",
+      "guide_type": "formation",
+      "name": "Kansas Nonprofit Incorporation: Articles, Registered Agent and State Tax Exemption",
+      "url": "https://charitystartguide.com/us/kansas/nonprofit-incorporation/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Kentucky",
+      "guide_type": "fundraising",
+      "name": "Kentucky Charity Registration With the Attorney General: Forms, Fees and Renewals",
+      "url": "https://charitystartguide.com/us/kentucky/charity-registration/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Kentucky",
+      "guide_type": "formation",
+      "name": "Kentucky Nonprofit Incorporation: Articles, Registered Agent and State Tax Exemption",
+      "url": "https://charitystartguide.com/us/kentucky/nonprofit-incorporation/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Louisiana",
+      "guide_type": "formation",
+      "name": "Louisiana Nonprofit Incorporation: Articles, Registered Agent and State Tax Exemption",
+      "url": "https://charitystartguide.com/us/louisiana/nonprofit-incorporation/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Maine",
+      "guide_type": "fundraising",
+      "name": "Maine Charitable Solicitation License (OPOR): Application, Fees and Annual Renewal",
+      "url": "https://charitystartguide.com/us/maine/charity-registration/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Maine",
+      "guide_type": "formation",
+      "name": "Maine Nonprofit Incorporation: Articles, Registered Agent and State Tax Exemption",
+      "url": "https://charitystartguide.com/us/maine/nonprofit-incorporation/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Maryland",
+      "guide_type": "fundraising",
+      "name": "Maryland Charity Registration With the Secretary of State: Forms, Fees and Renewals",
+      "url": "https://charitystartguide.com/us/maryland/charity-registration/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Maryland",
+      "guide_type": "formation",
+      "name": "Maryland Nonprofit Incorporation: Articles, Registered Agent and State Tax Exemption",
+      "url": "https://charitystartguide.com/us/maryland/nonprofit-incorporation/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Massachusetts",
+      "guide_type": "fundraising",
+      "name": "Massachusetts Charity Registration With the Attorney General: Initial Registration and Form PC",
+      "url": "https://charitystartguide.com/us/massachusetts/charity-registration/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Massachusetts",
+      "guide_type": "formation",
+      "name": "Massachusetts Nonprofit Incorporation: Articles, Registered Agent and State Tax Exemption",
+      "url": "https://charitystartguide.com/us/massachusetts/nonprofit-incorporation/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Michigan",
+      "guide_type": "fundraising",
+      "name": "Michigan Charitable Solicitation Registration With the Attorney General: Initial Filing and Renewal",
+      "url": "https://charitystartguide.com/us/michigan/charity-registration/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Michigan",
+      "guide_type": "formation",
+      "name": "Michigan Nonprofit Incorporation: Articles, Registered Agent and State Tax Exemption",
+      "url": "https://charitystartguide.com/us/michigan/nonprofit-incorporation/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Minnesota",
+      "guide_type": "fundraising",
+      "name": "Minnesota Charity Registration With the Attorney General: Forms, Fees and Renewals",
+      "url": "https://charitystartguide.com/us/minnesota/charity-registration/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Minnesota",
+      "guide_type": "formation",
+      "name": "Minnesota Nonprofit Incorporation: Articles, Registered Agent and State Tax Exemption",
+      "url": "https://charitystartguide.com/us/minnesota/nonprofit-incorporation/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Mississippi",
+      "guide_type": "fundraising",
+      "name": "Mississippi Charity Registration With the Secretary of State: Forms, Fees and Renewals",
+      "url": "https://charitystartguide.com/us/mississippi/charity-registration/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Mississippi",
+      "guide_type": "formation",
+      "name": "Mississippi Nonprofit Incorporation: Articles, Registered Agent and State Tax Exemption",
+      "url": "https://charitystartguide.com/us/mississippi/nonprofit-incorporation/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Missouri",
+      "guide_type": "fundraising",
+      "name": "Missouri Charity Registration With the Attorney General: Forms, Fees and Renewals",
+      "url": "https://charitystartguide.com/us/missouri/charity-registration/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Missouri",
+      "guide_type": "formation",
+      "name": "Missouri Nonprofit Incorporation: Articles, Registered Agent and State Tax Exemption",
+      "url": "https://charitystartguide.com/us/missouri/nonprofit-incorporation/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Montana",
+      "guide_type": "formation",
+      "name": "Montana Nonprofit Incorporation: Articles, Registered Agent and State Tax Exemption",
+      "url": "https://charitystartguide.com/us/montana/nonprofit-incorporation/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Nebraska",
+      "guide_type": "formation",
+      "name": "Nebraska Nonprofit Incorporation: Articles, Registered Agent and State Tax Exemption",
+      "url": "https://charitystartguide.com/us/nebraska/nonprofit-incorporation/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Nevada",
+      "guide_type": "fundraising",
+      "name": "Nevada Charity Registration With the Secretary of State: Forms, Fees and Renewals",
+      "url": "https://charitystartguide.com/us/nevada/charity-registration/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Nevada",
+      "guide_type": "formation",
+      "name": "Nevada Nonprofit Incorporation: Articles, Registered Agent and State Tax Exemption",
+      "url": "https://charitystartguide.com/us/nevada/nonprofit-incorporation/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "New Hampshire",
+      "guide_type": "fundraising",
+      "name": "New Hampshire Charity Registration With the Attorney General: Forms, Fees and Renewals",
+      "url": "https://charitystartguide.com/us/new-hampshire/charity-registration/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "New Hampshire",
+      "guide_type": "formation",
+      "name": "New Hampshire Nonprofit Incorporation: Articles, Registered Agent and State Tax Exemption",
+      "url": "https://charitystartguide.com/us/new-hampshire/nonprofit-incorporation/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "New Jersey",
+      "guide_type": "fundraising",
+      "name": "New Jersey Charity Registration With the Division of Consumer Affairs: Initial Filing and CRI-300R",
+      "url": "https://charitystartguide.com/us/new-jersey/charity-registration/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "New Jersey",
+      "guide_type": "formation",
+      "name": "New Jersey Nonprofit Incorporation: Articles, Registered Agent and State Tax Exemption",
+      "url": "https://charitystartguide.com/us/new-jersey/nonprofit-incorporation/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "New Mexico",
+      "guide_type": "fundraising",
+      "name": "New Mexico Charity Registration With the Attorney General: Forms, Fees and Renewals",
+      "url": "https://charitystartguide.com/us/new-mexico/charity-registration/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "New Mexico",
+      "guide_type": "formation",
+      "name": "New Mexico Nonprofit Incorporation: Articles, Registered Agent and State Tax Exemption",
+      "url": "https://charitystartguide.com/us/new-mexico/nonprofit-incorporation/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "New York",
+      "guide_type": "fundraising",
+      "name": "New York Charities Bureau Registration: Form CHAR410, CHAR500 and Annual Filings",
+      "url": "https://charitystartguide.com/us/new-york/charity-registration/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "New York",
+      "guide_type": "formation",
+      "name": "New York Nonprofit Incorporation: Articles, Registered Agent and State Tax Exemption",
+      "url": "https://charitystartguide.com/us/new-york/nonprofit-incorporation/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "North Carolina",
+      "guide_type": "fundraising",
+      "name": "North Carolina Charity Registration With the Secretary of State: Forms, Fees and Renewals",
+      "url": "https://charitystartguide.com/us/north-carolina/charity-registration/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "North Carolina",
+      "guide_type": "formation",
+      "name": "North Carolina Nonprofit Incorporation: Articles (Form N-01), Dissolution Clause and Tax Exemption",
+      "url": "https://charitystartguide.com/us/north-carolina/nonprofit-incorporation/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "North Dakota",
+      "guide_type": "fundraising",
+      "name": "North Dakota Charity Registration With the Secretary of State: Forms, Fees and Renewals",
+      "url": "https://charitystartguide.com/us/north-dakota/charity-registration/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "North Dakota",
+      "guide_type": "formation",
+      "name": "North Dakota Nonprofit Incorporation: Articles, Registered Agent and State Tax Exemption",
+      "url": "https://charitystartguide.com/us/north-dakota/nonprofit-incorporation/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Ohio",
+      "guide_type": "fundraising",
+      "name": "Ohio Charity Registration With the Attorney General: Forms, Fees and Renewals",
+      "url": "https://charitystartguide.com/us/ohio/charity-registration/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Ohio",
+      "guide_type": "formation",
+      "name": "Ohio Nonprofit Incorporation: Form 532B Articles, Statutory Agent and First State Filings",
+      "url": "https://charitystartguide.com/us/ohio/nonprofit-incorporation/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Oklahoma",
+      "guide_type": "formation",
+      "name": "Oklahoma Nonprofit Incorporation: Articles, Registered Agent and State Tax Exemption",
+      "url": "https://charitystartguide.com/us/oklahoma/nonprofit-incorporation/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Oregon",
+      "guide_type": "fundraising",
+      "name": "Oregon Charity Registration With the Department of Justice: Forms, Fees and Renewals",
+      "url": "https://charitystartguide.com/us/oregon/charity-registration/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Oregon",
+      "guide_type": "formation",
+      "name": "Oregon Nonprofit Incorporation: Articles, Registered Agent and State Tax Exemption",
+      "url": "https://charitystartguide.com/us/oregon/nonprofit-incorporation/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Pennsylvania",
+      "guide_type": "fundraising",
+      "name": "Pennsylvania BCO Charity Registration: Form BCO-10, Fees and Annual Renewal",
+      "url": "https://charitystartguide.com/us/pennsylvania/charity-registration/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Pennsylvania",
+      "guide_type": "formation",
+      "name": "Pennsylvania Nonprofit Incorporation: Articles, Registered Agent and State Tax Exemption",
+      "url": "https://charitystartguide.com/us/pennsylvania/nonprofit-incorporation/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Rhode Island",
+      "guide_type": "fundraising",
+      "name": "Rhode Island Charity Registration With the Department of Business Regulation: Forms and Renewals",
+      "url": "https://charitystartguide.com/us/rhode-island/charity-registration/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Rhode Island",
+      "guide_type": "formation",
+      "name": "Rhode Island Nonprofit Incorporation: Articles, Registered Agent and State Tax Exemption",
+      "url": "https://charitystartguide.com/us/rhode-island/nonprofit-incorporation/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "South Carolina",
+      "guide_type": "fundraising",
+      "name": "South Carolina Charity Registration With the Secretary of State: Forms, Fees and Renewals",
+      "url": "https://charitystartguide.com/us/south-carolina/charity-registration/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "South Carolina",
+      "guide_type": "formation",
+      "name": "South Carolina Nonprofit Incorporation: Articles, Registered Agent and State Tax Exemption",
+      "url": "https://charitystartguide.com/us/south-carolina/nonprofit-incorporation/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "South Dakota",
+      "guide_type": "formation",
+      "name": "South Dakota Nonprofit Incorporation: Articles, Registered Agent and State Tax Exemption",
+      "url": "https://charitystartguide.com/us/south-dakota/nonprofit-incorporation/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Tennessee",
+      "guide_type": "fundraising",
+      "name": "Tennessee Charity Registration With the Secretary of State: Forms, Fees and Renewals",
+      "url": "https://charitystartguide.com/us/tennessee/charity-registration/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Tennessee",
+      "guide_type": "formation",
+      "name": "Tennessee Nonprofit Incorporation: Articles, Registered Agent and State Tax Exemption",
+      "url": "https://charitystartguide.com/us/tennessee/nonprofit-incorporation/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Texas",
+      "guide_type": "formation",
+      "name": "Texas Nonprofit Certificate of Formation (Form 202) and Comptroller Exemption (Form AP-204)",
+      "url": "https://charitystartguide.com/us/texas/nonprofit-incorporation/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "United States",
+      "guide_type": "refusal",
+      "name": "IRS Additional Information Request on Form 1023 or 1023-EZ: How to Read and Answer It",
+      "url": "https://charitystartguide.com/us/irs-1023-information-request/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "United States",
+      "guide_type": "registration",
+      "name": "IRS Form 1023-EZ: The Eligibility Worksheet, Filing on Pay.gov and the Determination Letter",
+      "url": "https://charitystartguide.com/us/irs-form-1023-ez/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "United States",
+      "guide_type": "registration",
+      "name": "IRS Form 1023: The Full 501(c)(3) Application, Narrative, Financial Data and Determination Letter",
+      "url": "https://charitystartguide.com/us/irs-form-1023/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "United States",
+      "guide_type": "refusal",
+      "name": "IRS Proposed Adverse Determination on a 501(c)(3) Application: Protest, Appeals and Reapplying",
+      "url": "https://charitystartguide.com/us/irs-1023-adverse-determination/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Utah",
+      "guide_type": "fundraising",
+      "name": "Utah Charity Registration With the Division of Consumer Protection: Forms, Fees and Renewals",
+      "url": "https://charitystartguide.com/us/utah/charity-registration/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Utah",
+      "guide_type": "formation",
+      "name": "Utah Nonprofit Incorporation: Articles, Registered Agent and State Tax Exemption",
+      "url": "https://charitystartguide.com/us/utah/nonprofit-incorporation/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Vermont",
+      "guide_type": "formation",
+      "name": "Vermont Nonprofit Incorporation: Articles, Registered Agent and State Tax Exemption",
+      "url": "https://charitystartguide.com/us/vermont/nonprofit-incorporation/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Virginia",
+      "guide_type": "fundraising",
+      "name": "Virginia Charitable Solicitation Registration With VDACS: Forms 100 and 102 and Renewal",
+      "url": "https://charitystartguide.com/us/virginia/charity-registration/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Virginia",
+      "guide_type": "formation",
+      "name": "Virginia Nonprofit Incorporation: Articles, Registered Agent and State Tax Exemption",
+      "url": "https://charitystartguide.com/us/virginia/nonprofit-incorporation/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Washington",
+      "guide_type": "fundraising",
+      "name": "Washington Charities Program Registration: Secretary of State Filing, Fees and Renewals",
+      "url": "https://charitystartguide.com/us/washington/charity-registration/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Washington",
+      "guide_type": "formation",
+      "name": "Washington Nonprofit Incorporation: Articles, Registered Agent and State Tax Exemption",
+      "url": "https://charitystartguide.com/us/washington/nonprofit-incorporation/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "West Virginia",
+      "guide_type": "fundraising",
+      "name": "West Virginia Charity Registration With the Secretary of State: Forms, Fees and Renewals",
+      "url": "https://charitystartguide.com/us/west-virginia/charity-registration/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "West Virginia",
+      "guide_type": "formation",
+      "name": "West Virginia Nonprofit Incorporation: Articles, Registered Agent and State Tax Exemption",
+      "url": "https://charitystartguide.com/us/west-virginia/nonprofit-incorporation/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Wisconsin",
+      "guide_type": "fundraising",
+      "name": "Wisconsin Charity Registration With DFI: Forms, Fees and Annual Renewal",
+      "url": "https://charitystartguide.com/us/wisconsin/charity-registration/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Wisconsin",
+      "guide_type": "formation",
+      "name": "Wisconsin Nonprofit Incorporation: Articles, Registered Agent and State Tax Exemption",
+      "url": "https://charitystartguide.com/us/wisconsin/nonprofit-incorporation/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Wyoming",
+      "guide_type": "formation",
+      "name": "Wyoming Nonprofit Incorporation: Articles, Registered Agent and State Tax Exemption",
+      "url": "https://charitystartguide.com/us/wyoming/nonprofit-incorporation/"
+    }
+  ]
+}

@@ -1,0 +1,3658 @@
+{
+  "umbrella": "special-ed",
+  "site_name": "Special Ed Start Guide",
+  "domain": "specialedstartguide.com",
+  "canonical_directory": "https://specialedstartguide.com/blog/special-ed-reference-directory-2026",
+  "updated": "2026-12-09",
+  "license": "CC-BY-4.0",
+  "record_count": 521,
+  "records": [
+    {
+      "country": "AE",
+      "jurisdiction": "UAE",
+      "guide_type": "transition",
+      "name": "UAE Post-School Transition Roadmap",
+      "url": "https://specialedstartguide.com/ae/transition/"
+    },
+    {
+      "country": "AE",
+      "jurisdiction": "UAE",
+      "guide_type": "advocacy",
+      "name": "UAE Special Ed Advocacy Playbook",
+      "url": "https://specialedstartguide.com/ae/advocacy/"
+    },
+    {
+      "country": "AE",
+      "jurisdiction": "UAE",
+      "guide_type": "assessment",
+      "name": "UAE Special Ed Assessment Decoder",
+      "url": "https://specialedstartguide.com/ae/assessment/"
+    },
+    {
+      "country": "AE",
+      "jurisdiction": "UAE",
+      "guide_type": "iep-guide",
+      "name": "UAE Special Ed Blueprint",
+      "url": "https://specialedstartguide.com/ae/iep-guide/"
+    },
+    {
+      "country": "AE",
+      "jurisdiction": "UAE",
+      "guide_type": "rights",
+      "name": "UAE Special Ed Parent Rights Compass",
+      "url": "https://specialedstartguide.com/ae/rights/"
+    },
+    {
+      "country": "ALL",
+      "jurisdiction": "Global",
+      "guide_type": "condition",
+      "name": "ADHD Advocacy & Accommodation Playbook",
+      "url": "https://specialedstartguide.com/adhd-advocacy/"
+    },
+    {
+      "country": "ALL",
+      "jurisdiction": "Global",
+      "guide_type": "test-decoder",
+      "name": "ADHD Rating Scale Decoder: Conners, Vanderbilt & BASC",
+      "url": "https://specialedstartguide.com/adhd-rating-scale-decoder/"
+    },
+    {
+      "country": "ALL",
+      "jurisdiction": "Global",
+      "guide_type": "test-decoder",
+      "name": "Achievement Test Decoder: Woodcock-Johnson, WIAT & KTEA",
+      "url": "https://specialedstartguide.com/achievement-test-decoder/"
+    },
+    {
+      "country": "ALL",
+      "jurisdiction": "Global",
+      "guide_type": "test-decoder",
+      "name": "Adaptive Behavior Report Decoder: Vineland-3 and ABAS-3",
+      "url": "https://specialedstartguide.com/adaptive-behavior-decoder/"
+    },
+    {
+      "country": "ALL",
+      "jurisdiction": "Global",
+      "guide_type": "condition",
+      "name": "Anxiety & School Refusal IEP/504 Playbook",
+      "url": "https://specialedstartguide.com/anxiety-school-refusal-iep/"
+    },
+    {
+      "country": "ALL",
+      "jurisdiction": "Global",
+      "guide_type": "test-decoder",
+      "name": "Autism Evaluation Report Decoder: ADOS-2, SRS-2, ASRS & More",
+      "url": "https://specialedstartguide.com/autism-eval-decoder/"
+    },
+    {
+      "country": "ALL",
+      "jurisdiction": "Global",
+      "guide_type": "condition",
+      "name": "Autism IEP & Accommodation Toolkit",
+      "url": "https://specialedstartguide.com/autism-iep/"
+    },
+    {
+      "country": "ALL",
+      "jurisdiction": "Global",
+      "guide_type": "test-decoder",
+      "name": "BASC-3 Report Decoder: Behavior and Emotional Rating Scales for Parents",
+      "url": "https://specialedstartguide.com/basc-3-decoder/"
+    },
+    {
+      "country": "ALL",
+      "jurisdiction": "Global",
+      "guide_type": "test-decoder",
+      "name": "BRIEF-2 Report Decoder: Executive Function Rating Scales for Parents",
+      "url": "https://specialedstartguide.com/brief-2-decoder/"
+    },
+    {
+      "country": "ALL",
+      "jurisdiction": "Global",
+      "guide_type": "test-decoder",
+      "name": "Beery VMI Report Decoder: Visual-Motor Integration Scores for Parents",
+      "url": "https://specialedstartguide.com/beery-vmi-decoder/"
+    },
+    {
+      "country": "ALL",
+      "jurisdiction": "Global",
+      "guide_type": "condition",
+      "name": "Behavior Support & FBA/BIP Toolkit",
+      "url": "https://specialedstartguide.com/behavior-support/"
+    },
+    {
+      "country": "ALL",
+      "jurisdiction": "Global",
+      "guide_type": "condition",
+      "name": "Blind & Low Vision IEP & Braille Access Toolkit",
+      "url": "https://specialedstartguide.com/blind-low-vision-iep/"
+    },
+    {
+      "country": "ALL",
+      "jurisdiction": "Global",
+      "guide_type": "test-decoder",
+      "name": "CTOPP-2 Report Decoder: Phonological Processing Scores for Parents",
+      "url": "https://specialedstartguide.com/ctopp-2-decoder/"
+    },
+    {
+      "country": "ALL",
+      "jurisdiction": "Global",
+      "guide_type": "condition",
+      "name": "Deaf & Hard of Hearing IEP & Communication Access Toolkit",
+      "url": "https://specialedstartguide.com/deaf-hard-of-hearing-iep/"
+    },
+    {
+      "country": "ALL",
+      "jurisdiction": "Global",
+      "guide_type": "condition",
+      "name": "Down Syndrome IEP & Inclusion Toolkit",
+      "url": "https://specialedstartguide.com/down-syndrome-iep/"
+    },
+    {
+      "country": "ALL",
+      "jurisdiction": "Global",
+      "guide_type": "condition",
+      "name": "Dyscalculia Support & Math Intervention Kit",
+      "url": "https://specialedstartguide.com/dyscalculia-support/"
+    },
+    {
+      "country": "ALL",
+      "jurisdiction": "Global",
+      "guide_type": "condition",
+      "name": "Dysgraphia Support & Writing Accommodation Kit",
+      "url": "https://specialedstartguide.com/dysgraphia-support/"
+    },
+    {
+      "country": "ALL",
+      "jurisdiction": "Global",
+      "guide_type": "condition",
+      "name": "Dyslexia Support & Reading Intervention Kit",
+      "url": "https://specialedstartguide.com/dyslexia-support/"
+    },
+    {
+      "country": "ALL",
+      "jurisdiction": "Global",
+      "guide_type": "condition",
+      "name": "Intellectual Disability IEP & Placement Playbook",
+      "url": "https://specialedstartguide.com/intellectual-disability-iep/"
+    },
+    {
+      "country": "ALL",
+      "jurisdiction": "Global",
+      "guide_type": "condition",
+      "name": "Medical 504 Plan Toolkit: Diabetes, Epilepsy & Severe Allergies",
+      "url": "https://specialedstartguide.com/medical-504-plan/"
+    },
+    {
+      "country": "ALL",
+      "jurisdiction": "Global",
+      "guide_type": "condition",
+      "name": "PDA School Support Toolkit: Demand-Avoidant Autistic Children at School",
+      "url": "https://specialedstartguide.com/pda-school-support/"
+    },
+    {
+      "country": "ALL",
+      "jurisdiction": "Global",
+      "guide_type": "test-decoder",
+      "name": "Sensory Profile 2 Report Decoder: OT Sensory Scores for Parents",
+      "url": "https://specialedstartguide.com/sensory-profile-2-decoder/"
+    },
+    {
+      "country": "ALL",
+      "jurisdiction": "Global",
+      "guide_type": "condition",
+      "name": "Speech-Language & Apraxia IEP Toolkit",
+      "url": "https://specialedstartguide.com/speech-apraxia-iep/"
+    },
+    {
+      "country": "ALL",
+      "jurisdiction": "Global",
+      "guide_type": "test-decoder",
+      "name": "Speech-Language Evaluation Decoder: CELF-5 & Related Tests",
+      "url": "https://specialedstartguide.com/speech-language-eval-decoder/"
+    },
+    {
+      "country": "ALL",
+      "jurisdiction": "Global",
+      "guide_type": "condition",
+      "name": "Twice-Exceptional (2e) Advocacy Playbook: Gifted with a Disability",
+      "url": "https://specialedstartguide.com/twice-exceptional-advocacy/"
+    },
+    {
+      "country": "ALL",
+      "jurisdiction": "Global",
+      "guide_type": "test-decoder",
+      "name": "WISC-V Score Report Decoder for Parents",
+      "url": "https://specialedstartguide.com/wisc-v-decoder/"
+    },
+    {
+      "country": "AT",
+      "jurisdiction": "Austria",
+      "guide_type": "iep-guide",
+      "name": "Austria Special Education Blueprint",
+      "url": "https://specialedstartguide.com/at/iep-guide/"
+    },
+    {
+      "country": "AU",
+      "jurisdiction": "Australia",
+      "guide_type": "assessment",
+      "name": "Australia Disability Assessment Decoder",
+      "url": "https://specialedstartguide.com/au/assessment/"
+    },
+    {
+      "country": "AU",
+      "jurisdiction": "Australia",
+      "guide_type": "rights",
+      "name": "Australia Disability Education Parent Rights Compass",
+      "url": "https://specialedstartguide.com/au/rights/"
+    },
+    {
+      "country": "AU",
+      "jurisdiction": "Australia",
+      "guide_type": "condition",
+      "name": "Australia Dyslexia School Support Toolkit: Adjustments, NCCD and Exam Access by State",
+      "url": "https://specialedstartguide.com/au/dyslexia/"
+    },
+    {
+      "country": "AU",
+      "jurisdiction": "Australia",
+      "guide_type": "test-decoder",
+      "name": "Australia NCCD Decoder: Levels of Adjustment for Parents",
+      "url": "https://specialedstartguide.com/au/nccd/"
+    },
+    {
+      "country": "AU",
+      "jurisdiction": "Australia",
+      "guide_type": "transition",
+      "name": "Australia Post-Secondary Transition Roadmap",
+      "url": "https://specialedstartguide.com/au/transition/"
+    },
+    {
+      "country": "AU",
+      "jurisdiction": "Australian Capital Territory",
+      "guide_type": "advocacy",
+      "name": "Australian Capital Territory Disability Advocacy Playbook",
+      "url": "https://specialedstartguide.com/au/australian-capital-territory/advocacy/"
+    },
+    {
+      "country": "AU",
+      "jurisdiction": "Australian Capital Territory",
+      "guide_type": "iep-guide",
+      "name": "Australian Capital Territory Disability Support Blueprint",
+      "url": "https://specialedstartguide.com/au/australian-capital-territory/iep-guide/"
+    },
+    {
+      "country": "AU",
+      "jurisdiction": "New South Wales",
+      "guide_type": "exclusion",
+      "name": "NSW Public School Suspension and Expulsion Appeal Guide",
+      "url": "https://specialedstartguide.com/au/new-south-wales/suspension-expulsion/"
+    },
+    {
+      "country": "AU",
+      "jurisdiction": "New South Wales",
+      "guide_type": "condition",
+      "name": "New South Wales ADHD School Support Toolkit: Adjustments, Learning Support and Behaviour Plans",
+      "url": "https://specialedstartguide.com/au/new-south-wales/adhd/"
+    },
+    {
+      "country": "AU",
+      "jurisdiction": "New South Wales",
+      "guide_type": "condition",
+      "name": "New South Wales Autism School Support Toolkit: Adjustments, Funding and Support Classes",
+      "url": "https://specialedstartguide.com/au/new-south-wales/autism/"
+    },
+    {
+      "country": "AU",
+      "jurisdiction": "New South Wales",
+      "guide_type": "advocacy",
+      "name": "New South Wales Disability Advocacy Playbook",
+      "url": "https://specialedstartguide.com/au/new-south-wales/advocacy/"
+    },
+    {
+      "country": "AU",
+      "jurisdiction": "New South Wales",
+      "guide_type": "iep-guide",
+      "name": "New South Wales Disability Support Blueprint",
+      "url": "https://specialedstartguide.com/au/new-south-wales/iep-guide/"
+    },
+    {
+      "country": "AU",
+      "jurisdiction": "Northern Territory",
+      "guide_type": "advocacy",
+      "name": "Northern Territory Disability Advocacy Playbook",
+      "url": "https://specialedstartguide.com/au/northern-territory/advocacy/"
+    },
+    {
+      "country": "AU",
+      "jurisdiction": "Northern Territory",
+      "guide_type": "iep-guide",
+      "name": "Northern Territory Disability Support Blueprint",
+      "url": "https://specialedstartguide.com/au/northern-territory/iep-guide/"
+    },
+    {
+      "country": "AU",
+      "jurisdiction": "Queensland",
+      "guide_type": "condition",
+      "name": "Queensland ADHD School Support Toolkit: Adjustments, Personalised Learning and Behaviour Support",
+      "url": "https://specialedstartguide.com/au/queensland/adhd/"
+    },
+    {
+      "country": "AU",
+      "jurisdiction": "Queensland",
+      "guide_type": "condition",
+      "name": "Queensland Autism School Support Toolkit: Adjustments, EAP Verification and Special Programs",
+      "url": "https://specialedstartguide.com/au/queensland/autism/"
+    },
+    {
+      "country": "AU",
+      "jurisdiction": "Queensland",
+      "guide_type": "advocacy",
+      "name": "Queensland Disability Advocacy Playbook",
+      "url": "https://specialedstartguide.com/au/queensland/advocacy/"
+    },
+    {
+      "country": "AU",
+      "jurisdiction": "Queensland",
+      "guide_type": "iep-guide",
+      "name": "Queensland Disability Support Blueprint",
+      "url": "https://specialedstartguide.com/au/queensland/iep-guide/"
+    },
+    {
+      "country": "AU",
+      "jurisdiction": "Queensland",
+      "guide_type": "exclusion",
+      "name": "Queensland State School Suspension and Exclusion Guide",
+      "url": "https://specialedstartguide.com/au/queensland/suspension-exclusion/"
+    },
+    {
+      "country": "AU",
+      "jurisdiction": "South Australia",
+      "guide_type": "condition",
+      "name": "South Australia ADHD School Support Toolkit: One Plans, IESP and Behaviour Support",
+      "url": "https://specialedstartguide.com/au/south-australia/adhd/"
+    },
+    {
+      "country": "AU",
+      "jurisdiction": "South Australia",
+      "guide_type": "condition",
+      "name": "South Australia Autism School Support Toolkit: One Plans, IESP Funding and Autism Inclusion Teachers",
+      "url": "https://specialedstartguide.com/au/south-australia/autism/"
+    },
+    {
+      "country": "AU",
+      "jurisdiction": "South Australia",
+      "guide_type": "advocacy",
+      "name": "South Australia Disability Advocacy Playbook",
+      "url": "https://specialedstartguide.com/au/south-australia/advocacy/"
+    },
+    {
+      "country": "AU",
+      "jurisdiction": "South Australia",
+      "guide_type": "iep-guide",
+      "name": "South Australia Disability Support Blueprint",
+      "url": "https://specialedstartguide.com/au/south-australia/iep-guide/"
+    },
+    {
+      "country": "AU",
+      "jurisdiction": "Tasmania",
+      "guide_type": "advocacy",
+      "name": "Tasmania Disability Advocacy Playbook",
+      "url": "https://specialedstartguide.com/au/tasmania/advocacy/"
+    },
+    {
+      "country": "AU",
+      "jurisdiction": "Tasmania",
+      "guide_type": "iep-guide",
+      "name": "Tasmania Disability Support Blueprint",
+      "url": "https://specialedstartguide.com/au/tasmania/iep-guide/"
+    },
+    {
+      "country": "AU",
+      "jurisdiction": "Victoria",
+      "guide_type": "condition",
+      "name": "Victoria ADHD School Support Toolkit: Disability Inclusion, Student Support Groups and Adjustments",
+      "url": "https://specialedstartguide.com/au/victoria/adhd/"
+    },
+    {
+      "country": "AU",
+      "jurisdiction": "Victoria",
+      "guide_type": "condition",
+      "name": "Victoria Autism School Support Toolkit: Disability Inclusion, Student Support Groups and Funding",
+      "url": "https://specialedstartguide.com/au/victoria/autism/"
+    },
+    {
+      "country": "AU",
+      "jurisdiction": "Victoria",
+      "guide_type": "advocacy",
+      "name": "Victoria Disability Advocacy Playbook",
+      "url": "https://specialedstartguide.com/au/victoria/advocacy/"
+    },
+    {
+      "country": "AU",
+      "jurisdiction": "Victoria",
+      "guide_type": "iep-guide",
+      "name": "Victoria Disability Support Blueprint",
+      "url": "https://specialedstartguide.com/au/victoria/iep-guide/"
+    },
+    {
+      "country": "AU",
+      "jurisdiction": "Victoria",
+      "guide_type": "exclusion",
+      "name": "Victoria Government School Suspension and Expulsion Appeal Guide",
+      "url": "https://specialedstartguide.com/au/victoria/suspension-expulsion/"
+    },
+    {
+      "country": "AU",
+      "jurisdiction": "Western Australia",
+      "guide_type": "condition",
+      "name": "Western Australia ADHD School Support Toolkit: Documented Plans, Adjustments and Behaviour Support",
+      "url": "https://specialedstartguide.com/au/western-australia/adhd/"
+    },
+    {
+      "country": "AU",
+      "jurisdiction": "Western Australia",
+      "guide_type": "condition",
+      "name": "Western Australia Autism School Support Toolkit: Documented Plans, IDA Funding and Education Support",
+      "url": "https://specialedstartguide.com/au/western-australia/autism/"
+    },
+    {
+      "country": "AU",
+      "jurisdiction": "Western Australia",
+      "guide_type": "advocacy",
+      "name": "Western Australia Disability Advocacy Playbook",
+      "url": "https://specialedstartguide.com/au/western-australia/advocacy/"
+    },
+    {
+      "country": "AU",
+      "jurisdiction": "Western Australia",
+      "guide_type": "iep-guide",
+      "name": "Western Australia Disability Support Blueprint",
+      "url": "https://specialedstartguide.com/au/western-australia/iep-guide/"
+    },
+    {
+      "country": "BE",
+      "jurisdiction": "Belgium",
+      "guide_type": "iep-guide",
+      "name": "Belgium Special Education Blueprint",
+      "url": "https://specialedstartguide.com/be/iep-guide/"
+    },
+    {
+      "country": "CA",
+      "jurisdiction": "Alberta",
+      "guide_type": "condition",
+      "name": "Alberta Autism School Support Toolkit: IPPs, Specialized Supports and FSCD",
+      "url": "https://specialedstartguide.com/ca/alberta/autism/"
+    },
+    {
+      "country": "CA",
+      "jurisdiction": "Alberta",
+      "guide_type": "condition",
+      "name": "Alberta Dyslexia School Support Toolkit: Literacy Screening, IPPs and Assessments",
+      "url": "https://specialedstartguide.com/ca/alberta/dyslexia/"
+    },
+    {
+      "country": "CA",
+      "jurisdiction": "Alberta",
+      "guide_type": "iep-guide",
+      "name": "Alberta IEP & Support Plan Blueprint",
+      "url": "https://specialedstartguide.com/ca/alberta/iep-guide/"
+    },
+    {
+      "country": "CA",
+      "jurisdiction": "Alberta",
+      "guide_type": "adult-services",
+      "name": "Alberta PDD Eligibility and Transition at 18 Guide",
+      "url": "https://specialedstartguide.com/ca/alberta/pdd-eligibility/"
+    },
+    {
+      "country": "CA",
+      "jurisdiction": "Alberta",
+      "guide_type": "advocacy",
+      "name": "Alberta Special Ed Advocacy Playbook",
+      "url": "https://specialedstartguide.com/ca/alberta/advocacy/"
+    },
+    {
+      "country": "CA",
+      "jurisdiction": "Alberta",
+      "guide_type": "test-decoder",
+      "name": "Alberta Special Education Codes Decoder",
+      "url": "https://specialedstartguide.com/ca/alberta/special-education-codes/"
+    },
+    {
+      "country": "CA",
+      "jurisdiction": "British Columbia",
+      "guide_type": "test-decoder",
+      "name": "BC Special Education Designation Codes Decoder",
+      "url": "https://specialedstartguide.com/ca/british-columbia/designation-codes/"
+    },
+    {
+      "country": "CA",
+      "jurisdiction": "British Columbia",
+      "guide_type": "condition",
+      "name": "British Columbia Autism School Support Toolkit: Category G, IEPs and Autism Funding",
+      "url": "https://specialedstartguide.com/ca/british-columbia/autism/"
+    },
+    {
+      "country": "CA",
+      "jurisdiction": "British Columbia",
+      "guide_type": "adult-services",
+      "name": "British Columbia CLBC Eligibility and Transition at 19 Guide",
+      "url": "https://specialedstartguide.com/ca/british-columbia/clbc-eligibility/"
+    },
+    {
+      "country": "CA",
+      "jurisdiction": "British Columbia",
+      "guide_type": "condition",
+      "name": "British Columbia Dyslexia School Support Toolkit: Learning Disability Designation, IEPs and Moore",
+      "url": "https://specialedstartguide.com/ca/british-columbia/dyslexia/"
+    },
+    {
+      "country": "CA",
+      "jurisdiction": "British Columbia",
+      "guide_type": "iep-guide",
+      "name": "British Columbia IEP & Designation Blueprint",
+      "url": "https://specialedstartguide.com/ca/british-columbia/iep-guide/"
+    },
+    {
+      "country": "CA",
+      "jurisdiction": "British Columbia",
+      "guide_type": "advocacy",
+      "name": "British Columbia Special Ed Advocacy Playbook",
+      "url": "https://specialedstartguide.com/ca/british-columbia/advocacy/"
+    },
+    {
+      "country": "CA",
+      "jurisdiction": "Canada",
+      "guide_type": "transition",
+      "name": "Canada Post-Secondary Transition Roadmap",
+      "url": "https://specialedstartguide.com/ca/transition/"
+    },
+    {
+      "country": "CA",
+      "jurisdiction": "Canada",
+      "guide_type": "assessment",
+      "name": "Canada Special Ed Assessment Decoder",
+      "url": "https://specialedstartguide.com/ca/assessment/"
+    },
+    {
+      "country": "CA",
+      "jurisdiction": "Canada",
+      "guide_type": "rights",
+      "name": "Canada Special Ed Parent Rights Compass",
+      "url": "https://specialedstartguide.com/ca/rights/"
+    },
+    {
+      "country": "CA",
+      "jurisdiction": "Manitoba",
+      "guide_type": "iep-guide",
+      "name": "Manitoba IEP & Funding Blueprint",
+      "url": "https://specialedstartguide.com/ca/manitoba/iep-guide/"
+    },
+    {
+      "country": "CA",
+      "jurisdiction": "Manitoba",
+      "guide_type": "advocacy",
+      "name": "Manitoba Special Ed Advocacy Playbook",
+      "url": "https://specialedstartguide.com/ca/manitoba/advocacy/"
+    },
+    {
+      "country": "CA",
+      "jurisdiction": "New Brunswick",
+      "guide_type": "iep-guide",
+      "name": "New Brunswick IEP & Support Plan Blueprint",
+      "url": "https://specialedstartguide.com/ca/new-brunswick/iep-guide/"
+    },
+    {
+      "country": "CA",
+      "jurisdiction": "New Brunswick",
+      "guide_type": "advocacy",
+      "name": "New Brunswick Special Ed Advocacy Playbook",
+      "url": "https://specialedstartguide.com/ca/new-brunswick/advocacy/"
+    },
+    {
+      "country": "CA",
+      "jurisdiction": "Newfoundland and Labrador",
+      "guide_type": "iep-guide",
+      "name": "Newfoundland & Labrador IEP & Support Plan Blueprint",
+      "url": "https://specialedstartguide.com/ca/newfoundland-and-labrador/iep-guide/"
+    },
+    {
+      "country": "CA",
+      "jurisdiction": "Newfoundland and Labrador",
+      "guide_type": "advocacy",
+      "name": "Newfoundland & Labrador Special Ed Advocacy Playbook",
+      "url": "https://specialedstartguide.com/ca/newfoundland-and-labrador/advocacy/"
+    },
+    {
+      "country": "CA",
+      "jurisdiction": "Northwest Territories",
+      "guide_type": "iep-guide",
+      "name": "Northwest Territories IEP & Support Plan Blueprint",
+      "url": "https://specialedstartguide.com/ca/northwest-territories/iep-guide/"
+    },
+    {
+      "country": "CA",
+      "jurisdiction": "Northwest Territories",
+      "guide_type": "advocacy",
+      "name": "Northwest Territories Special Ed Advocacy Playbook",
+      "url": "https://specialedstartguide.com/ca/northwest-territories/advocacy/"
+    },
+    {
+      "country": "CA",
+      "jurisdiction": "Nova Scotia",
+      "guide_type": "iep-guide",
+      "name": "Nova Scotia IEP & Support Plan Blueprint",
+      "url": "https://specialedstartguide.com/ca/nova-scotia/iep-guide/"
+    },
+    {
+      "country": "CA",
+      "jurisdiction": "Nova Scotia",
+      "guide_type": "advocacy",
+      "name": "Nova Scotia Special Ed Advocacy Playbook",
+      "url": "https://specialedstartguide.com/ca/nova-scotia/advocacy/"
+    },
+    {
+      "country": "CA",
+      "jurisdiction": "Nunavut",
+      "guide_type": "iep-guide",
+      "name": "Nunavut IEP & Support Plan Blueprint",
+      "url": "https://specialedstartguide.com/ca/nunavut/iep-guide/"
+    },
+    {
+      "country": "CA",
+      "jurisdiction": "Nunavut",
+      "guide_type": "advocacy",
+      "name": "Nunavut Special Ed Advocacy Playbook",
+      "url": "https://specialedstartguide.com/ca/nunavut/advocacy/"
+    },
+    {
+      "country": "CA",
+      "jurisdiction": "Ontario",
+      "guide_type": "condition",
+      "name": "Ontario ADHD School Support Toolkit: IEPs, IPRCs and Accommodations",
+      "url": "https://specialedstartguide.com/ca/ontario/adhd/"
+    },
+    {
+      "country": "CA",
+      "jurisdiction": "Ontario",
+      "guide_type": "condition",
+      "name": "Ontario Autism School Support Toolkit: IPRCs, IEPs and the Ontario Autism Program",
+      "url": "https://specialedstartguide.com/ca/ontario/autism/"
+    },
+    {
+      "country": "CA",
+      "jurisdiction": "Ontario",
+      "guide_type": "adult-services",
+      "name": "Ontario DSO and Passport Funding Guide for Adults with Developmental Disabilities",
+      "url": "https://specialedstartguide.com/ca/ontario/dso-passport/"
+    },
+    {
+      "country": "CA",
+      "jurisdiction": "Ontario",
+      "guide_type": "condition",
+      "name": "Ontario Dyslexia School Support Toolkit: Right to Read, IPRCs and IEPs",
+      "url": "https://specialedstartguide.com/ca/ontario/dyslexia/"
+    },
+    {
+      "country": "CA",
+      "jurisdiction": "Ontario",
+      "guide_type": "iep-guide",
+      "name": "Ontario IEP & IPRC Blueprint",
+      "url": "https://specialedstartguide.com/ca/ontario/iep-guide/"
+    },
+    {
+      "country": "CA",
+      "jurisdiction": "Ontario",
+      "guide_type": "exclusion",
+      "name": "Ontario School Suspension and Expulsion Appeal Guide",
+      "url": "https://specialedstartguide.com/ca/ontario/suspension-expulsion/"
+    },
+    {
+      "country": "CA",
+      "jurisdiction": "Ontario",
+      "guide_type": "advocacy",
+      "name": "Ontario Special Ed Advocacy Playbook",
+      "url": "https://specialedstartguide.com/ca/ontario/advocacy/"
+    },
+    {
+      "country": "CA",
+      "jurisdiction": "Prince Edward Island",
+      "guide_type": "iep-guide",
+      "name": "Prince Edward Island IEP & Support Plan Blueprint",
+      "url": "https://specialedstartguide.com/ca/prince-edward-island/iep-guide/"
+    },
+    {
+      "country": "CA",
+      "jurisdiction": "Prince Edward Island",
+      "guide_type": "advocacy",
+      "name": "Prince Edward Island Special Ed Advocacy Playbook",
+      "url": "https://specialedstartguide.com/ca/prince-edward-island/advocacy/"
+    },
+    {
+      "country": "CA",
+      "jurisdiction": "Quebec",
+      "guide_type": "iep-guide",
+      "name": "Quebec Plan d'Intervention & Accommodations Blueprint",
+      "url": "https://specialedstartguide.com/ca/quebec/iep-guide/"
+    },
+    {
+      "country": "CA",
+      "jurisdiction": "Quebec",
+      "guide_type": "advocacy",
+      "name": "Quebec Special Ed Advocacy Playbook",
+      "url": "https://specialedstartguide.com/ca/quebec/advocacy/"
+    },
+    {
+      "country": "CA",
+      "jurisdiction": "Saskatchewan",
+      "guide_type": "iep-guide",
+      "name": "Saskatchewan IEP & Support Plan Blueprint",
+      "url": "https://specialedstartguide.com/ca/saskatchewan/iep-guide/"
+    },
+    {
+      "country": "CA",
+      "jurisdiction": "Saskatchewan",
+      "guide_type": "advocacy",
+      "name": "Saskatchewan Special Ed Advocacy Playbook",
+      "url": "https://specialedstartguide.com/ca/saskatchewan/advocacy/"
+    },
+    {
+      "country": "CA",
+      "jurisdiction": "Yukon",
+      "guide_type": "iep-guide",
+      "name": "Yukon IEP & Support Plan Blueprint",
+      "url": "https://specialedstartguide.com/ca/yukon/iep-guide/"
+    },
+    {
+      "country": "CA",
+      "jurisdiction": "Yukon",
+      "guide_type": "advocacy",
+      "name": "Yukon Special Ed Advocacy Playbook",
+      "url": "https://specialedstartguide.com/ca/yukon/advocacy/"
+    },
+    {
+      "country": "CH",
+      "jurisdiction": "Aargau",
+      "guide_type": "iep-guide",
+      "name": "Aargau Canton Special Education Blueprint",
+      "url": "https://specialedstartguide.com/ch/aargau/iep-guide/"
+    },
+    {
+      "country": "CH",
+      "jurisdiction": "Bern",
+      "guide_type": "iep-guide",
+      "name": "Bern Canton Special Education Blueprint",
+      "url": "https://specialedstartguide.com/ch/bern/iep-guide/"
+    },
+    {
+      "country": "CH",
+      "jurisdiction": "St. Gallen",
+      "guide_type": "iep-guide",
+      "name": "St. Gallen Canton Special Education Blueprint",
+      "url": "https://specialedstartguide.com/ch/st-gallen/iep-guide/"
+    },
+    {
+      "country": "CH",
+      "jurisdiction": "Vaud",
+      "guide_type": "iep-guide",
+      "name": "Vaud Canton Special Education Blueprint",
+      "url": "https://specialedstartguide.com/ch/vaud/iep-guide/"
+    },
+    {
+      "country": "CH",
+      "jurisdiction": "Zurich",
+      "guide_type": "iep-guide",
+      "name": "Zurich Canton Special Education Blueprint",
+      "url": "https://specialedstartguide.com/ch/zurich/iep-guide/"
+    },
+    {
+      "country": "DE",
+      "jurisdiction": "Baden-W\u00fcrttemberg",
+      "guide_type": "iep-guide",
+      "name": "Baden-W\u00fcrttemberg Special Education & Inclusion Blueprint",
+      "url": "https://specialedstartguide.com/de/baden-w\u00fcrttemberg/iep-guide/"
+    },
+    {
+      "country": "DE",
+      "jurisdiction": "Bavaria",
+      "guide_type": "iep-guide",
+      "name": "Bavaria Special Education & Inclusion Blueprint",
+      "url": "https://specialedstartguide.com/de/bavaria/iep-guide/"
+    },
+    {
+      "country": "DE",
+      "jurisdiction": "Hesse",
+      "guide_type": "iep-guide",
+      "name": "Hesse Special Education & Inclusion Blueprint",
+      "url": "https://specialedstartguide.com/de/hesse/iep-guide/"
+    },
+    {
+      "country": "DE",
+      "jurisdiction": "Lower Saxony",
+      "guide_type": "iep-guide",
+      "name": "Lower Saxony Special Education & Inclusion Blueprint",
+      "url": "https://specialedstartguide.com/de/lower-saxony/iep-guide/"
+    },
+    {
+      "country": "DE",
+      "jurisdiction": "North Rhine-Westphalia",
+      "guide_type": "iep-guide",
+      "name": "North Rhine-Westphalia Special Education & Inclusion Blueprint",
+      "url": "https://specialedstartguide.com/de/north-rhine-westphalia/iep-guide/"
+    },
+    {
+      "country": "DK",
+      "jurisdiction": "Denmark",
+      "guide_type": "iep-guide",
+      "name": "Denmark Special Education Blueprint",
+      "url": "https://specialedstartguide.com/dk/iep-guide/"
+    },
+    {
+      "country": "ES",
+      "jurisdiction": "Spain",
+      "guide_type": "iep-guide",
+      "name": "Spain Special Education Blueprint",
+      "url": "https://specialedstartguide.com/es/iep-guide/"
+    },
+    {
+      "country": "FI",
+      "jurisdiction": "Finland",
+      "guide_type": "iep-guide",
+      "name": "Finland Special Education Blueprint",
+      "url": "https://specialedstartguide.com/fi/iep-guide/"
+    },
+    {
+      "country": "FR",
+      "jurisdiction": "France",
+      "guide_type": "iep-guide",
+      "name": "France Special Education Blueprint",
+      "url": "https://specialedstartguide.com/fr/iep-guide/"
+    },
+    {
+      "country": "HK",
+      "jurisdiction": "Hong Kong",
+      "guide_type": "transition",
+      "name": "Hong Kong Post-School Transition Roadmap",
+      "url": "https://specialedstartguide.com/hk/transition/"
+    },
+    {
+      "country": "HK",
+      "jurisdiction": "Hong Kong",
+      "guide_type": "advocacy",
+      "name": "Hong Kong Special Ed Advocacy Playbook",
+      "url": "https://specialedstartguide.com/hk/advocacy/"
+    },
+    {
+      "country": "HK",
+      "jurisdiction": "Hong Kong",
+      "guide_type": "assessment",
+      "name": "Hong Kong Special Ed Assessment Decoder",
+      "url": "https://specialedstartguide.com/hk/assessment/"
+    },
+    {
+      "country": "HK",
+      "jurisdiction": "Hong Kong",
+      "guide_type": "iep-guide",
+      "name": "Hong Kong Special Ed Blueprint",
+      "url": "https://specialedstartguide.com/hk/iep-guide/"
+    },
+    {
+      "country": "HK",
+      "jurisdiction": "Hong Kong",
+      "guide_type": "rights",
+      "name": "Hong Kong Special Ed Parent Rights Compass",
+      "url": "https://specialedstartguide.com/hk/rights/"
+    },
+    {
+      "country": "IE",
+      "jurisdiction": "Ireland",
+      "guide_type": "condition",
+      "name": "Ireland ADHD School Support Toolkit: Continuum of Support, SNAs and RACE",
+      "url": "https://specialedstartguide.com/ie/adhd/"
+    },
+    {
+      "country": "IE",
+      "jurisdiction": "Ireland",
+      "guide_type": "test-decoder",
+      "name": "Ireland Assessment of Need Decoder: Process, Report and Service Statement",
+      "url": "https://specialedstartguide.com/ie/assessment-of-need/"
+    },
+    {
+      "country": "IE",
+      "jurisdiction": "Ireland",
+      "guide_type": "condition",
+      "name": "Ireland Autism School Support Toolkit: Special Classes, SNAs and the Continuum of Support",
+      "url": "https://specialedstartguide.com/ie/autism/"
+    },
+    {
+      "country": "IE",
+      "jurisdiction": "Ireland",
+      "guide_type": "condition",
+      "name": "Ireland Dyslexia School Support Toolkit: Continuum of Support, Reading Classes and RACE",
+      "url": "https://specialedstartguide.com/ie/dyslexia/"
+    },
+    {
+      "country": "IE",
+      "jurisdiction": "Ireland",
+      "guide_type": "assessment",
+      "name": "Ireland Educational Assessment Decoder",
+      "url": "https://specialedstartguide.com/ie/assessment/"
+    },
+    {
+      "country": "IE",
+      "jurisdiction": "Ireland",
+      "guide_type": "adult-services",
+      "name": "Ireland HSE School Leaver Day Services and Rehabilitative Training Guide",
+      "url": "https://specialedstartguide.com/ie/hse-school-leaver-services/"
+    },
+    {
+      "country": "IE",
+      "jurisdiction": "Ireland",
+      "guide_type": "iep-guide",
+      "name": "Ireland NEPS & SEN Blueprint",
+      "url": "https://specialedstartguide.com/ie/iep-guide/"
+    },
+    {
+      "country": "IE",
+      "jurisdiction": "Ireland",
+      "guide_type": "transition",
+      "name": "Ireland Post-School Transition Roadmap",
+      "url": "https://specialedstartguide.com/ie/transition/"
+    },
+    {
+      "country": "IE",
+      "jurisdiction": "Ireland",
+      "guide_type": "exclusion",
+      "name": "Ireland Section 29 Appeal Guide: Suspension, Expulsion and Refusal to Enrol",
+      "url": "https://specialedstartguide.com/ie/section-29-appeal/"
+    },
+    {
+      "country": "IE",
+      "jurisdiction": "Ireland",
+      "guide_type": "advocacy",
+      "name": "Ireland Special Ed Advocacy Playbook",
+      "url": "https://specialedstartguide.com/ie/advocacy/"
+    },
+    {
+      "country": "IE",
+      "jurisdiction": "Ireland",
+      "guide_type": "rights",
+      "name": "Ireland Special Ed Parent Rights Compass",
+      "url": "https://specialedstartguide.com/ie/rights/"
+    },
+    {
+      "country": "IL",
+      "jurisdiction": "Israel",
+      "guide_type": "iep-guide",
+      "name": "Israel Special Education Blueprint",
+      "url": "https://specialedstartguide.com/il/iep-guide/"
+    },
+    {
+      "country": "IT",
+      "jurisdiction": "Italy",
+      "guide_type": "iep-guide",
+      "name": "Italy Special Education Blueprint",
+      "url": "https://specialedstartguide.com/it/iep-guide/"
+    },
+    {
+      "country": "JP",
+      "jurisdiction": "Japan",
+      "guide_type": "iep-guide",
+      "name": "Japan Special Education Blueprint",
+      "url": "https://specialedstartguide.com/jp/iep-guide/"
+    },
+    {
+      "country": "KR",
+      "jurisdiction": "South Korea",
+      "guide_type": "iep-guide",
+      "name": "South Korea Special Education Blueprint",
+      "url": "https://specialedstartguide.com/kr/iep-guide/"
+    },
+    {
+      "country": "NL",
+      "jurisdiction": "Netherlands",
+      "guide_type": "iep-guide",
+      "name": "Netherlands Special Education Blueprint",
+      "url": "https://specialedstartguide.com/nl/iep-guide/"
+    },
+    {
+      "country": "NO",
+      "jurisdiction": "Norway",
+      "guide_type": "iep-guide",
+      "name": "Norway Special Education Blueprint",
+      "url": "https://specialedstartguide.com/no/iep-guide/"
+    },
+    {
+      "country": "NZ",
+      "jurisdiction": "New Zealand",
+      "guide_type": "condition",
+      "name": "New Zealand ADHD School Support Toolkit: Learning Support, IEPs and Behaviour Services",
+      "url": "https://specialedstartguide.com/nz/adhd/"
+    },
+    {
+      "country": "NZ",
+      "jurisdiction": "New Zealand",
+      "guide_type": "condition",
+      "name": "New Zealand Autism School Support Toolkit: Learning Support, ORS and Teacher Aides",
+      "url": "https://specialedstartguide.com/nz/autism/"
+    },
+    {
+      "country": "NZ",
+      "jurisdiction": "New Zealand",
+      "guide_type": "adult-services",
+      "name": "New Zealand Disability Support Services and NASC at 18 Guide",
+      "url": "https://specialedstartguide.com/nz/disability-support-services/"
+    },
+    {
+      "country": "NZ",
+      "jurisdiction": "New Zealand",
+      "guide_type": "condition",
+      "name": "New Zealand Dyslexia School Support Toolkit: Structured Literacy, Learning Support and NZQA Conditions",
+      "url": "https://specialedstartguide.com/nz/dyslexia/"
+    },
+    {
+      "country": "NZ",
+      "jurisdiction": "New Zealand",
+      "guide_type": "iep-guide",
+      "name": "New Zealand ORS & Learning Support Blueprint",
+      "url": "https://specialedstartguide.com/nz/iep-guide/"
+    },
+    {
+      "country": "NZ",
+      "jurisdiction": "New Zealand",
+      "guide_type": "test-decoder",
+      "name": "New Zealand Ongoing Resourcing Scheme (ORS) Decoder: Criteria, Application and Review",
+      "url": "https://specialedstartguide.com/nz/ongoing-resourcing-scheme/"
+    },
+    {
+      "country": "NZ",
+      "jurisdiction": "New Zealand",
+      "guide_type": "transition",
+      "name": "New Zealand Post-School Transition Roadmap",
+      "url": "https://specialedstartguide.com/nz/transition/"
+    },
+    {
+      "country": "NZ",
+      "jurisdiction": "New Zealand",
+      "guide_type": "advocacy",
+      "name": "New Zealand Special Education Advocacy Playbook",
+      "url": "https://specialedstartguide.com/nz/advocacy/"
+    },
+    {
+      "country": "NZ",
+      "jurisdiction": "New Zealand",
+      "guide_type": "assessment",
+      "name": "New Zealand Special Education Assessment Decoder",
+      "url": "https://specialedstartguide.com/nz/assessment/"
+    },
+    {
+      "country": "NZ",
+      "jurisdiction": "New Zealand",
+      "guide_type": "rights",
+      "name": "New Zealand Special Education Parent Rights Compass",
+      "url": "https://specialedstartguide.com/nz/rights/"
+    },
+    {
+      "country": "NZ",
+      "jurisdiction": "New Zealand",
+      "guide_type": "exclusion",
+      "name": "New Zealand Stand-Down, Suspension and Exclusion Guide for Parents",
+      "url": "https://specialedstartguide.com/nz/stand-down-suspension-exclusion/"
+    },
+    {
+      "country": "SA",
+      "jurisdiction": "Saudi Arabia",
+      "guide_type": "iep-guide",
+      "name": "Saudi Arabia Special Education Blueprint",
+      "url": "https://specialedstartguide.com/sa/iep-guide/"
+    },
+    {
+      "country": "SE",
+      "jurisdiction": "Sweden",
+      "guide_type": "iep-guide",
+      "name": "Sweden Special Education Blueprint",
+      "url": "https://specialedstartguide.com/se/iep-guide/"
+    },
+    {
+      "country": "SG",
+      "jurisdiction": "Singapore",
+      "guide_type": "transition",
+      "name": "Singapore Post-School Transition Roadmap",
+      "url": "https://specialedstartguide.com/sg/transition/"
+    },
+    {
+      "country": "SG",
+      "jurisdiction": "Singapore",
+      "guide_type": "advocacy",
+      "name": "Singapore Special Ed Advocacy Playbook",
+      "url": "https://specialedstartguide.com/sg/advocacy/"
+    },
+    {
+      "country": "SG",
+      "jurisdiction": "Singapore",
+      "guide_type": "assessment",
+      "name": "Singapore Special Ed Assessment Decoder",
+      "url": "https://specialedstartguide.com/sg/assessment/"
+    },
+    {
+      "country": "SG",
+      "jurisdiction": "Singapore",
+      "guide_type": "iep-guide",
+      "name": "Singapore Special Ed Blueprint",
+      "url": "https://specialedstartguide.com/sg/iep-guide/"
+    },
+    {
+      "country": "SG",
+      "jurisdiction": "Singapore",
+      "guide_type": "rights",
+      "name": "Singapore Special Ed Parent Rights Compass",
+      "url": "https://specialedstartguide.com/sg/rights/"
+    },
+    {
+      "country": "TW",
+      "jurisdiction": "Taiwan",
+      "guide_type": "iep-guide",
+      "name": "Taiwan Special Education Blueprint",
+      "url": "https://specialedstartguide.com/tw/iep-guide/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "England",
+      "guide_type": "test-decoder",
+      "name": "Draft EHCP Decoder: Checking Sections B, F and I (England)",
+      "url": "https://specialedstartguide.com/uk/england/draft-ehcp/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "England",
+      "guide_type": "condition",
+      "name": "England ADHD School Support Toolkit: SEN Support, EHCPs and Exam Access Arrangements",
+      "url": "https://specialedstartguide.com/uk/england/adhd/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "England",
+      "guide_type": "condition",
+      "name": "England Autism School Support Toolkit: SEN Support, EHCPs and Reasonable Adjustments",
+      "url": "https://specialedstartguide.com/uk/england/autism/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "England",
+      "guide_type": "adult-services",
+      "name": "England Care Act Transition Assessment at 18 Guide",
+      "url": "https://specialedstartguide.com/uk/england/care-act-transition/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "England",
+      "guide_type": "condition",
+      "name": "England Dyslexia School Support Toolkit: SEN Support, Assessments and Exam Access Arrangements",
+      "url": "https://specialedstartguide.com/uk/england/dyslexia/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "England",
+      "guide_type": "iep-guide",
+      "name": "England EHCP & SEN Blueprint",
+      "url": "https://specialedstartguide.com/uk/england/iep-guide/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "England",
+      "guide_type": "advocacy",
+      "name": "England SEND Tribunal Playbook",
+      "url": "https://specialedstartguide.com/uk/england/advocacy/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "England",
+      "guide_type": "exclusion",
+      "name": "England School Exclusion Guide: Suspensions, Governors' Reviews and Independent Review Panels",
+      "url": "https://specialedstartguide.com/uk/england/school-exclusion/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "Northern Ireland",
+      "guide_type": "condition",
+      "name": "Northern Ireland ADHD School Support Toolkit: SEN Stages, Statements and Reasonable Adjustments",
+      "url": "https://specialedstartguide.com/uk/northern-ireland/adhd/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "Northern Ireland",
+      "guide_type": "condition",
+      "name": "Northern Ireland Autism School Support Toolkit: SEN Stages, Statements and SENDIST",
+      "url": "https://specialedstartguide.com/uk/northern-ireland/autism/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "Northern Ireland",
+      "guide_type": "advocacy",
+      "name": "Northern Ireland SEN Appeals Playbook",
+      "url": "https://specialedstartguide.com/uk/northern-ireland/advocacy/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "Northern Ireland",
+      "guide_type": "iep-guide",
+      "name": "Northern Ireland SEN Statement Blueprint",
+      "url": "https://specialedstartguide.com/uk/northern-ireland/iep-guide/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "Northern Ireland",
+      "guide_type": "exclusion",
+      "name": "Northern Ireland School Suspension and Expulsion Guide",
+      "url": "https://specialedstartguide.com/uk/northern-ireland/suspension-expulsion/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "Scotland",
+      "guide_type": "condition",
+      "name": "Scotland ADHD School Support Toolkit: Additional Support for Learning, Child's Plans and Tribunals",
+      "url": "https://specialedstartguide.com/uk/scotland/adhd/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "Scotland",
+      "guide_type": "advocacy",
+      "name": "Scotland ASN Appeals Playbook",
+      "url": "https://specialedstartguide.com/uk/scotland/advocacy/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "Scotland",
+      "guide_type": "condition",
+      "name": "Scotland Autism School Support Toolkit: Additional Support for Learning, CSPs and Tribunals",
+      "url": "https://specialedstartguide.com/uk/scotland/autism/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "Scotland",
+      "guide_type": "iep-guide",
+      "name": "Scotland CSP & Additional Support Blueprint",
+      "url": "https://specialedstartguide.com/uk/scotland/iep-guide/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "Scotland",
+      "guide_type": "condition",
+      "name": "Scotland Dyslexia School Support Toolkit: Additional Support for Learning and SQA Arrangements",
+      "url": "https://specialedstartguide.com/uk/scotland/dyslexia/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "Scotland",
+      "guide_type": "exclusion",
+      "name": "Scotland School Exclusion Guide: Appeals to the Education Authority and the Sheriff",
+      "url": "https://specialedstartguide.com/uk/scotland/school-exclusion/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "Scotland",
+      "guide_type": "adult-services",
+      "name": "Scotland Transition to Adult Social Care and Self-directed Support Guide",
+      "url": "https://specialedstartguide.com/uk/scotland/transition-adult-support/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "United Kingdom",
+      "guide_type": "test-decoder",
+      "name": "Educational Psychologist Report Decoder for Parents (UK)",
+      "url": "https://specialedstartguide.com/uk/educational-psychologist-report/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "United Kingdom",
+      "guide_type": "transition",
+      "name": "United Kingdom Preparing for Adulthood Roadmap",
+      "url": "https://specialedstartguide.com/uk/transition/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "United Kingdom",
+      "guide_type": "assessment",
+      "name": "United Kingdom SEN Assessment Decoder",
+      "url": "https://specialedstartguide.com/uk/assessment/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "United Kingdom",
+      "guide_type": "rights",
+      "name": "United Kingdom SEN Parent Rights Compass",
+      "url": "https://specialedstartguide.com/uk/rights/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "Wales",
+      "guide_type": "condition",
+      "name": "Wales ADHD School Support Toolkit: ALN, IDPs and Reasonable Adjustments",
+      "url": "https://specialedstartguide.com/uk/wales/adhd/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "Wales",
+      "guide_type": "advocacy",
+      "name": "Wales ALN Dispute Playbook",
+      "url": "https://specialedstartguide.com/uk/wales/advocacy/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "Wales",
+      "guide_type": "condition",
+      "name": "Wales Autism School Support Toolkit: ALN, IDPs and the Autism Code",
+      "url": "https://specialedstartguide.com/uk/wales/autism/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "Wales",
+      "guide_type": "condition",
+      "name": "Wales Dyslexia School Support Toolkit: ALN, IDPs and Literacy Support",
+      "url": "https://specialedstartguide.com/uk/wales/dyslexia/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "Wales",
+      "guide_type": "iep-guide",
+      "name": "Wales IDP & ALN Blueprint",
+      "url": "https://specialedstartguide.com/uk/wales/iep-guide/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "Wales",
+      "guide_type": "exclusion",
+      "name": "Wales School Exclusion Guide: Discipline Committees and Independent Appeal Panels",
+      "url": "https://specialedstartguide.com/uk/wales/school-exclusion/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "Wales",
+      "guide_type": "adult-services",
+      "name": "Wales Transition to Adult Social Care at 18 Guide",
+      "url": "https://specialedstartguide.com/uk/wales/transition-adult-social-care/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Alabama",
+      "guide_type": "guardianship",
+      "name": "Alabama Adult Guardianship & Alternatives Guide (Turning 18)",
+      "url": "https://specialedstartguide.com/us/alabama/guardianship/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Alabama",
+      "guide_type": "advocacy",
+      "name": "Alabama IEP & 504 Advocacy Playbook",
+      "url": "https://specialedstartguide.com/us/alabama/advocacy/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Alabama",
+      "guide_type": "iep-guide",
+      "name": "Alabama IEP & 504 Blueprint",
+      "url": "https://specialedstartguide.com/us/alabama/iep-guide/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Alabama",
+      "guide_type": "transition",
+      "name": "Alabama IEP Transition to Adulthood Guide",
+      "url": "https://specialedstartguide.com/us/alabama/transition/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Alabama",
+      "guide_type": "adult-benefits",
+      "name": "Alabama SSI at 18 & Adult Disability Benefits Guide",
+      "url": "https://specialedstartguide.com/us/alabama/adult-benefits/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Alaska",
+      "guide_type": "guardianship",
+      "name": "Alaska Adult Guardianship & Alternatives Guide (Turning 18)",
+      "url": "https://specialedstartguide.com/us/alaska/guardianship/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Alaska",
+      "guide_type": "advocacy",
+      "name": "Alaska IEP & 504 Advocacy Playbook",
+      "url": "https://specialedstartguide.com/us/alaska/advocacy/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Alaska",
+      "guide_type": "iep-guide",
+      "name": "Alaska IEP & 504 Blueprint",
+      "url": "https://specialedstartguide.com/us/alaska/iep-guide/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Alaska",
+      "guide_type": "transition",
+      "name": "Alaska IEP Transition to Adulthood Guide",
+      "url": "https://specialedstartguide.com/us/alaska/transition/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Alaska",
+      "guide_type": "adult-benefits",
+      "name": "Alaska SSI at 18 & Adult Disability Benefits Guide",
+      "url": "https://specialedstartguide.com/us/alaska/adult-benefits/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Alaska",
+      "guide_type": "medicaid-waiver",
+      "name": "Alaska TEFRA Medicaid Guide for Children with Disabilities",
+      "url": "https://specialedstartguide.com/us/alaska/tefra/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Arizona",
+      "guide_type": "guardianship",
+      "name": "Arizona Adult Guardianship & Alternatives Guide (Turning 18)",
+      "url": "https://specialedstartguide.com/us/arizona/guardianship/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Arizona",
+      "guide_type": "adult-services",
+      "name": "Arizona DDD Eligibility and ALTCS Guide",
+      "url": "https://specialedstartguide.com/us/arizona/ddd-eligibility/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Arizona",
+      "guide_type": "advocacy",
+      "name": "Arizona IEP & 504 Advocacy Playbook",
+      "url": "https://specialedstartguide.com/us/arizona/advocacy/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Arizona",
+      "guide_type": "iep-guide",
+      "name": "Arizona IEP & 504 Blueprint",
+      "url": "https://specialedstartguide.com/us/arizona/iep-guide/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Arizona",
+      "guide_type": "transition",
+      "name": "Arizona IEP Transition to Adulthood Guide",
+      "url": "https://specialedstartguide.com/us/arizona/transition/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Arizona",
+      "guide_type": "adult-benefits",
+      "name": "Arizona SSI at 18 & Adult Disability Benefits Guide",
+      "url": "https://specialedstartguide.com/us/arizona/adult-benefits/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Arkansas",
+      "guide_type": "guardianship",
+      "name": "Arkansas Adult Guardianship & Alternatives Guide (Turning 18)",
+      "url": "https://specialedstartguide.com/us/arkansas/guardianship/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Arkansas",
+      "guide_type": "advocacy",
+      "name": "Arkansas IEP & 504 Advocacy Playbook",
+      "url": "https://specialedstartguide.com/us/arkansas/advocacy/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Arkansas",
+      "guide_type": "iep-guide",
+      "name": "Arkansas IEP & 504 Blueprint",
+      "url": "https://specialedstartguide.com/us/arkansas/iep-guide/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Arkansas",
+      "guide_type": "transition",
+      "name": "Arkansas IEP Transition to Adulthood Guide",
+      "url": "https://specialedstartguide.com/us/arkansas/transition/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Arkansas",
+      "guide_type": "adult-benefits",
+      "name": "Arkansas SSI at 18 & Adult Disability Benefits Guide",
+      "url": "https://specialedstartguide.com/us/arkansas/adult-benefits/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Arkansas",
+      "guide_type": "medicaid-waiver",
+      "name": "Arkansas TEFRA Medicaid Guide for Children with Disabilities",
+      "url": "https://specialedstartguide.com/us/arkansas/tefra/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "California",
+      "guide_type": "guardianship",
+      "name": "California Adult Guardianship & Alternatives Guide (Turning 18)",
+      "url": "https://specialedstartguide.com/us/california/guardianship/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "California",
+      "guide_type": "vocational-rehab",
+      "name": "California Department of Rehabilitation (DOR) Guide: Applying, Order of Selection and Student Services",
+      "url": "https://specialedstartguide.com/us/california/vocational-rehabilitation/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "California",
+      "guide_type": "advocacy",
+      "name": "California IEP & 504 Advocacy Playbook",
+      "url": "https://specialedstartguide.com/us/california/advocacy/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "California",
+      "guide_type": "iep-guide",
+      "name": "California IEP & 504 Blueprint",
+      "url": "https://specialedstartguide.com/us/california/iep-guide/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "California",
+      "guide_type": "transition",
+      "name": "California IEP Transition to Adulthood Guide",
+      "url": "https://specialedstartguide.com/us/california/transition/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "California",
+      "guide_type": "adult-services",
+      "name": "California Regional Center Eligibility Guide (Lanterman Act)",
+      "url": "https://specialedstartguide.com/us/california/regional-center-eligibility/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "California",
+      "guide_type": "adult-services",
+      "name": "California Regional Center Fair Hearing and IPP Appeal Guide",
+      "url": "https://specialedstartguide.com/us/california/regional-center-fair-hearing/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "California",
+      "guide_type": "adult-benefits",
+      "name": "California SSI at 18 & Adult Disability Benefits Guide",
+      "url": "https://specialedstartguide.com/us/california/adult-benefits/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Colorado",
+      "guide_type": "guardianship",
+      "name": "Colorado Adult Guardianship & Alternatives Guide (Turning 18)",
+      "url": "https://specialedstartguide.com/us/colorado/guardianship/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Colorado",
+      "guide_type": "medicaid-waiver",
+      "name": "Colorado Children's Extensive Support (CES) Waiver Guide",
+      "url": "https://specialedstartguide.com/us/colorado/ces-waiver/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Colorado",
+      "guide_type": "advocacy",
+      "name": "Colorado IEP & 504 Advocacy Playbook",
+      "url": "https://specialedstartguide.com/us/colorado/advocacy/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Colorado",
+      "guide_type": "iep-guide",
+      "name": "Colorado IEP & 504 Blueprint",
+      "url": "https://specialedstartguide.com/us/colorado/iep-guide/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Colorado",
+      "guide_type": "transition",
+      "name": "Colorado IEP Transition to Adulthood Guide",
+      "url": "https://specialedstartguide.com/us/colorado/transition/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Colorado",
+      "guide_type": "adult-benefits",
+      "name": "Colorado SSI at 18 & Adult Disability Benefits Guide",
+      "url": "https://specialedstartguide.com/us/colorado/adult-benefits/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Connecticut",
+      "guide_type": "guardianship",
+      "name": "Connecticut Adult Guardianship & Alternatives Guide (Turning 18)",
+      "url": "https://specialedstartguide.com/us/connecticut/guardianship/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Connecticut",
+      "guide_type": "advocacy",
+      "name": "Connecticut IEP & 504 Advocacy Playbook",
+      "url": "https://specialedstartguide.com/us/connecticut/advocacy/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Connecticut",
+      "guide_type": "iep-guide",
+      "name": "Connecticut IEP & 504 Blueprint",
+      "url": "https://specialedstartguide.com/us/connecticut/iep-guide/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Connecticut",
+      "guide_type": "transition",
+      "name": "Connecticut IEP Transition to Adulthood Guide",
+      "url": "https://specialedstartguide.com/us/connecticut/transition/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Connecticut",
+      "guide_type": "medicaid-waiver",
+      "name": "Connecticut Katie Beckett Waiver Guide",
+      "url": "https://specialedstartguide.com/us/connecticut/katie-beckett-waiver/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Connecticut",
+      "guide_type": "adult-benefits",
+      "name": "Connecticut SSI at 18 & Adult Disability Benefits Guide",
+      "url": "https://specialedstartguide.com/us/connecticut/adult-benefits/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Delaware",
+      "guide_type": "guardianship",
+      "name": "Delaware Adult Guardianship & Alternatives Guide (Turning 18)",
+      "url": "https://specialedstartguide.com/us/delaware/guardianship/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Delaware",
+      "guide_type": "medicaid-waiver",
+      "name": "Delaware CCADP (Katie Beckett) Medicaid Guide",
+      "url": "https://specialedstartguide.com/us/delaware/ccadp/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Delaware",
+      "guide_type": "advocacy",
+      "name": "Delaware IEP & 504 Advocacy Playbook",
+      "url": "https://specialedstartguide.com/us/delaware/advocacy/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Delaware",
+      "guide_type": "iep-guide",
+      "name": "Delaware IEP & 504 Blueprint",
+      "url": "https://specialedstartguide.com/us/delaware/iep-guide/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Delaware",
+      "guide_type": "transition",
+      "name": "Delaware IEP Transition to Adulthood Guide",
+      "url": "https://specialedstartguide.com/us/delaware/transition/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Delaware",
+      "guide_type": "adult-benefits",
+      "name": "Delaware SSI at 18 & Adult Disability Benefits Guide",
+      "url": "https://specialedstartguide.com/us/delaware/adult-benefits/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "District of Columbia",
+      "guide_type": "guardianship",
+      "name": "District of Columbia Adult Guardianship & Alternatives Guide (Turning 18)",
+      "url": "https://specialedstartguide.com/us/district-of-columbia/guardianship/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "District of Columbia",
+      "guide_type": "advocacy",
+      "name": "District of Columbia IEP & 504 Advocacy Playbook",
+      "url": "https://specialedstartguide.com/us/district-of-columbia/advocacy/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "District of Columbia",
+      "guide_type": "iep-guide",
+      "name": "District of Columbia IEP & 504 Blueprint",
+      "url": "https://specialedstartguide.com/us/district-of-columbia/iep-guide/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "District of Columbia",
+      "guide_type": "transition",
+      "name": "District of Columbia IEP Transition to Adulthood Guide",
+      "url": "https://specialedstartguide.com/us/district-of-columbia/transition/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "District of Columbia",
+      "guide_type": "adult-benefits",
+      "name": "District of Columbia SSI at 18 & Adult Disability Benefits Guide",
+      "url": "https://specialedstartguide.com/us/district-of-columbia/adult-benefits/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Florida",
+      "guide_type": "medicaid-waiver",
+      "name": "Florida APD iBudget Waiver and Waitlist Guide",
+      "url": "https://specialedstartguide.com/us/florida/ibudget-waitlist/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Florida",
+      "guide_type": "guardianship",
+      "name": "Florida Adult Guardianship & Alternatives Guide (Turning 18)",
+      "url": "https://specialedstartguide.com/us/florida/guardianship/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Florida",
+      "guide_type": "vocational-rehab",
+      "name": "Florida Division of Vocational Rehabilitation Guide",
+      "url": "https://specialedstartguide.com/us/florida/vocational-rehabilitation/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Florida",
+      "guide_type": "advocacy",
+      "name": "Florida IEP & 504 Advocacy Playbook",
+      "url": "https://specialedstartguide.com/us/florida/advocacy/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Florida",
+      "guide_type": "iep-guide",
+      "name": "Florida IEP & 504 Blueprint",
+      "url": "https://specialedstartguide.com/us/florida/iep-guide/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Florida",
+      "guide_type": "transition",
+      "name": "Florida IEP Transition to Adulthood Guide",
+      "url": "https://specialedstartguide.com/us/florida/transition/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Florida",
+      "guide_type": "adult-benefits",
+      "name": "Florida SSI at 18 & Adult Disability Benefits Guide",
+      "url": "https://specialedstartguide.com/us/florida/adult-benefits/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Georgia",
+      "guide_type": "guardianship",
+      "name": "Georgia Adult Guardianship & Alternatives Guide (Turning 18)",
+      "url": "https://specialedstartguide.com/us/georgia/guardianship/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Georgia",
+      "guide_type": "vocational-rehab",
+      "name": "Georgia GVRA Vocational Rehabilitation Guide",
+      "url": "https://specialedstartguide.com/us/georgia/vocational-rehabilitation/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Georgia",
+      "guide_type": "advocacy",
+      "name": "Georgia IEP & 504 Advocacy Playbook",
+      "url": "https://specialedstartguide.com/us/georgia/advocacy/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Georgia",
+      "guide_type": "iep-guide",
+      "name": "Georgia IEP & 504 Blueprint",
+      "url": "https://specialedstartguide.com/us/georgia/iep-guide/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Georgia",
+      "guide_type": "transition",
+      "name": "Georgia IEP Transition to Adulthood Guide",
+      "url": "https://specialedstartguide.com/us/georgia/transition/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Georgia",
+      "guide_type": "medicaid-waiver",
+      "name": "Georgia Katie Beckett (TEFRA) Medicaid Guide",
+      "url": "https://specialedstartguide.com/us/georgia/katie-beckett/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Georgia",
+      "guide_type": "adult-benefits",
+      "name": "Georgia SSI at 18 & Adult Disability Benefits Guide",
+      "url": "https://specialedstartguide.com/us/georgia/adult-benefits/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Hawaii",
+      "guide_type": "guardianship",
+      "name": "Hawaii Adult Guardianship & Alternatives Guide (Turning 18)",
+      "url": "https://specialedstartguide.com/us/hawaii/guardianship/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Hawaii",
+      "guide_type": "advocacy",
+      "name": "Hawaii IEP & 504 Advocacy Playbook",
+      "url": "https://specialedstartguide.com/us/hawaii/advocacy/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Hawaii",
+      "guide_type": "iep-guide",
+      "name": "Hawaii IEP & 504 Blueprint",
+      "url": "https://specialedstartguide.com/us/hawaii/iep-guide/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Hawaii",
+      "guide_type": "transition",
+      "name": "Hawaii IEP Transition to Adulthood Guide",
+      "url": "https://specialedstartguide.com/us/hawaii/transition/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Hawaii",
+      "guide_type": "adult-benefits",
+      "name": "Hawaii SSI at 18 & Adult Disability Benefits Guide",
+      "url": "https://specialedstartguide.com/us/hawaii/adult-benefits/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Idaho",
+      "guide_type": "guardianship",
+      "name": "Idaho Adult Guardianship & Alternatives Guide (Turning 18)",
+      "url": "https://specialedstartguide.com/us/idaho/guardianship/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Idaho",
+      "guide_type": "advocacy",
+      "name": "Idaho IEP & 504 Advocacy Playbook",
+      "url": "https://specialedstartguide.com/us/idaho/advocacy/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Idaho",
+      "guide_type": "iep-guide",
+      "name": "Idaho IEP & 504 Blueprint",
+      "url": "https://specialedstartguide.com/us/idaho/iep-guide/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Idaho",
+      "guide_type": "transition",
+      "name": "Idaho IEP Transition to Adulthood Guide",
+      "url": "https://specialedstartguide.com/us/idaho/transition/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Idaho",
+      "guide_type": "medicaid-waiver",
+      "name": "Idaho Katie Beckett Medicaid Guide",
+      "url": "https://specialedstartguide.com/us/idaho/katie-beckett/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Idaho",
+      "guide_type": "adult-benefits",
+      "name": "Idaho SSI at 18 & Adult Disability Benefits Guide",
+      "url": "https://specialedstartguide.com/us/idaho/adult-benefits/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Illinois",
+      "guide_type": "guardianship",
+      "name": "Illinois Adult Guardianship & Alternatives Guide (Turning 18)",
+      "url": "https://specialedstartguide.com/us/illinois/guardianship/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Illinois",
+      "guide_type": "vocational-rehab",
+      "name": "Illinois DRS Vocational Rehabilitation Guide",
+      "url": "https://specialedstartguide.com/us/illinois/vocational-rehabilitation/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Illinois",
+      "guide_type": "advocacy",
+      "name": "Illinois IEP & 504 Advocacy Playbook",
+      "url": "https://specialedstartguide.com/us/illinois/advocacy/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Illinois",
+      "guide_type": "iep-guide",
+      "name": "Illinois IEP & 504 Blueprint",
+      "url": "https://specialedstartguide.com/us/illinois/iep-guide/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Illinois",
+      "guide_type": "transition",
+      "name": "Illinois IEP Transition to Adulthood Guide",
+      "url": "https://specialedstartguide.com/us/illinois/transition/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Illinois",
+      "guide_type": "medicaid-waiver",
+      "name": "Illinois PUNS Waiting List and DD Waiver Selection Guide",
+      "url": "https://specialedstartguide.com/us/illinois/puns/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Illinois",
+      "guide_type": "adult-benefits",
+      "name": "Illinois SSI at 18 & Adult Disability Benefits Guide",
+      "url": "https://specialedstartguide.com/us/illinois/adult-benefits/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Illinois",
+      "guide_type": "supported-decision-making",
+      "name": "Illinois Supported Decision-Making Agreement Guide",
+      "url": "https://specialedstartguide.com/us/illinois/supported-decision-making/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Indiana",
+      "guide_type": "guardianship",
+      "name": "Indiana Adult Guardianship & Alternatives Guide (Turning 18)",
+      "url": "https://specialedstartguide.com/us/indiana/guardianship/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Indiana",
+      "guide_type": "advocacy",
+      "name": "Indiana IEP & 504 Advocacy Playbook",
+      "url": "https://specialedstartguide.com/us/indiana/advocacy/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Indiana",
+      "guide_type": "iep-guide",
+      "name": "Indiana IEP & 504 Blueprint",
+      "url": "https://specialedstartguide.com/us/indiana/iep-guide/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Indiana",
+      "guide_type": "transition",
+      "name": "Indiana IEP Transition to Adulthood Guide",
+      "url": "https://specialedstartguide.com/us/indiana/transition/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Indiana",
+      "guide_type": "medicaid-waiver",
+      "name": "Indiana Medicaid Waiver Waitlist Guide: FSW, CIH and Health and Wellness",
+      "url": "https://specialedstartguide.com/us/indiana/waiver-waitlist/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Indiana",
+      "guide_type": "adult-benefits",
+      "name": "Indiana SSI at 18 & Adult Disability Benefits Guide",
+      "url": "https://specialedstartguide.com/us/indiana/adult-benefits/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Iowa",
+      "guide_type": "guardianship",
+      "name": "Iowa Adult Guardianship & Alternatives Guide (Turning 18)",
+      "url": "https://specialedstartguide.com/us/iowa/guardianship/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Iowa",
+      "guide_type": "medicaid-waiver",
+      "name": "Iowa HCBS Waivers Guide for Children with Disabilities: Waitlists and the Redesign",
+      "url": "https://specialedstartguide.com/us/iowa/hcbs-waivers/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Iowa",
+      "guide_type": "advocacy",
+      "name": "Iowa IEP & 504 Advocacy Playbook",
+      "url": "https://specialedstartguide.com/us/iowa/advocacy/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Iowa",
+      "guide_type": "iep-guide",
+      "name": "Iowa IEP & 504 Blueprint",
+      "url": "https://specialedstartguide.com/us/iowa/iep-guide/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Iowa",
+      "guide_type": "transition",
+      "name": "Iowa IEP Transition to Adulthood Guide",
+      "url": "https://specialedstartguide.com/us/iowa/transition/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Iowa",
+      "guide_type": "adult-benefits",
+      "name": "Iowa SSI at 18 & Adult Disability Benefits Guide",
+      "url": "https://specialedstartguide.com/us/iowa/adult-benefits/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Kansas",
+      "guide_type": "guardianship",
+      "name": "Kansas Adult Guardianship & Alternatives Guide (Turning 18)",
+      "url": "https://specialedstartguide.com/us/kansas/guardianship/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Kansas",
+      "guide_type": "medicaid-waiver",
+      "name": "Kansas I/DD Waiver and Waitlist Guide",
+      "url": "https://specialedstartguide.com/us/kansas/idd-waiver/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Kansas",
+      "guide_type": "advocacy",
+      "name": "Kansas IEP & 504 Advocacy Playbook",
+      "url": "https://specialedstartguide.com/us/kansas/advocacy/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Kansas",
+      "guide_type": "iep-guide",
+      "name": "Kansas IEP & 504 Blueprint",
+      "url": "https://specialedstartguide.com/us/kansas/iep-guide/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Kansas",
+      "guide_type": "transition",
+      "name": "Kansas IEP Transition to Adulthood Guide",
+      "url": "https://specialedstartguide.com/us/kansas/transition/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Kansas",
+      "guide_type": "adult-benefits",
+      "name": "Kansas SSI at 18 & Adult Disability Benefits Guide",
+      "url": "https://specialedstartguide.com/us/kansas/adult-benefits/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Kentucky",
+      "guide_type": "guardianship",
+      "name": "Kentucky Adult Guardianship & Alternatives Guide (Turning 18)",
+      "url": "https://specialedstartguide.com/us/kentucky/guardianship/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Kentucky",
+      "guide_type": "advocacy",
+      "name": "Kentucky IEP & 504 Advocacy Playbook",
+      "url": "https://specialedstartguide.com/us/kentucky/advocacy/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Kentucky",
+      "guide_type": "iep-guide",
+      "name": "Kentucky IEP & 504 Blueprint",
+      "url": "https://specialedstartguide.com/us/kentucky/iep-guide/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Kentucky",
+      "guide_type": "transition",
+      "name": "Kentucky IEP Transition to Adulthood Guide",
+      "url": "https://specialedstartguide.com/us/kentucky/transition/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Kentucky",
+      "guide_type": "medicaid-waiver",
+      "name": "Kentucky Michelle P. and SCL Waivers Waitlist Guide",
+      "url": "https://specialedstartguide.com/us/kentucky/michelle-p-waiver/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Kentucky",
+      "guide_type": "adult-benefits",
+      "name": "Kentucky SSI at 18 & Adult Disability Benefits Guide",
+      "url": "https://specialedstartguide.com/us/kentucky/adult-benefits/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Louisiana",
+      "guide_type": "medicaid-waiver",
+      "name": "Louisiana Act 421 Children's Medicaid Option (TEFRA) Guide",
+      "url": "https://specialedstartguide.com/us/louisiana/act-421-tefra/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Louisiana",
+      "guide_type": "guardianship",
+      "name": "Louisiana Adult Guardianship & Alternatives Guide (Turning 18)",
+      "url": "https://specialedstartguide.com/us/louisiana/guardianship/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Louisiana",
+      "guide_type": "advocacy",
+      "name": "Louisiana IEP & 504 Advocacy Playbook",
+      "url": "https://specialedstartguide.com/us/louisiana/advocacy/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Louisiana",
+      "guide_type": "iep-guide",
+      "name": "Louisiana IEP & 504 Blueprint",
+      "url": "https://specialedstartguide.com/us/louisiana/iep-guide/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Louisiana",
+      "guide_type": "transition",
+      "name": "Louisiana IEP Transition to Adulthood Guide",
+      "url": "https://specialedstartguide.com/us/louisiana/transition/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Louisiana",
+      "guide_type": "adult-benefits",
+      "name": "Louisiana SSI at 18 & Adult Disability Benefits Guide",
+      "url": "https://specialedstartguide.com/us/louisiana/adult-benefits/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Maine",
+      "guide_type": "guardianship",
+      "name": "Maine Adult Guardianship & Alternatives Guide (Turning 18)",
+      "url": "https://specialedstartguide.com/us/maine/guardianship/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Maine",
+      "guide_type": "advocacy",
+      "name": "Maine IEP & 504 Advocacy Playbook",
+      "url": "https://specialedstartguide.com/us/maine/advocacy/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Maine",
+      "guide_type": "iep-guide",
+      "name": "Maine IEP & 504 Blueprint",
+      "url": "https://specialedstartguide.com/us/maine/iep-guide/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Maine",
+      "guide_type": "transition",
+      "name": "Maine IEP Transition to Adulthood Guide",
+      "url": "https://specialedstartguide.com/us/maine/transition/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Maine",
+      "guide_type": "medicaid-waiver",
+      "name": "Maine Katie Beckett MaineCare Guide",
+      "url": "https://specialedstartguide.com/us/maine/katie-beckett/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Maine",
+      "guide_type": "adult-benefits",
+      "name": "Maine SSI at 18 & Adult Disability Benefits Guide",
+      "url": "https://specialedstartguide.com/us/maine/adult-benefits/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Maryland",
+      "guide_type": "guardianship",
+      "name": "Maryland Adult Guardianship & Alternatives Guide (Turning 18)",
+      "url": "https://specialedstartguide.com/us/maryland/guardianship/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Maryland",
+      "guide_type": "adult-services",
+      "name": "Maryland DDA Eligibility Guide: Applying, Priority Categories and Appeals",
+      "url": "https://specialedstartguide.com/us/maryland/dda-eligibility/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Maryland",
+      "guide_type": "advocacy",
+      "name": "Maryland IEP & 504 Advocacy Playbook",
+      "url": "https://specialedstartguide.com/us/maryland/advocacy/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Maryland",
+      "guide_type": "iep-guide",
+      "name": "Maryland IEP & 504 Blueprint",
+      "url": "https://specialedstartguide.com/us/maryland/iep-guide/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Maryland",
+      "guide_type": "transition",
+      "name": "Maryland IEP Transition to Adulthood Guide",
+      "url": "https://specialedstartguide.com/us/maryland/transition/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Maryland",
+      "guide_type": "adult-benefits",
+      "name": "Maryland SSI at 18 & Adult Disability Benefits Guide",
+      "url": "https://specialedstartguide.com/us/maryland/adult-benefits/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Massachusetts",
+      "guide_type": "guardianship",
+      "name": "Massachusetts Adult Guardianship & Alternatives Guide (Turning 18)",
+      "url": "https://specialedstartguide.com/us/massachusetts/guardianship/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Massachusetts",
+      "guide_type": "adult-services",
+      "name": "Massachusetts DDS Adult Eligibility and Turning 22 Guide",
+      "url": "https://specialedstartguide.com/us/massachusetts/dds-eligibility/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Massachusetts",
+      "guide_type": "advocacy",
+      "name": "Massachusetts IEP & 504 Advocacy Playbook",
+      "url": "https://specialedstartguide.com/us/massachusetts/advocacy/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Massachusetts",
+      "guide_type": "iep-guide",
+      "name": "Massachusetts IEP & 504 Blueprint",
+      "url": "https://specialedstartguide.com/us/massachusetts/iep-guide/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Massachusetts",
+      "guide_type": "transition",
+      "name": "Massachusetts IEP Transition to Adulthood Guide",
+      "url": "https://specialedstartguide.com/us/massachusetts/transition/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Massachusetts",
+      "guide_type": "medicaid-waiver",
+      "name": "Massachusetts Kaileigh Mulligan and CommonHealth Guide for Children with Disabilities",
+      "url": "https://specialedstartguide.com/us/massachusetts/kaileigh-mulligan-commonhealth/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Massachusetts",
+      "guide_type": "adult-benefits",
+      "name": "Massachusetts SSI at 18 & Adult Disability Benefits Guide",
+      "url": "https://specialedstartguide.com/us/massachusetts/adult-benefits/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Michigan",
+      "guide_type": "guardianship",
+      "name": "Michigan Adult Guardianship & Alternatives Guide (Turning 18)",
+      "url": "https://specialedstartguide.com/us/michigan/guardianship/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Michigan",
+      "guide_type": "medicaid-waiver",
+      "name": "Michigan Children's Waiver Program (CWP) Guide",
+      "url": "https://specialedstartguide.com/us/michigan/childrens-waiver/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Michigan",
+      "guide_type": "advocacy",
+      "name": "Michigan IEP & 504 Advocacy Playbook",
+      "url": "https://specialedstartguide.com/us/michigan/advocacy/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Michigan",
+      "guide_type": "iep-guide",
+      "name": "Michigan IEP & 504 Blueprint",
+      "url": "https://specialedstartguide.com/us/michigan/iep-guide/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Michigan",
+      "guide_type": "transition",
+      "name": "Michigan IEP Transition to Adulthood Guide",
+      "url": "https://specialedstartguide.com/us/michigan/transition/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Michigan",
+      "guide_type": "vocational-rehab",
+      "name": "Michigan Rehabilitation Services (MRS) Guide: Applying, Order of Selection and Pre-ETS",
+      "url": "https://specialedstartguide.com/us/michigan/vocational-rehabilitation/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Michigan",
+      "guide_type": "adult-benefits",
+      "name": "Michigan SSI at 18 & Adult Disability Benefits Guide",
+      "url": "https://specialedstartguide.com/us/michigan/adult-benefits/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Minnesota",
+      "guide_type": "guardianship",
+      "name": "Minnesota Adult Guardianship & Alternatives Guide (Turning 18)",
+      "url": "https://specialedstartguide.com/us/minnesota/guardianship/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Minnesota",
+      "guide_type": "advocacy",
+      "name": "Minnesota IEP & 504 Advocacy Playbook",
+      "url": "https://specialedstartguide.com/us/minnesota/advocacy/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Minnesota",
+      "guide_type": "iep-guide",
+      "name": "Minnesota IEP & 504 Blueprint",
+      "url": "https://specialedstartguide.com/us/minnesota/iep-guide/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Minnesota",
+      "guide_type": "transition",
+      "name": "Minnesota IEP Transition to Adulthood Guide",
+      "url": "https://specialedstartguide.com/us/minnesota/transition/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Minnesota",
+      "guide_type": "adult-benefits",
+      "name": "Minnesota SSI at 18 & Adult Disability Benefits Guide",
+      "url": "https://specialedstartguide.com/us/minnesota/adult-benefits/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Minnesota",
+      "guide_type": "medicaid-waiver",
+      "name": "Minnesota TEFRA Medical Assistance Guide for Children with Disabilities",
+      "url": "https://specialedstartguide.com/us/minnesota/tefra/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Mississippi",
+      "guide_type": "guardianship",
+      "name": "Mississippi Adult Guardianship & Alternatives Guide (Turning 18)",
+      "url": "https://specialedstartguide.com/us/mississippi/guardianship/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Mississippi",
+      "guide_type": "medicaid-waiver",
+      "name": "Mississippi Disabled Child Living at Home (TEFRA) Medicaid Guide",
+      "url": "https://specialedstartguide.com/us/mississippi/disabled-child-at-home/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Mississippi",
+      "guide_type": "advocacy",
+      "name": "Mississippi IEP & 504 Advocacy Playbook",
+      "url": "https://specialedstartguide.com/us/mississippi/advocacy/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Mississippi",
+      "guide_type": "iep-guide",
+      "name": "Mississippi IEP & 504 Blueprint",
+      "url": "https://specialedstartguide.com/us/mississippi/iep-guide/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Mississippi",
+      "guide_type": "transition",
+      "name": "Mississippi IEP Transition to Adulthood Guide",
+      "url": "https://specialedstartguide.com/us/mississippi/transition/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Mississippi",
+      "guide_type": "adult-benefits",
+      "name": "Mississippi SSI at 18 & Adult Disability Benefits Guide",
+      "url": "https://specialedstartguide.com/us/mississippi/adult-benefits/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Missouri",
+      "guide_type": "guardianship",
+      "name": "Missouri Adult Guardianship & Alternatives Guide (Turning 18)",
+      "url": "https://specialedstartguide.com/us/missouri/guardianship/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Missouri",
+      "guide_type": "advocacy",
+      "name": "Missouri IEP & 504 Advocacy Playbook",
+      "url": "https://specialedstartguide.com/us/missouri/advocacy/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Missouri",
+      "guide_type": "iep-guide",
+      "name": "Missouri IEP & 504 Blueprint",
+      "url": "https://specialedstartguide.com/us/missouri/iep-guide/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Missouri",
+      "guide_type": "transition",
+      "name": "Missouri IEP Transition to Adulthood Guide",
+      "url": "https://specialedstartguide.com/us/missouri/transition/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Missouri",
+      "guide_type": "adult-benefits",
+      "name": "Missouri SSI at 18 & Adult Disability Benefits Guide",
+      "url": "https://specialedstartguide.com/us/missouri/adult-benefits/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Montana",
+      "guide_type": "guardianship",
+      "name": "Montana Adult Guardianship & Alternatives Guide (Turning 18)",
+      "url": "https://specialedstartguide.com/us/montana/guardianship/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Montana",
+      "guide_type": "advocacy",
+      "name": "Montana IEP & 504 Advocacy Playbook",
+      "url": "https://specialedstartguide.com/us/montana/advocacy/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Montana",
+      "guide_type": "iep-guide",
+      "name": "Montana IEP & 504 Blueprint",
+      "url": "https://specialedstartguide.com/us/montana/iep-guide/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Montana",
+      "guide_type": "transition",
+      "name": "Montana IEP Transition to Adulthood Guide",
+      "url": "https://specialedstartguide.com/us/montana/transition/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Montana",
+      "guide_type": "adult-benefits",
+      "name": "Montana SSI at 18 & Adult Disability Benefits Guide",
+      "url": "https://specialedstartguide.com/us/montana/adult-benefits/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Nebraska",
+      "guide_type": "guardianship",
+      "name": "Nebraska Adult Guardianship & Alternatives Guide (Turning 18)",
+      "url": "https://specialedstartguide.com/us/nebraska/guardianship/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Nebraska",
+      "guide_type": "advocacy",
+      "name": "Nebraska IEP & 504 Advocacy Playbook",
+      "url": "https://specialedstartguide.com/us/nebraska/advocacy/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Nebraska",
+      "guide_type": "iep-guide",
+      "name": "Nebraska IEP & 504 Blueprint",
+      "url": "https://specialedstartguide.com/us/nebraska/iep-guide/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Nebraska",
+      "guide_type": "transition",
+      "name": "Nebraska IEP Transition to Adulthood Guide",
+      "url": "https://specialedstartguide.com/us/nebraska/transition/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Nebraska",
+      "guide_type": "adult-benefits",
+      "name": "Nebraska SSI at 18 & Adult Disability Benefits Guide",
+      "url": "https://specialedstartguide.com/us/nebraska/adult-benefits/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Nevada",
+      "guide_type": "guardianship",
+      "name": "Nevada Adult Guardianship & Alternatives Guide (Turning 18)",
+      "url": "https://specialedstartguide.com/us/nevada/guardianship/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Nevada",
+      "guide_type": "advocacy",
+      "name": "Nevada IEP & 504 Advocacy Playbook",
+      "url": "https://specialedstartguide.com/us/nevada/advocacy/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Nevada",
+      "guide_type": "iep-guide",
+      "name": "Nevada IEP & 504 Blueprint",
+      "url": "https://specialedstartguide.com/us/nevada/iep-guide/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Nevada",
+      "guide_type": "transition",
+      "name": "Nevada IEP Transition to Adulthood Guide",
+      "url": "https://specialedstartguide.com/us/nevada/transition/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Nevada",
+      "guide_type": "medicaid-waiver",
+      "name": "Nevada Katie Beckett Eligibility Option Guide",
+      "url": "https://specialedstartguide.com/us/nevada/katie-beckett/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Nevada",
+      "guide_type": "adult-benefits",
+      "name": "Nevada SSI at 18 & Adult Disability Benefits Guide",
+      "url": "https://specialedstartguide.com/us/nevada/adult-benefits/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "New Hampshire",
+      "guide_type": "guardianship",
+      "name": "New Hampshire Adult Guardianship & Alternatives Guide (Turning 18)",
+      "url": "https://specialedstartguide.com/us/new-hampshire/guardianship/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "New Hampshire",
+      "guide_type": "advocacy",
+      "name": "New Hampshire IEP & 504 Advocacy Playbook",
+      "url": "https://specialedstartguide.com/us/new-hampshire/advocacy/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "New Hampshire",
+      "guide_type": "iep-guide",
+      "name": "New Hampshire IEP & 504 Blueprint",
+      "url": "https://specialedstartguide.com/us/new-hampshire/iep-guide/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "New Hampshire",
+      "guide_type": "transition",
+      "name": "New Hampshire IEP Transition to Adulthood Guide",
+      "url": "https://specialedstartguide.com/us/new-hampshire/transition/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "New Hampshire",
+      "guide_type": "medicaid-waiver",
+      "name": "New Hampshire Katie Beckett (HC-CSD) Medicaid Guide",
+      "url": "https://specialedstartguide.com/us/new-hampshire/katie-beckett/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "New Hampshire",
+      "guide_type": "adult-benefits",
+      "name": "New Hampshire SSI at 18 & Adult Disability Benefits Guide",
+      "url": "https://specialedstartguide.com/us/new-hampshire/adult-benefits/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "New Jersey",
+      "guide_type": "guardianship",
+      "name": "New Jersey Adult Guardianship & Alternatives Guide (Turning 18)",
+      "url": "https://specialedstartguide.com/us/new-jersey/guardianship/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "New Jersey",
+      "guide_type": "adult-services",
+      "name": "New Jersey DDD Eligibility at 21 Guide",
+      "url": "https://specialedstartguide.com/us/new-jersey/ddd-eligibility/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "New Jersey",
+      "guide_type": "advocacy",
+      "name": "New Jersey IEP & 504 Advocacy Playbook",
+      "url": "https://specialedstartguide.com/us/new-jersey/advocacy/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "New Jersey",
+      "guide_type": "iep-guide",
+      "name": "New Jersey IEP & 504 Blueprint",
+      "url": "https://specialedstartguide.com/us/new-jersey/iep-guide/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "New Jersey",
+      "guide_type": "transition",
+      "name": "New Jersey IEP Transition to Adulthood Guide",
+      "url": "https://specialedstartguide.com/us/new-jersey/transition/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "New Jersey",
+      "guide_type": "adult-benefits",
+      "name": "New Jersey SSI at 18 & Adult Disability Benefits Guide",
+      "url": "https://specialedstartguide.com/us/new-jersey/adult-benefits/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "New Mexico",
+      "guide_type": "guardianship",
+      "name": "New Mexico Adult Guardianship & Alternatives Guide (Turning 18)",
+      "url": "https://specialedstartguide.com/us/new-mexico/guardianship/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "New Mexico",
+      "guide_type": "advocacy",
+      "name": "New Mexico IEP & 504 Advocacy Playbook",
+      "url": "https://specialedstartguide.com/us/new-mexico/advocacy/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "New Mexico",
+      "guide_type": "iep-guide",
+      "name": "New Mexico IEP & 504 Blueprint",
+      "url": "https://specialedstartguide.com/us/new-mexico/iep-guide/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "New Mexico",
+      "guide_type": "transition",
+      "name": "New Mexico IEP Transition to Adulthood Guide",
+      "url": "https://specialedstartguide.com/us/new-mexico/transition/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "New Mexico",
+      "guide_type": "adult-benefits",
+      "name": "New Mexico SSI at 18 & Adult Disability Benefits Guide",
+      "url": "https://specialedstartguide.com/us/new-mexico/adult-benefits/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "New York",
+      "guide_type": "vocational-rehab",
+      "name": "New York ACCES-VR Guide: Applying, Eligibility and Pre-ETS",
+      "url": "https://specialedstartguide.com/us/new-york/vocational-rehabilitation/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "New York",
+      "guide_type": "guardianship",
+      "name": "New York Adult Guardianship & Alternatives Guide (Turning 18)",
+      "url": "https://specialedstartguide.com/us/new-york/guardianship/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "New York",
+      "guide_type": "medicaid-waiver",
+      "name": "New York Children's Waiver and Medicaid for Children with Disabilities Guide",
+      "url": "https://specialedstartguide.com/us/new-york/childrens-waiver/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "New York",
+      "guide_type": "advocacy",
+      "name": "New York IEP & 504 Advocacy Playbook",
+      "url": "https://specialedstartguide.com/us/new-york/advocacy/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "New York",
+      "guide_type": "iep-guide",
+      "name": "New York IEP & 504 Blueprint",
+      "url": "https://specialedstartguide.com/us/new-york/iep-guide/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "New York",
+      "guide_type": "transition",
+      "name": "New York IEP Transition to Adulthood Guide",
+      "url": "https://specialedstartguide.com/us/new-york/transition/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "New York",
+      "guide_type": "adult-services",
+      "name": "New York OPWDD Eligibility Guide: Front Door, DDRO Review and Appeals",
+      "url": "https://specialedstartguide.com/us/new-york/opwdd-eligibility/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "New York",
+      "guide_type": "adult-benefits",
+      "name": "New York SSI at 18 & Adult Disability Benefits Guide",
+      "url": "https://specialedstartguide.com/us/new-york/adult-benefits/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "New York",
+      "guide_type": "supported-decision-making",
+      "name": "New York Supported Decision-Making Agreement Guide",
+      "url": "https://specialedstartguide.com/us/new-york/supported-decision-making/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "North Carolina",
+      "guide_type": "guardianship",
+      "name": "North Carolina Adult Guardianship & Alternatives Guide (Turning 18)",
+      "url": "https://specialedstartguide.com/us/north-carolina/guardianship/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "North Carolina",
+      "guide_type": "advocacy",
+      "name": "North Carolina IEP & 504 Advocacy Playbook",
+      "url": "https://specialedstartguide.com/us/north-carolina/advocacy/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "North Carolina",
+      "guide_type": "iep-guide",
+      "name": "North Carolina IEP & 504 Blueprint",
+      "url": "https://specialedstartguide.com/us/north-carolina/iep-guide/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "North Carolina",
+      "guide_type": "transition",
+      "name": "North Carolina IEP Transition to Adulthood Guide",
+      "url": "https://specialedstartguide.com/us/north-carolina/transition/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "North Carolina",
+      "guide_type": "medicaid-waiver",
+      "name": "North Carolina Innovations Waiver and Registry of Unmet Needs Guide",
+      "url": "https://specialedstartguide.com/us/north-carolina/innovations-waiver/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "North Carolina",
+      "guide_type": "adult-benefits",
+      "name": "North Carolina SSI at 18 & Adult Disability Benefits Guide",
+      "url": "https://specialedstartguide.com/us/north-carolina/adult-benefits/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "North Carolina",
+      "guide_type": "vocational-rehab",
+      "name": "North Carolina Vocational Rehabilitation Services Guide",
+      "url": "https://specialedstartguide.com/us/north-carolina/vocational-rehabilitation/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "North Dakota",
+      "guide_type": "guardianship",
+      "name": "North Dakota Adult Guardianship & Alternatives Guide (Turning 18)",
+      "url": "https://specialedstartguide.com/us/north-dakota/guardianship/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "North Dakota",
+      "guide_type": "advocacy",
+      "name": "North Dakota IEP & 504 Advocacy Playbook",
+      "url": "https://specialedstartguide.com/us/north-dakota/advocacy/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "North Dakota",
+      "guide_type": "iep-guide",
+      "name": "North Dakota IEP & 504 Blueprint",
+      "url": "https://specialedstartguide.com/us/north-dakota/iep-guide/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "North Dakota",
+      "guide_type": "transition",
+      "name": "North Dakota IEP Transition to Adulthood Guide",
+      "url": "https://specialedstartguide.com/us/north-dakota/transition/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "North Dakota",
+      "guide_type": "adult-benefits",
+      "name": "North Dakota SSI at 18 & Adult Disability Benefits Guide",
+      "url": "https://specialedstartguide.com/us/north-dakota/adult-benefits/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Ohio",
+      "guide_type": "guardianship",
+      "name": "Ohio Adult Guardianship & Alternatives Guide (Turning 18)",
+      "url": "https://specialedstartguide.com/us/ohio/guardianship/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Ohio",
+      "guide_type": "medicaid-waiver",
+      "name": "Ohio DD Waivers Guide: Level One, SELF, IO and the Waiting List Assessment",
+      "url": "https://specialedstartguide.com/us/ohio/dd-waivers/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Ohio",
+      "guide_type": "advocacy",
+      "name": "Ohio IEP & 504 Advocacy Playbook",
+      "url": "https://specialedstartguide.com/us/ohio/advocacy/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Ohio",
+      "guide_type": "iep-guide",
+      "name": "Ohio IEP & 504 Blueprint",
+      "url": "https://specialedstartguide.com/us/ohio/iep-guide/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Ohio",
+      "guide_type": "transition",
+      "name": "Ohio IEP Transition to Adulthood Guide",
+      "url": "https://specialedstartguide.com/us/ohio/transition/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Ohio",
+      "guide_type": "vocational-rehab",
+      "name": "Ohio OOD Vocational Rehabilitation Guide",
+      "url": "https://specialedstartguide.com/us/ohio/vocational-rehabilitation/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Ohio",
+      "guide_type": "adult-benefits",
+      "name": "Ohio SSI at 18 & Adult Disability Benefits Guide",
+      "url": "https://specialedstartguide.com/us/ohio/adult-benefits/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Oklahoma",
+      "guide_type": "guardianship",
+      "name": "Oklahoma Adult Guardianship & Alternatives Guide (Turning 18)",
+      "url": "https://specialedstartguide.com/us/oklahoma/guardianship/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Oklahoma",
+      "guide_type": "advocacy",
+      "name": "Oklahoma IEP & 504 Advocacy Playbook",
+      "url": "https://specialedstartguide.com/us/oklahoma/advocacy/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Oklahoma",
+      "guide_type": "iep-guide",
+      "name": "Oklahoma IEP & 504 Blueprint",
+      "url": "https://specialedstartguide.com/us/oklahoma/iep-guide/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Oklahoma",
+      "guide_type": "transition",
+      "name": "Oklahoma IEP Transition to Adulthood Guide",
+      "url": "https://specialedstartguide.com/us/oklahoma/transition/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Oklahoma",
+      "guide_type": "adult-benefits",
+      "name": "Oklahoma SSI at 18 & Adult Disability Benefits Guide",
+      "url": "https://specialedstartguide.com/us/oklahoma/adult-benefits/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Oklahoma",
+      "guide_type": "medicaid-waiver",
+      "name": "Oklahoma TEFRA Medicaid Guide for Children with Disabilities",
+      "url": "https://specialedstartguide.com/us/oklahoma/tefra/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Oregon",
+      "guide_type": "guardianship",
+      "name": "Oregon Adult Guardianship & Alternatives Guide (Turning 18)",
+      "url": "https://specialedstartguide.com/us/oregon/guardianship/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Oregon",
+      "guide_type": "advocacy",
+      "name": "Oregon IEP & 504 Advocacy Playbook",
+      "url": "https://specialedstartguide.com/us/oregon/advocacy/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Oregon",
+      "guide_type": "iep-guide",
+      "name": "Oregon IEP & 504 Blueprint",
+      "url": "https://specialedstartguide.com/us/oregon/iep-guide/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Oregon",
+      "guide_type": "transition",
+      "name": "Oregon IEP Transition to Adulthood Guide",
+      "url": "https://specialedstartguide.com/us/oregon/transition/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Oregon",
+      "guide_type": "adult-benefits",
+      "name": "Oregon SSI at 18 & Adult Disability Benefits Guide",
+      "url": "https://specialedstartguide.com/us/oregon/adult-benefits/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Pennsylvania",
+      "guide_type": "guardianship",
+      "name": "Pennsylvania Adult Guardianship & Alternatives Guide (Turning 18)",
+      "url": "https://specialedstartguide.com/us/pennsylvania/guardianship/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Pennsylvania",
+      "guide_type": "advocacy",
+      "name": "Pennsylvania IEP & 504 Advocacy Playbook",
+      "url": "https://specialedstartguide.com/us/pennsylvania/advocacy/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Pennsylvania",
+      "guide_type": "iep-guide",
+      "name": "Pennsylvania IEP & 504 Blueprint",
+      "url": "https://specialedstartguide.com/us/pennsylvania/iep-guide/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Pennsylvania",
+      "guide_type": "transition",
+      "name": "Pennsylvania IEP Transition to Adulthood Guide",
+      "url": "https://specialedstartguide.com/us/pennsylvania/transition/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Pennsylvania",
+      "guide_type": "adult-services",
+      "name": "Pennsylvania ODP Intellectual Disability and Autism Services Guide",
+      "url": "https://specialedstartguide.com/us/pennsylvania/odp-services/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Pennsylvania",
+      "guide_type": "vocational-rehab",
+      "name": "Pennsylvania OVR Guide: Applying, Order of Selection and Pre-ETS",
+      "url": "https://specialedstartguide.com/us/pennsylvania/vocational-rehabilitation/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Pennsylvania",
+      "guide_type": "medicaid-waiver",
+      "name": "Pennsylvania PH-95 Medical Assistance for Children with Disabilities Guide",
+      "url": "https://specialedstartguide.com/us/pennsylvania/ph-95/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Pennsylvania",
+      "guide_type": "adult-benefits",
+      "name": "Pennsylvania SSI at 18 & Adult Disability Benefits Guide",
+      "url": "https://specialedstartguide.com/us/pennsylvania/adult-benefits/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Rhode Island",
+      "guide_type": "guardianship",
+      "name": "Rhode Island Adult Guardianship & Alternatives Guide (Turning 18)",
+      "url": "https://specialedstartguide.com/us/rhode-island/guardianship/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Rhode Island",
+      "guide_type": "advocacy",
+      "name": "Rhode Island IEP & 504 Advocacy Playbook",
+      "url": "https://specialedstartguide.com/us/rhode-island/advocacy/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Rhode Island",
+      "guide_type": "iep-guide",
+      "name": "Rhode Island IEP & 504 Blueprint",
+      "url": "https://specialedstartguide.com/us/rhode-island/iep-guide/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Rhode Island",
+      "guide_type": "transition",
+      "name": "Rhode Island IEP Transition to Adulthood Guide",
+      "url": "https://specialedstartguide.com/us/rhode-island/transition/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Rhode Island",
+      "guide_type": "medicaid-waiver",
+      "name": "Rhode Island Katie Beckett Medicaid Guide",
+      "url": "https://specialedstartguide.com/us/rhode-island/katie-beckett/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Rhode Island",
+      "guide_type": "adult-benefits",
+      "name": "Rhode Island SSI at 18 & Adult Disability Benefits Guide",
+      "url": "https://specialedstartguide.com/us/rhode-island/adult-benefits/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "South Carolina",
+      "guide_type": "guardianship",
+      "name": "South Carolina Adult Guardianship & Alternatives Guide (Turning 18)",
+      "url": "https://specialedstartguide.com/us/south-carolina/guardianship/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "South Carolina",
+      "guide_type": "advocacy",
+      "name": "South Carolina IEP & 504 Advocacy Playbook",
+      "url": "https://specialedstartguide.com/us/south-carolina/advocacy/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "South Carolina",
+      "guide_type": "iep-guide",
+      "name": "South Carolina IEP & 504 Blueprint",
+      "url": "https://specialedstartguide.com/us/south-carolina/iep-guide/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "South Carolina",
+      "guide_type": "transition",
+      "name": "South Carolina IEP Transition to Adulthood Guide",
+      "url": "https://specialedstartguide.com/us/south-carolina/transition/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "South Carolina",
+      "guide_type": "adult-benefits",
+      "name": "South Carolina SSI at 18 & Adult Disability Benefits Guide",
+      "url": "https://specialedstartguide.com/us/south-carolina/adult-benefits/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "South Carolina",
+      "guide_type": "medicaid-waiver",
+      "name": "South Carolina TEFRA (Katie Beckett) Medicaid Guide",
+      "url": "https://specialedstartguide.com/us/south-carolina/tefra/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "South Dakota",
+      "guide_type": "guardianship",
+      "name": "South Dakota Adult Guardianship & Alternatives Guide (Turning 18)",
+      "url": "https://specialedstartguide.com/us/south-dakota/guardianship/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "South Dakota",
+      "guide_type": "advocacy",
+      "name": "South Dakota IEP & 504 Advocacy Playbook",
+      "url": "https://specialedstartguide.com/us/south-dakota/advocacy/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "South Dakota",
+      "guide_type": "iep-guide",
+      "name": "South Dakota IEP & 504 Blueprint",
+      "url": "https://specialedstartguide.com/us/south-dakota/iep-guide/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "South Dakota",
+      "guide_type": "transition",
+      "name": "South Dakota IEP Transition to Adulthood Guide",
+      "url": "https://specialedstartguide.com/us/south-dakota/transition/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "South Dakota",
+      "guide_type": "adult-benefits",
+      "name": "South Dakota SSI at 18 & Adult Disability Benefits Guide",
+      "url": "https://specialedstartguide.com/us/south-dakota/adult-benefits/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Tennessee",
+      "guide_type": "guardianship",
+      "name": "Tennessee Adult Guardianship & Alternatives Guide (Turning 18)",
+      "url": "https://specialedstartguide.com/us/tennessee/guardianship/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Tennessee",
+      "guide_type": "advocacy",
+      "name": "Tennessee IEP & 504 Advocacy Playbook",
+      "url": "https://specialedstartguide.com/us/tennessee/advocacy/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Tennessee",
+      "guide_type": "iep-guide",
+      "name": "Tennessee IEP & 504 Blueprint",
+      "url": "https://specialedstartguide.com/us/tennessee/iep-guide/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Tennessee",
+      "guide_type": "transition",
+      "name": "Tennessee IEP Transition to Adulthood Guide",
+      "url": "https://specialedstartguide.com/us/tennessee/transition/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Tennessee",
+      "guide_type": "medicaid-waiver",
+      "name": "Tennessee Katie Beckett Program Guide (Part A and Part B)",
+      "url": "https://specialedstartguide.com/us/tennessee/katie-beckett/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Tennessee",
+      "guide_type": "adult-benefits",
+      "name": "Tennessee SSI at 18 & Adult Disability Benefits Guide",
+      "url": "https://specialedstartguide.com/us/tennessee/adult-benefits/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Texas",
+      "guide_type": "guardianship",
+      "name": "Texas Adult Guardianship & Alternatives Guide (Turning 18)",
+      "url": "https://specialedstartguide.com/us/texas/guardianship/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Texas",
+      "guide_type": "advocacy",
+      "name": "Texas IEP & 504 Advocacy Playbook",
+      "url": "https://specialedstartguide.com/us/texas/advocacy/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Texas",
+      "guide_type": "iep-guide",
+      "name": "Texas IEP & 504 Blueprint",
+      "url": "https://specialedstartguide.com/us/texas/iep-guide/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Texas",
+      "guide_type": "transition",
+      "name": "Texas IEP Transition to Adulthood Guide",
+      "url": "https://specialedstartguide.com/us/texas/transition/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Texas",
+      "guide_type": "adult-services",
+      "name": "Texas LIDDA Adult IDD Services Guide: Eligibility, DID and Local Services",
+      "url": "https://specialedstartguide.com/us/texas/lidda-services/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Texas",
+      "guide_type": "medicaid-waiver",
+      "name": "Texas Medicaid Waiver Interest Lists Guide: HCS, CLASS, TxHmL, MDCP & DBMD",
+      "url": "https://specialedstartguide.com/us/texas/waiver-interest-lists/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Texas",
+      "guide_type": "adult-benefits",
+      "name": "Texas SSI at 18 & Adult Disability Benefits Guide",
+      "url": "https://specialedstartguide.com/us/texas/adult-benefits/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Texas",
+      "guide_type": "supported-decision-making",
+      "name": "Texas Supported Decision-Making Agreement Guide",
+      "url": "https://specialedstartguide.com/us/texas/supported-decision-making/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Texas",
+      "guide_type": "vocational-rehab",
+      "name": "Texas Workforce Solutions Vocational Rehabilitation Guide",
+      "url": "https://specialedstartguide.com/us/texas/vocational-rehabilitation/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "United States",
+      "guide_type": "exclusion",
+      "name": "Manifestation Determination Review (MDR) Guide for Parents of Students with IEPs and 504 Plans",
+      "url": "https://specialedstartguide.com/us/manifestation-determination/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "United States",
+      "guide_type": "transition",
+      "name": "United States Post-Secondary Transition Roadmap",
+      "url": "https://specialedstartguide.com/us/transition/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "United States",
+      "guide_type": "assessment",
+      "name": "United States Special Ed Assessment Decoder",
+      "url": "https://specialedstartguide.com/us/assessment/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "United States",
+      "guide_type": "rights",
+      "name": "United States Special Ed Parent Rights Compass",
+      "url": "https://specialedstartguide.com/us/rights/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "United States",
+      "guide_type": "vocational-rehab",
+      "name": "Vocational Rehabilitation Guide: Applying, Order of Selection and Waitlists",
+      "url": "https://specialedstartguide.com/us/vocational-rehabilitation/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Utah",
+      "guide_type": "guardianship",
+      "name": "Utah Adult Guardianship & Alternatives Guide (Turning 18)",
+      "url": "https://specialedstartguide.com/us/utah/guardianship/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Utah",
+      "guide_type": "advocacy",
+      "name": "Utah IEP & 504 Advocacy Playbook",
+      "url": "https://specialedstartguide.com/us/utah/advocacy/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Utah",
+      "guide_type": "iep-guide",
+      "name": "Utah IEP & 504 Blueprint",
+      "url": "https://specialedstartguide.com/us/utah/iep-guide/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Utah",
+      "guide_type": "transition",
+      "name": "Utah IEP Transition to Adulthood Guide",
+      "url": "https://specialedstartguide.com/us/utah/transition/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Utah",
+      "guide_type": "medicaid-waiver",
+      "name": "Utah Medically Complex Children's Waiver Guide",
+      "url": "https://specialedstartguide.com/us/utah/medically-complex-childrens-waiver/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Utah",
+      "guide_type": "adult-benefits",
+      "name": "Utah SSI at 18 & Adult Disability Benefits Guide",
+      "url": "https://specialedstartguide.com/us/utah/adult-benefits/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Vermont",
+      "guide_type": "guardianship",
+      "name": "Vermont Adult Guardianship & Alternatives Guide (Turning 18)",
+      "url": "https://specialedstartguide.com/us/vermont/guardianship/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Vermont",
+      "guide_type": "medicaid-waiver",
+      "name": "Vermont Disabled Children's Home Care (Katie Beckett) Guide",
+      "url": "https://specialedstartguide.com/us/vermont/katie-beckett/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Vermont",
+      "guide_type": "advocacy",
+      "name": "Vermont IEP & 504 Advocacy Playbook",
+      "url": "https://specialedstartguide.com/us/vermont/advocacy/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Vermont",
+      "guide_type": "iep-guide",
+      "name": "Vermont IEP & 504 Blueprint",
+      "url": "https://specialedstartguide.com/us/vermont/iep-guide/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Vermont",
+      "guide_type": "transition",
+      "name": "Vermont IEP Transition to Adulthood Guide",
+      "url": "https://specialedstartguide.com/us/vermont/transition/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Vermont",
+      "guide_type": "adult-benefits",
+      "name": "Vermont SSI at 18 & Adult Disability Benefits Guide",
+      "url": "https://specialedstartguide.com/us/vermont/adult-benefits/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Virginia",
+      "guide_type": "guardianship",
+      "name": "Virginia Adult Guardianship & Alternatives Guide (Turning 18)",
+      "url": "https://specialedstartguide.com/us/virginia/guardianship/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Virginia",
+      "guide_type": "medicaid-waiver",
+      "name": "Virginia DD Waivers Guide: the Waitlist, Priority One and Slot Assignment",
+      "url": "https://specialedstartguide.com/us/virginia/dd-waivers/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Virginia",
+      "guide_type": "advocacy",
+      "name": "Virginia IEP & 504 Advocacy Playbook",
+      "url": "https://specialedstartguide.com/us/virginia/advocacy/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Virginia",
+      "guide_type": "iep-guide",
+      "name": "Virginia IEP & 504 Blueprint",
+      "url": "https://specialedstartguide.com/us/virginia/iep-guide/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Virginia",
+      "guide_type": "transition",
+      "name": "Virginia IEP Transition to Adulthood Guide",
+      "url": "https://specialedstartguide.com/us/virginia/transition/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Virginia",
+      "guide_type": "adult-benefits",
+      "name": "Virginia SSI at 18 & Adult Disability Benefits Guide",
+      "url": "https://specialedstartguide.com/us/virginia/adult-benefits/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Virginia",
+      "guide_type": "supported-decision-making",
+      "name": "Virginia Supported Decision-Making Agreement Guide",
+      "url": "https://specialedstartguide.com/us/virginia/supported-decision-making/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Washington",
+      "guide_type": "guardianship",
+      "name": "Washington Adult Guardianship & Alternatives Guide (Turning 18)",
+      "url": "https://specialedstartguide.com/us/washington/guardianship/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Washington",
+      "guide_type": "adult-services",
+      "name": "Washington DDA Eligibility Guide: Reviews at 18 and 20, Waivers and Appeals",
+      "url": "https://specialedstartguide.com/us/washington/dda-eligibility/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Washington",
+      "guide_type": "advocacy",
+      "name": "Washington IEP & 504 Advocacy Playbook",
+      "url": "https://specialedstartguide.com/us/washington/advocacy/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Washington",
+      "guide_type": "iep-guide",
+      "name": "Washington IEP & 504 Blueprint",
+      "url": "https://specialedstartguide.com/us/washington/iep-guide/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Washington",
+      "guide_type": "transition",
+      "name": "Washington IEP Transition to Adulthood Guide",
+      "url": "https://specialedstartguide.com/us/washington/transition/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Washington",
+      "guide_type": "adult-benefits",
+      "name": "Washington SSI at 18 & Adult Disability Benefits Guide",
+      "url": "https://specialedstartguide.com/us/washington/adult-benefits/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Washington",
+      "guide_type": "supported-decision-making",
+      "name": "Washington Supported Decision-Making Agreement Guide",
+      "url": "https://specialedstartguide.com/us/washington/supported-decision-making/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "West Virginia",
+      "guide_type": "guardianship",
+      "name": "West Virginia Adult Guardianship & Alternatives Guide (Turning 18)",
+      "url": "https://specialedstartguide.com/us/west-virginia/guardianship/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "West Virginia",
+      "guide_type": "medicaid-waiver",
+      "name": "West Virginia CDCSP (TEFRA) Medicaid Guide for Children with Disabilities",
+      "url": "https://specialedstartguide.com/us/west-virginia/tefra/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "West Virginia",
+      "guide_type": "advocacy",
+      "name": "West Virginia IEP & 504 Advocacy Playbook",
+      "url": "https://specialedstartguide.com/us/west-virginia/advocacy/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "West Virginia",
+      "guide_type": "iep-guide",
+      "name": "West Virginia IEP & 504 Blueprint",
+      "url": "https://specialedstartguide.com/us/west-virginia/iep-guide/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "West Virginia",
+      "guide_type": "transition",
+      "name": "West Virginia IEP Transition to Adulthood Guide",
+      "url": "https://specialedstartguide.com/us/west-virginia/transition/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "West Virginia",
+      "guide_type": "adult-benefits",
+      "name": "West Virginia SSI at 18 & Adult Disability Benefits Guide",
+      "url": "https://specialedstartguide.com/us/west-virginia/adult-benefits/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Wisconsin",
+      "guide_type": "guardianship",
+      "name": "Wisconsin Adult Guardianship & Alternatives Guide (Turning 18)",
+      "url": "https://specialedstartguide.com/us/wisconsin/guardianship/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Wisconsin",
+      "guide_type": "medicaid-waiver",
+      "name": "Wisconsin CLTS Waiver and Katie Beckett Medicaid Guide",
+      "url": "https://specialedstartguide.com/us/wisconsin/clts-katie-beckett/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Wisconsin",
+      "guide_type": "advocacy",
+      "name": "Wisconsin IEP & 504 Advocacy Playbook",
+      "url": "https://specialedstartguide.com/us/wisconsin/advocacy/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Wisconsin",
+      "guide_type": "iep-guide",
+      "name": "Wisconsin IEP & 504 Blueprint",
+      "url": "https://specialedstartguide.com/us/wisconsin/iep-guide/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Wisconsin",
+      "guide_type": "transition",
+      "name": "Wisconsin IEP Transition to Adulthood Guide",
+      "url": "https://specialedstartguide.com/us/wisconsin/transition/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Wisconsin",
+      "guide_type": "adult-benefits",
+      "name": "Wisconsin SSI at 18 & Adult Disability Benefits Guide",
+      "url": "https://specialedstartguide.com/us/wisconsin/adult-benefits/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Wisconsin",
+      "guide_type": "supported-decision-making",
+      "name": "Wisconsin Supported Decision-Making Agreement Guide",
+      "url": "https://specialedstartguide.com/us/wisconsin/supported-decision-making/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Wyoming",
+      "guide_type": "guardianship",
+      "name": "Wyoming Adult Guardianship & Alternatives Guide (Turning 18)",
+      "url": "https://specialedstartguide.com/us/wyoming/guardianship/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Wyoming",
+      "guide_type": "advocacy",
+      "name": "Wyoming IEP & 504 Advocacy Playbook",
+      "url": "https://specialedstartguide.com/us/wyoming/advocacy/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Wyoming",
+      "guide_type": "iep-guide",
+      "name": "Wyoming IEP & 504 Blueprint",
+      "url": "https://specialedstartguide.com/us/wyoming/iep-guide/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Wyoming",
+      "guide_type": "transition",
+      "name": "Wyoming IEP Transition to Adulthood Guide",
+      "url": "https://specialedstartguide.com/us/wyoming/transition/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Wyoming",
+      "guide_type": "adult-benefits",
+      "name": "Wyoming SSI at 18 & Adult Disability Benefits Guide",
+      "url": "https://specialedstartguide.com/us/wyoming/adult-benefits/"
+    },
+    {
+      "country": "ZA",
+      "jurisdiction": "South Africa",
+      "guide_type": "transition",
+      "name": "South Africa Post-School Transition & Pathway Planning Blueprint",
+      "url": "https://specialedstartguide.com/za/transition/"
+    },
+    {
+      "country": "ZA",
+      "jurisdiction": "South Africa",
+      "guide_type": "advocacy",
+      "name": "South Africa SIAS & Inclusive Education Blueprint",
+      "url": "https://specialedstartguide.com/za/advocacy/"
+    },
+    {
+      "country": "ZA",
+      "jurisdiction": "South Africa",
+      "guide_type": "assessment",
+      "name": "South Africa SIAS Assessment & ISP Verification Blueprint",
+      "url": "https://specialedstartguide.com/za/assessment/"
+    },
+    {
+      "country": "ZA",
+      "jurisdiction": "South Africa",
+      "guide_type": "iep-guide",
+      "name": "South Africa Special Ed Blueprint",
+      "url": "https://specialedstartguide.com/za/iep-guide/"
+    },
+    {
+      "country": "ZA",
+      "jurisdiction": "South Africa",
+      "guide_type": "rights",
+      "name": "South Africa Special Education Parent Rights Compass",
+      "url": "https://specialedstartguide.com/za/rights/"
+    }
+  ]
+}

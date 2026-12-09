@@ -1,0 +1,25 @@
+{
+  "umbrella": "rural-farm",
+  "site_name": "Rural Start Guide",
+  "domain": "ruralstartguide.com",
+  "canonical_directory": "https://ruralstartguide.com/blog/rural-farm-reference-directory-2026",
+  "updated": "2026-12-09",
+  "license": "CC-BY-4.0",
+  "record_count": 2,
+  "records": [
+    {
+      "country": "US",
+      "jurisdiction": "Texas",
+      "guide_type": "rural-home-repair",
+      "name": "Texas USDA Section 504 Home Repair Grants & Loans: Income Limits & RD Office",
+      "url": "https://ruralstartguide.com/us/texas/section-504-home-repair/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "United States",
+      "guide_type": "rural-home-repair",
+      "name": "USDA Section 504 Home Repair Grants & Loans: Eligibility, Forms & Bids",
+      "url": "https://ruralstartguide.com/us/section-504-home-repair-grants-loans/"
+    }
+  ]
+}

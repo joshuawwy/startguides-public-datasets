@@ -1,0 +1,935 @@
+{
+  "umbrella": "disability",
+  "site_name": "Disability Start Guide",
+  "domain": "disabilitystartguide.com",
+  "canonical_directory": "https://disabilitystartguide.com/blog/disability-reference-directory-2026",
+  "updated": "2026-12-09",
+  "license": "CC-BY-4.0",
+  "record_count": 132,
+  "records": [
+    {
+      "country": "AU",
+      "jurisdiction": "Australia",
+      "guide_type": "claim",
+      "name": "Carer Allowance in Australia: Claiming for an Adult or a Child You Care For",
+      "url": "https://disabilitystartguide.com/au/carer-allowance/"
+    },
+    {
+      "country": "AU",
+      "jurisdiction": "Australia",
+      "guide_type": "claim",
+      "name": "Carer Payment in Australia: Eligibility, the Care Questionnaire and the 100-Hour Rule",
+      "url": "https://disabilitystartguide.com/au/carer-payment/"
+    },
+    {
+      "country": "AU",
+      "jurisdiction": "Australia",
+      "guide_type": "challenge",
+      "name": "Carer Payment or Carer Allowance Rejected? Reviews and Appeals in Australia",
+      "url": "https://disabilitystartguide.com/au/carer-payment-review-appeal/"
+    },
+    {
+      "country": "AU",
+      "jurisdiction": "Australia",
+      "guide_type": "challenge",
+      "name": "DSP Rejected? Internal Review and the Administrative Review Tribunal",
+      "url": "https://disabilitystartguide.com/au/dsp-review-appeal/"
+    },
+    {
+      "country": "AU",
+      "jurisdiction": "Australia",
+      "guide_type": "claim",
+      "name": "Disability Support Pension in Australia: The Impairment Tables, Evidence and How to Claim",
+      "url": "https://disabilitystartguide.com/au/disability-support-pension/"
+    },
+    {
+      "country": "AU",
+      "jurisdiction": "Australia",
+      "guide_type": "claim",
+      "name": "JobSeeker with a Medical Condition in Australia: Certificates, Exemptions and Partial Capacity",
+      "url": "https://disabilitystartguide.com/au/jobseeker-partial-capacity/"
+    },
+    {
+      "country": "CA",
+      "jurisdiction": "Alberta",
+      "guide_type": "claim",
+      "name": "AISH in Alberta: Eligibility, the Medical Report and How to Apply",
+      "url": "https://disabilitystartguide.com/ca/alberta/aish/"
+    },
+    {
+      "country": "CA",
+      "jurisdiction": "British Columbia",
+      "guide_type": "claim",
+      "name": "BC Disability Assistance: Applying for the Persons with Disabilities (PWD) Designation",
+      "url": "https://disabilitystartguide.com/ca/british-columbia/pwd-designation/"
+    },
+    {
+      "country": "CA",
+      "jurisdiction": "Canada",
+      "guide_type": "claim",
+      "name": "CPP Disability Benefit: Eligibility, the Application and the Medical Report",
+      "url": "https://disabilitystartguide.com/ca/cpp-disability/"
+    },
+    {
+      "country": "CA",
+      "jurisdiction": "Canada",
+      "guide_type": "claim",
+      "name": "The Canada Disability Benefit: Who Qualifies, the DTC Link and How to Apply",
+      "url": "https://disabilitystartguide.com/ca/canada-disability-benefit/"
+    },
+    {
+      "country": "CA",
+      "jurisdiction": "Canada",
+      "guide_type": "claim",
+      "name": "The Disability Tax Credit Without a Fee: Form T2201 Step by Step",
+      "url": "https://disabilitystartguide.com/ca/disability-tax-credit/"
+    },
+    {
+      "country": "CA",
+      "jurisdiction": "Manitoba",
+      "guide_type": "claim",
+      "name": "Manitoba Disability Income Support: Supports for Persons with Disabilities and EIA",
+      "url": "https://disabilitystartguide.com/ca/manitoba/disability-supports/"
+    },
+    {
+      "country": "CA",
+      "jurisdiction": "New Brunswick",
+      "guide_type": "claim",
+      "name": "New Brunswick Disability Assistance: The Extended Benefits Program and Disability Supports",
+      "url": "https://disabilitystartguide.com/ca/new-brunswick/disability-income-assistance/"
+    },
+    {
+      "country": "CA",
+      "jurisdiction": "Nova Scotia",
+      "guide_type": "claim",
+      "name": "Nova Scotia Income Assistance with a Disability: Eligibility, Medical Forms and Appeals",
+      "url": "https://disabilitystartguide.com/ca/nova-scotia/disability-income-assistance/"
+    },
+    {
+      "country": "CA",
+      "jurisdiction": "Ontario",
+      "guide_type": "claim",
+      "name": "ODSP Application Guide for Ontario: Eligibility, Medical Forms and the Decision",
+      "url": "https://disabilitystartguide.com/ca/ontario/odsp-application/"
+    },
+    {
+      "country": "CA",
+      "jurisdiction": "Ontario",
+      "guide_type": "challenge",
+      "name": "ODSP Refused in Ontario? Internal Review and the Social Benefits Tribunal",
+      "url": "https://disabilitystartguide.com/ca/ontario/odsp-appeal/"
+    },
+    {
+      "country": "CA",
+      "jurisdiction": "Quebec",
+      "guide_type": "claim",
+      "name": "Quebec Disability Assistance: The Social Solidarity Program and the Basic Income Program",
+      "url": "https://disabilitystartguide.com/ca/quebec/social-solidarity-program/"
+    },
+    {
+      "country": "CA",
+      "jurisdiction": "Saskatchewan",
+      "guide_type": "claim",
+      "name": "SAID in Saskatchewan: Eligibility, the Disability Impact Assessment and How to Apply",
+      "url": "https://disabilitystartguide.com/ca/saskatchewan/said/"
+    },
+    {
+      "country": "IE",
+      "jurisdiction": "Ireland",
+      "guide_type": "claim",
+      "name": "Blind Pension in Ireland: Eligibility, the Means Test and How to Apply",
+      "url": "https://disabilitystartguide.com/ie/blind-pension/"
+    },
+    {
+      "country": "IE",
+      "jurisdiction": "Ireland",
+      "guide_type": "claim",
+      "name": "Carer's Allowance in Ireland: Eligibility, the Means Test and How to Apply",
+      "url": "https://disabilitystartguide.com/ie/carers-allowance/"
+    },
+    {
+      "country": "IE",
+      "jurisdiction": "Ireland",
+      "guide_type": "claim",
+      "name": "Carer's Benefit and Carer's Leave in Ireland: A Guide for Working Carers",
+      "url": "https://disabilitystartguide.com/ie/carers-benefit/"
+    },
+    {
+      "country": "IE",
+      "jurisdiction": "Ireland",
+      "guide_type": "claim",
+      "name": "Disability Allowance in Ireland: Eligibility, the Means Test and How to Apply",
+      "url": "https://disabilitystartguide.com/ie/disability-allowance/"
+    },
+    {
+      "country": "IE",
+      "jurisdiction": "Ireland",
+      "guide_type": "challenge",
+      "name": "Domiciliary Care Allowance Refused? Reviews and Appeals in Ireland",
+      "url": "https://disabilitystartguide.com/ie/domiciliary-care-allowance-appeal/"
+    },
+    {
+      "country": "IE",
+      "jurisdiction": "Ireland",
+      "guide_type": "claim",
+      "name": "Domiciliary Care Allowance in Ireland: A Claim Guide for Parents",
+      "url": "https://disabilitystartguide.com/ie/domiciliary-care-allowance/"
+    },
+    {
+      "country": "IE",
+      "jurisdiction": "Ireland",
+      "guide_type": "claim",
+      "name": "Invalidity Pension in Ireland: PRSI Conditions, Medical Evidence and How to Apply",
+      "url": "https://disabilitystartguide.com/ie/invalidity-pension/"
+    },
+    {
+      "country": "IE",
+      "jurisdiction": "Ireland",
+      "guide_type": "claim",
+      "name": "Partial Capacity Benefit in Ireland: Returning to Work with an Illness or Disability",
+      "url": "https://disabilitystartguide.com/ie/partial-capacity-benefit/"
+    },
+    {
+      "country": "IE",
+      "jurisdiction": "Ireland",
+      "guide_type": "challenge",
+      "name": "Social Welfare Appeals in Ireland: Challenging Disability and Carer Payment Decisions",
+      "url": "https://disabilitystartguide.com/ie/social-welfare-appeal/"
+    },
+    {
+      "country": "NZ",
+      "jurisdiction": "New Zealand",
+      "guide_type": "challenge",
+      "name": "Challenging a Work and Income Decision in New Zealand: Reviews and Appeals",
+      "url": "https://disabilitystartguide.com/nz/benefit-review-appeal/"
+    },
+    {
+      "country": "NZ",
+      "jurisdiction": "New Zealand",
+      "guide_type": "claim",
+      "name": "Child Disability Allowance in New Zealand: A Claim Guide for Parents and Carers",
+      "url": "https://disabilitystartguide.com/nz/child-disability-allowance/"
+    },
+    {
+      "country": "NZ",
+      "jurisdiction": "New Zealand",
+      "guide_type": "claim",
+      "name": "Disability Allowance in New Zealand: Claiming Help with Ongoing Disability Costs",
+      "url": "https://disabilitystartguide.com/nz/disability-allowance/"
+    },
+    {
+      "country": "NZ",
+      "jurisdiction": "New Zealand",
+      "guide_type": "claim",
+      "name": "Jobseeker Support with a Health Condition or Disability in New Zealand",
+      "url": "https://disabilitystartguide.com/nz/jobseeker-support-health-condition/"
+    },
+    {
+      "country": "NZ",
+      "jurisdiction": "New Zealand",
+      "guide_type": "claim",
+      "name": "Supported Living Payment in New Zealand: Eligibility, Medical Certificates and How to Apply",
+      "url": "https://disabilitystartguide.com/nz/supported-living-payment/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "England",
+      "guide_type": "extra-help",
+      "name": "Blue Badge Applications in England: Eligibility, Hidden Disabilities and Renewals",
+      "url": "https://disabilitystartguide.com/uk/england/blue-badge/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "England",
+      "guide_type": "extra-help",
+      "name": "Disabled Facilities Grants in England: Home Adaptations from Application to Completion",
+      "url": "https://disabilitystartguide.com/uk/england/disabled-facilities-grant/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "England",
+      "guide_type": "health-charges",
+      "name": "Free NHS Prescriptions and Dental Care on Universal Credit in England: The Earnings Rule",
+      "url": "https://disabilitystartguide.com/uk/england/universal-credit-free-prescriptions/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "England",
+      "guide_type": "health-charges",
+      "name": "NHS Dental Charges in England: Bands, Disputed Bills and Complaints",
+      "url": "https://disabilitystartguide.com/uk/england/nhs-dental-charges/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "England",
+      "guide_type": "health-charges",
+      "name": "NHS Dental Penalty Charge Notices in England: Check, Challenge or Pay",
+      "url": "https://disabilitystartguide.com/uk/england/dental-penalty-charge-notice/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "England",
+      "guide_type": "health-charges",
+      "name": "NHS Hospital Charges for Overseas Visitors in England: Bills, Exemptions and Disputes",
+      "url": "https://disabilitystartguide.com/uk/england/nhs-overseas-visitor-charges/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "England",
+      "guide_type": "health-charges",
+      "name": "NHS Maternity Exemption Certificates in England: Free Prescriptions and Dental Care Around Birth",
+      "url": "https://disabilitystartguide.com/uk/england/maternity-exemption-certificate/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "England",
+      "guide_type": "health-charges",
+      "name": "NHS Medical Exemption Certificates in England: Qualifying Conditions, FP92A and Renewals",
+      "url": "https://disabilitystartguide.com/uk/england/medical-exemption-certificate/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "England",
+      "guide_type": "health-charges",
+      "name": "Prescription Penalty Charge Notices in England: Check, Challenge or Pay",
+      "url": "https://disabilitystartguide.com/uk/england/prescription-penalty-charge-notice/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "England",
+      "guide_type": "health-charges",
+      "name": "Prescription Prepayment Certificates in England: When One Pays Off, Refunds and Renewals",
+      "url": "https://disabilitystartguide.com/uk/england/prescription-prepayment-certificate/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "England",
+      "guide_type": "health-charges",
+      "name": "The HRT Prescription Prepayment Certificate in England: What It Covers and When It Pays Off",
+      "url": "https://disabilitystartguide.com/uk/england/hrt-prescription-prepayment-certificate/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "England",
+      "guide_type": "health-charges",
+      "name": "The NHS Low Income Scheme in England: HC1 Claims and HC2 and HC3 Certificates",
+      "url": "https://disabilitystartguide.com/uk/england/nhs-low-income-scheme/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "England and Wales",
+      "guide_type": "challenge",
+      "name": "Complaints About PIP Assessments in England and Wales: DWP, Providers and the ICE",
+      "url": "https://disabilitystartguide.com/uk/england-wales/pip-complaint/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "England and Wales",
+      "guide_type": "challenge",
+      "name": "PIP Award Reviews in England and Wales: The AR1 Review Form and Reporting Changes",
+      "url": "https://disabilitystartguide.com/uk/england-wales/pip-award-review/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "England and Wales",
+      "guide_type": "claim",
+      "name": "PIP Claim Guide for England and Wales: From the First Call to the Decision",
+      "url": "https://disabilitystartguide.com/uk/england-wales/pip-claim/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "England and Wales",
+      "guide_type": "challenge",
+      "name": "PIP Mandatory Reconsideration in England and Wales: How to Challenge a Decision",
+      "url": "https://disabilitystartguide.com/uk/england-wales/pip-mandatory-reconsideration/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "England and Wales",
+      "guide_type": "challenge",
+      "name": "PIP Tribunal Appeals in England and Wales: From the SSCS1 Form to the Hearing",
+      "url": "https://disabilitystartguide.com/uk/england-wales/pip-tribunal-appeal/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "England and Wales",
+      "guide_type": "claim",
+      "name": "The PIP Assessment in England and Wales: What Happens and How to Prepare",
+      "url": "https://disabilitystartguide.com/uk/england-wales/pip-assessment/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "Northern Ireland",
+      "guide_type": "extra-help",
+      "name": "Blue Badge Applications in Northern Ireland: Eligibility and the Department for Infrastructure",
+      "url": "https://disabilitystartguide.com/uk/northern-ireland/blue-badge/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "Northern Ireland",
+      "guide_type": "claim",
+      "name": "PIP Claim Guide for Northern Ireland: Forms, Assessment and Decision",
+      "url": "https://disabilitystartguide.com/uk/northern-ireland/pip-claim/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "Northern Ireland",
+      "guide_type": "challenge",
+      "name": "PIP Reconsiderations and Appeals in Northern Ireland: A Step-by-Step Guide",
+      "url": "https://disabilitystartguide.com/uk/northern-ireland/pip-reconsideration-appeal/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "Scotland",
+      "guide_type": "challenge",
+      "name": "ADP Redeterminations in Scotland: Asking Social Security Scotland to Look Again",
+      "url": "https://disabilitystartguide.com/uk/scotland/adp-redetermination/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "Scotland",
+      "guide_type": "challenge",
+      "name": "Adult Disability Payment Appeals in Scotland: The Social Security Chamber Tribunal",
+      "url": "https://disabilitystartguide.com/uk/scotland/adp-appeal/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "Scotland",
+      "guide_type": "claim",
+      "name": "Adult Disability Payment in Scotland: A Plain-Language Claim Guide",
+      "url": "https://disabilitystartguide.com/uk/scotland/adult-disability-payment/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "Scotland",
+      "guide_type": "extra-help",
+      "name": "Blue Badge Applications in Scotland: Eligibility and How Councils Decide",
+      "url": "https://disabilitystartguide.com/uk/scotland/blue-badge/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "Scotland",
+      "guide_type": "claim",
+      "name": "Carer Support Payment in Scotland: Eligibility, Earnings and How to Apply",
+      "url": "https://disabilitystartguide.com/uk/scotland/carer-support-payment/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "Scotland",
+      "guide_type": "challenge",
+      "name": "Child Disability Payment Redeterminations and Appeals in Scotland",
+      "url": "https://disabilitystartguide.com/uk/scotland/child-disability-payment-challenge/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "Scotland",
+      "guide_type": "claim",
+      "name": "Child Disability Payment in Scotland: A Claim Guide for Parents and Carers",
+      "url": "https://disabilitystartguide.com/uk/scotland/child-disability-payment/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "Scotland",
+      "guide_type": "challenge",
+      "name": "Pension Age Disability Payment Redeterminations and Appeals in Scotland",
+      "url": "https://disabilitystartguide.com/uk/scotland/pension-age-disability-payment-challenge/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "Scotland",
+      "guide_type": "claim",
+      "name": "Pension Age Disability Payment in Scotland: A Claim Guide for Older People and Families",
+      "url": "https://disabilitystartguide.com/uk/scotland/pension-age-disability-payment/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "United Kingdom",
+      "guide_type": "extra-help",
+      "name": "Access to Work: Applying for Support and Equipment for a Job",
+      "url": "https://disabilitystartguide.com/uk/access-to-work/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "United Kingdom",
+      "guide_type": "claim",
+      "name": "Attendance Allowance Claim Guide: Eligibility, the AA1 Form and the Decision",
+      "url": "https://disabilitystartguide.com/uk/attendance-allowance/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "United Kingdom",
+      "guide_type": "challenge",
+      "name": "Attendance Allowance Refused? Mandatory Reconsideration and Appeals Explained",
+      "url": "https://disabilitystartguide.com/uk/attendance-allowance-reconsideration-appeal/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "United Kingdom",
+      "guide_type": "condition",
+      "name": "Attendance Allowance and Pension Age Disability Payment for Arthritis: A UK Claim Guide",
+      "url": "https://disabilitystartguide.com/uk/attendance-allowance-arthritis/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "United Kingdom",
+      "guide_type": "condition",
+      "name": "Attendance Allowance and Pension Age Disability Payment for COPD: A UK Claim Guide",
+      "url": "https://disabilitystartguide.com/uk/attendance-allowance-copd/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "United Kingdom",
+      "guide_type": "condition",
+      "name": "Attendance Allowance and Pension Age Disability Payment for Dementia: A UK Claim Guide",
+      "url": "https://disabilitystartguide.com/uk/attendance-allowance-dementia/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "United Kingdom",
+      "guide_type": "condition",
+      "name": "Attendance Allowance and Pension Age Disability Payment for Heart Conditions: A UK Claim Guide",
+      "url": "https://disabilitystartguide.com/uk/attendance-allowance-heart-conditions/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "United Kingdom",
+      "guide_type": "condition",
+      "name": "Attendance Allowance and Pension Age Disability Payment for Parkinson's: A UK Claim Guide",
+      "url": "https://disabilitystartguide.com/uk/attendance-allowance-parkinsons/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "United Kingdom",
+      "guide_type": "condition",
+      "name": "Attendance Allowance and Pension Age Disability Payment for Sight Loss: A UK Claim Guide",
+      "url": "https://disabilitystartguide.com/uk/attendance-allowance-sight-loss/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "United Kingdom",
+      "guide_type": "claim",
+      "name": "Carer's Allowance Claim Guide: Eligibility, the Earnings Limit and Other Benefits",
+      "url": "https://disabilitystartguide.com/uk/carers-allowance/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "United Kingdom",
+      "guide_type": "challenge",
+      "name": "Carer's Allowance Overpayments: Checking, Challenging and Repaying",
+      "url": "https://disabilitystartguide.com/uk/carers-allowance-overpayment/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "United Kingdom",
+      "guide_type": "challenge",
+      "name": "Challenging a Child DLA Decision: Mandatory Reconsideration and Tribunal Appeals",
+      "url": "https://disabilitystartguide.com/uk/child-dla-reconsideration-appeal/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "United Kingdom",
+      "guide_type": "condition",
+      "name": "Child DLA and Child Disability Payment for a Child with ADHD: A UK Guide for Parents",
+      "url": "https://disabilitystartguide.com/uk/child-dla-adhd/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "United Kingdom",
+      "guide_type": "condition",
+      "name": "Child DLA and Child Disability Payment for a Child with Cerebral Palsy: A UK Guide for Parents",
+      "url": "https://disabilitystartguide.com/uk/child-dla-cerebral-palsy/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "United Kingdom",
+      "guide_type": "condition",
+      "name": "Child DLA and Child Disability Payment for a Child with Down Syndrome: A UK Guide for Parents",
+      "url": "https://disabilitystartguide.com/uk/child-dla-down-syndrome/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "United Kingdom",
+      "guide_type": "condition",
+      "name": "Child DLA and Child Disability Payment for a Child with Epilepsy: A UK Guide for Parents",
+      "url": "https://disabilitystartguide.com/uk/child-dla-epilepsy/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "United Kingdom",
+      "guide_type": "condition",
+      "name": "Child DLA and Child Disability Payment for a Child with Type 1 Diabetes: A UK Guide for Parents",
+      "url": "https://disabilitystartguide.com/uk/child-dla-type-1-diabetes/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "United Kingdom",
+      "guide_type": "condition",
+      "name": "Child DLA and Child Disability Payment for an Autistic Child: A UK Guide for Parents",
+      "url": "https://disabilitystartguide.com/uk/child-dla-autism/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "United Kingdom",
+      "guide_type": "claim",
+      "name": "Child Disability Living Allowance (DLA): A Claim Guide for Parents and Carers",
+      "url": "https://disabilitystartguide.com/uk/child-dla/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "United Kingdom",
+      "guide_type": "claim",
+      "name": "Fast-Track Disability Benefits at the End of Life: PIP, ADP, Attendance Allowance and DLA",
+      "url": "https://disabilitystartguide.com/uk/special-rules-terminal-illness/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "United Kingdom",
+      "guide_type": "health-charges",
+      "name": "Free Prescriptions in Wales, Scotland and Northern Ireland: Cross-Border Patients and Other Charges",
+      "url": "https://disabilitystartguide.com/uk/free-prescriptions-wales-scotland-northern-ireland/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "United Kingdom",
+      "guide_type": "health-charges",
+      "name": "Immigration Health Surcharge Refunds and Reimbursements: A UK Guide",
+      "url": "https://disabilitystartguide.com/uk/immigration-health-surcharge-refund/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "United Kingdom",
+      "guide_type": "claim",
+      "name": "Industrial Injuries Disablement Benefit: A Claim Guide for Work Accidents and Diseases",
+      "url": "https://disabilitystartguide.com/uk/industrial-injuries-disablement-benefit/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "United Kingdom",
+      "guide_type": "claim",
+      "name": "New Style ESA Claim Guide: National Insurance, Fit Notes and the Assessment",
+      "url": "https://disabilitystartguide.com/uk/new-style-esa/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "United Kingdom",
+      "guide_type": "condition",
+      "name": "PIP and Adult Disability Payment for ADHD: A UK Claim Guide",
+      "url": "https://disabilitystartguide.com/uk/pip-adhd/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "United Kingdom",
+      "guide_type": "condition",
+      "name": "PIP and Adult Disability Payment for Amputation: A UK Claim Guide",
+      "url": "https://disabilitystartguide.com/uk/pip-amputation/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "United Kingdom",
+      "guide_type": "condition",
+      "name": "PIP and Adult Disability Payment for Anxiety: A UK Claim Guide",
+      "url": "https://disabilitystartguide.com/uk/pip-anxiety/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "United Kingdom",
+      "guide_type": "condition",
+      "name": "PIP and Adult Disability Payment for Arthritis: A UK Claim Guide",
+      "url": "https://disabilitystartguide.com/uk/pip-arthritis/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "United Kingdom",
+      "guide_type": "condition",
+      "name": "PIP and Adult Disability Payment for Autism: A UK Claim Guide",
+      "url": "https://disabilitystartguide.com/uk/pip-autism/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "United Kingdom",
+      "guide_type": "condition",
+      "name": "PIP and Adult Disability Payment for Bipolar Disorder: A UK Claim Guide",
+      "url": "https://disabilitystartguide.com/uk/pip-bipolar-disorder/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "United Kingdom",
+      "guide_type": "condition",
+      "name": "PIP and Adult Disability Payment for Brain Injury: A UK Claim Guide",
+      "url": "https://disabilitystartguide.com/uk/pip-brain-injury/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "United Kingdom",
+      "guide_type": "condition",
+      "name": "PIP and Adult Disability Payment for COPD: A UK Claim Guide",
+      "url": "https://disabilitystartguide.com/uk/pip-copd/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "United Kingdom",
+      "guide_type": "condition",
+      "name": "PIP and Adult Disability Payment for Cancer: A UK Claim Guide",
+      "url": "https://disabilitystartguide.com/uk/pip-cancer/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "United Kingdom",
+      "guide_type": "condition",
+      "name": "PIP and Adult Disability Payment for Cerebral Palsy: A UK Claim Guide",
+      "url": "https://disabilitystartguide.com/uk/pip-cerebral-palsy/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "United Kingdom",
+      "guide_type": "condition",
+      "name": "PIP and Adult Disability Payment for Chronic Back Pain: A UK Claim Guide",
+      "url": "https://disabilitystartguide.com/uk/pip-chronic-back-pain/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "United Kingdom",
+      "guide_type": "condition",
+      "name": "PIP and Adult Disability Payment for Crohn's and Colitis: A UK Claim Guide",
+      "url": "https://disabilitystartguide.com/uk/pip-crohns-colitis/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "United Kingdom",
+      "guide_type": "condition",
+      "name": "PIP and Adult Disability Payment for Depression: A UK Claim Guide",
+      "url": "https://disabilitystartguide.com/uk/pip-depression/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "United Kingdom",
+      "guide_type": "condition",
+      "name": "PIP and Adult Disability Payment for Diabetes: A UK Claim Guide",
+      "url": "https://disabilitystartguide.com/uk/pip-diabetes/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "United Kingdom",
+      "guide_type": "condition",
+      "name": "PIP and Adult Disability Payment for EDS and Hypermobility: A UK Claim Guide",
+      "url": "https://disabilitystartguide.com/uk/pip-eds-hypermobility/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "United Kingdom",
+      "guide_type": "condition",
+      "name": "PIP and Adult Disability Payment for Eating Disorders: A UK Claim Guide",
+      "url": "https://disabilitystartguide.com/uk/pip-eating-disorders/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "United Kingdom",
+      "guide_type": "condition",
+      "name": "PIP and Adult Disability Payment for Endometriosis: A UK Claim Guide",
+      "url": "https://disabilitystartguide.com/uk/pip-endometriosis/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "United Kingdom",
+      "guide_type": "condition",
+      "name": "PIP and Adult Disability Payment for Epilepsy: A UK Claim Guide",
+      "url": "https://disabilitystartguide.com/uk/pip-epilepsy/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "United Kingdom",
+      "guide_type": "condition",
+      "name": "PIP and Adult Disability Payment for Fibromyalgia: A UK Claim Guide",
+      "url": "https://disabilitystartguide.com/uk/pip-fibromyalgia/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "United Kingdom",
+      "guide_type": "condition",
+      "name": "PIP and Adult Disability Payment for Functional Neurological Disorder (FND): A UK Claim Guide",
+      "url": "https://disabilitystartguide.com/uk/pip-fnd/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "United Kingdom",
+      "guide_type": "condition",
+      "name": "PIP and Adult Disability Payment for Hearing Loss: A UK Claim Guide",
+      "url": "https://disabilitystartguide.com/uk/pip-hearing-loss/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "United Kingdom",
+      "guide_type": "condition",
+      "name": "PIP and Adult Disability Payment for Heart Failure: A UK Claim Guide",
+      "url": "https://disabilitystartguide.com/uk/pip-heart-failure/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "United Kingdom",
+      "guide_type": "condition",
+      "name": "PIP and Adult Disability Payment for Kidney Disease: A UK Claim Guide",
+      "url": "https://disabilitystartguide.com/uk/pip-kidney-disease/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "United Kingdom",
+      "guide_type": "condition",
+      "name": "PIP and Adult Disability Payment for Learning Disability: A UK Claim Guide",
+      "url": "https://disabilitystartguide.com/uk/pip-learning-disability/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "United Kingdom",
+      "guide_type": "condition",
+      "name": "PIP and Adult Disability Payment for Long COVID: A UK Claim Guide",
+      "url": "https://disabilitystartguide.com/uk/pip-long-covid/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "United Kingdom",
+      "guide_type": "condition",
+      "name": "PIP and Adult Disability Payment for Lupus: A UK Claim Guide",
+      "url": "https://disabilitystartguide.com/uk/pip-lupus/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "United Kingdom",
+      "guide_type": "condition",
+      "name": "PIP and Adult Disability Payment for ME/CFS: A UK Claim Guide",
+      "url": "https://disabilitystartguide.com/uk/pip-me-cfs/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "United Kingdom",
+      "guide_type": "condition",
+      "name": "PIP and Adult Disability Payment for Migraine: A UK Claim Guide",
+      "url": "https://disabilitystartguide.com/uk/pip-migraine/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "United Kingdom",
+      "guide_type": "condition",
+      "name": "PIP and Adult Disability Payment for Motor Neurone Disease (MND): A UK Claim Guide",
+      "url": "https://disabilitystartguide.com/uk/pip-mnd/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "United Kingdom",
+      "guide_type": "condition",
+      "name": "PIP and Adult Disability Payment for Multiple Sclerosis: A UK Claim Guide",
+      "url": "https://disabilitystartguide.com/uk/pip-multiple-sclerosis/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "United Kingdom",
+      "guide_type": "condition",
+      "name": "PIP and Adult Disability Payment for OCD: A UK Claim Guide",
+      "url": "https://disabilitystartguide.com/uk/pip-ocd/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "United Kingdom",
+      "guide_type": "condition",
+      "name": "PIP and Adult Disability Payment for POTS: A UK Claim Guide",
+      "url": "https://disabilitystartguide.com/uk/pip-pots/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "United Kingdom",
+      "guide_type": "condition",
+      "name": "PIP and Adult Disability Payment for PTSD: A UK Claim Guide",
+      "url": "https://disabilitystartguide.com/uk/pip-ptsd/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "United Kingdom",
+      "guide_type": "condition",
+      "name": "PIP and Adult Disability Payment for Parkinson's: A UK Claim Guide",
+      "url": "https://disabilitystartguide.com/uk/pip-parkinsons/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "United Kingdom",
+      "guide_type": "condition",
+      "name": "PIP and Adult Disability Payment for Personality Disorder (EUPD/BPD): A UK Claim Guide",
+      "url": "https://disabilitystartguide.com/uk/pip-personality-disorder/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "United Kingdom",
+      "guide_type": "condition",
+      "name": "PIP and Adult Disability Payment for Schizophrenia: A UK Claim Guide",
+      "url": "https://disabilitystartguide.com/uk/pip-schizophrenia/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "United Kingdom",
+      "guide_type": "condition",
+      "name": "PIP and Adult Disability Payment for Sickle Cell Disease: A UK Claim Guide",
+      "url": "https://disabilitystartguide.com/uk/pip-sickle-cell/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "United Kingdom",
+      "guide_type": "condition",
+      "name": "PIP and Adult Disability Payment for Sight Loss: A UK Claim Guide",
+      "url": "https://disabilitystartguide.com/uk/pip-sight-loss/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "United Kingdom",
+      "guide_type": "condition",
+      "name": "PIP and Adult Disability Payment for Spinal Cord Injury: A UK Claim Guide",
+      "url": "https://disabilitystartguide.com/uk/pip-spinal-cord-injury/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "United Kingdom",
+      "guide_type": "condition",
+      "name": "PIP and Adult Disability Payment for Stroke: A UK Claim Guide",
+      "url": "https://disabilitystartguide.com/uk/pip-stroke/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "United Kingdom",
+      "guide_type": "claim",
+      "name": "Pension Credit for Disabled People and Carers: The Severe Disability and Carer Additions",
+      "url": "https://disabilitystartguide.com/uk/pension-credit-disability-carers/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "United Kingdom",
+      "guide_type": "extra-help",
+      "name": "The Motability Scheme: Eligibility, Leasing a Car and What Happens if an Award Changes",
+      "url": "https://disabilitystartguide.com/uk/motability-scheme/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "United Kingdom",
+      "guide_type": "claim",
+      "name": "The Universal Credit Health Element (LCWRA): A Work Capability Assessment Guide",
+      "url": "https://disabilitystartguide.com/uk/universal-credit-lcwra/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "United Kingdom",
+      "guide_type": "challenge",
+      "name": "Work Capability Assessment Appeals: Challenging Universal Credit and ESA Decisions",
+      "url": "https://disabilitystartguide.com/uk/universal-credit-wca-appeal/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "Wales",
+      "guide_type": "extra-help",
+      "name": "Blue Badge Applications in Wales: Eligibility, Assessment and Renewals",
+      "url": "https://disabilitystartguide.com/uk/wales/blue-badge/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "United States",
+      "guide_type": "claim",
+      "name": "SSI for Children with Disabilities: A Plain-Language Application Guide for Parents",
+      "url": "https://disabilitystartguide.com/us/child-ssi-application/"
+    }
+  ]
+}

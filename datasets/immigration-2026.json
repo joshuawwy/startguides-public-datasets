@@ -1,0 +1,1152 @@
+{
+  "umbrella": "immigration",
+  "site_name": "Immigration Start Guide",
+  "domain": "immigrationstartguide.com",
+  "canonical_directory": "https://immigrationstartguide.com/blog/immigration-reference-directory-2026",
+  "updated": "2026-12-09",
+  "license": "CC-BY-4.0",
+  "record_count": 163,
+  "records": [
+    {
+      "country": "AE",
+      "jurisdiction": "Egypt",
+      "guide_type": "origin-specific",
+      "name": "Egypt \u2192 UAE Employment Visa Guide",
+      "url": "https://immigrationstartguide.com/from-egypt/ae-employment/"
+    },
+    {
+      "country": "AE",
+      "jurisdiction": "National",
+      "guide_type": "work-visa",
+      "name": "UAE Employment Visa Guide",
+      "url": "https://immigrationstartguide.com/ae/employment-visa/"
+    },
+    {
+      "country": "AE",
+      "jurisdiction": "National",
+      "guide_type": "work-visa",
+      "name": "UAE Freelance/Remote Work Visa Guide",
+      "url": "https://immigrationstartguide.com/ae/freelance-visa/"
+    },
+    {
+      "country": "AE",
+      "jurisdiction": "National",
+      "guide_type": "permanent-residency",
+      "name": "UAE Golden Visa Guide",
+      "url": "https://immigrationstartguide.com/ae/golden-visa/"
+    },
+    {
+      "country": "ALL",
+      "jurisdiction": "National",
+      "guide_type": "supplementary",
+      "name": "Credential Evaluation (WES/NACES) Guide",
+      "url": "https://immigrationstartguide.com/general/credential-evaluation/"
+    },
+    {
+      "country": "ALL",
+      "jurisdiction": "National",
+      "guide_type": "supplementary",
+      "name": "Document Authentication & Apostille Guide",
+      "url": "https://immigrationstartguide.com/general/document-authentication/"
+    },
+    {
+      "country": "ALL",
+      "jurisdiction": "National",
+      "guide_type": "supplementary",
+      "name": "Financial Documentation & Proof of Funds Guide",
+      "url": "https://immigrationstartguide.com/general/proof-of-funds/"
+    },
+    {
+      "country": "ALL",
+      "jurisdiction": "National",
+      "guide_type": "supplementary",
+      "name": "IELTS Preparation & Score Strategy Guide",
+      "url": "https://immigrationstartguide.com/general/ielts-prep/"
+    },
+    {
+      "country": "ALL",
+      "jurisdiction": "National",
+      "guide_type": "supplementary",
+      "name": "Immigration Lawyer vs DIY Decision Guide",
+      "url": "https://immigrationstartguide.com/general/lawyer-vs-diy/"
+    },
+    {
+      "country": "ALL",
+      "jurisdiction": "National",
+      "guide_type": "supplementary",
+      "name": "Immigration Medical Exam Preparation Guide",
+      "url": "https://immigrationstartguide.com/general/medical-exam-prep/"
+    },
+    {
+      "country": "ALL",
+      "jurisdiction": "National",
+      "guide_type": "supplementary",
+      "name": "PTE Academic Preparation Guide",
+      "url": "https://immigrationstartguide.com/general/pte-academic-prep/"
+    },
+    {
+      "country": "ALL",
+      "jurisdiction": "National",
+      "guide_type": "supplementary",
+      "name": "Statement of Purpose Writing Toolkit",
+      "url": "https://immigrationstartguide.com/general/statement-of-purpose/"
+    },
+    {
+      "country": "ALL",
+      "jurisdiction": "National",
+      "guide_type": "supplementary",
+      "name": "TOEFL iBT Preparation Guide",
+      "url": "https://immigrationstartguide.com/general/toefl-prep/"
+    },
+    {
+      "country": "ALL",
+      "jurisdiction": "National",
+      "guide_type": "supplementary",
+      "name": "Visa Interview Preparation Toolkit",
+      "url": "https://immigrationstartguide.com/general/visa-interview-prep/"
+    },
+    {
+      "country": "AU",
+      "jurisdiction": "Bangladesh",
+      "guide_type": "origin-specific",
+      "name": "Bangladesh \u2192 Australia Skilled Migration Guide",
+      "url": "https://immigrationstartguide.com/from-bangladesh/au-skilled/"
+    },
+    {
+      "country": "AU",
+      "jurisdiction": "China",
+      "guide_type": "origin-specific",
+      "name": "China \u2192 Australia Skilled 189 Guide",
+      "url": "https://immigrationstartguide.com/from-china/au-skilled-189/"
+    },
+    {
+      "country": "AU",
+      "jurisdiction": "India",
+      "guide_type": "origin-specific",
+      "name": "India \u2192 Australia Skilled 189 Guide",
+      "url": "https://immigrationstartguide.com/from-india/au-skilled-189/"
+    },
+    {
+      "country": "AU",
+      "jurisdiction": "Indonesia",
+      "guide_type": "origin-specific",
+      "name": "Indonesia \u2192 Australia Skilled Migration Guide",
+      "url": "https://immigrationstartguide.com/from-indonesia/au-skilled/"
+    },
+    {
+      "country": "AU",
+      "jurisdiction": "Iran",
+      "guide_type": "origin-specific",
+      "name": "Iran \u2192 Australia Skilled Migration Guide",
+      "url": "https://immigrationstartguide.com/from-iran/au-skilled/"
+    },
+    {
+      "country": "AU",
+      "jurisdiction": "Kenya",
+      "guide_type": "origin-specific",
+      "name": "Kenya \u2192 Australia Skilled Migration Guide",
+      "url": "https://immigrationstartguide.com/from-kenya/au-skilled/"
+    },
+    {
+      "country": "AU",
+      "jurisdiction": "National",
+      "guide_type": "investment",
+      "name": "Australia Business Innovation Visa (188) Guide",
+      "url": "https://immigrationstartguide.com/au/business-188/"
+    },
+    {
+      "country": "AU",
+      "jurisdiction": "National",
+      "guide_type": "citizenship",
+      "name": "Australia Citizenship Guide",
+      "url": "https://immigrationstartguide.com/au/citizenship/"
+    },
+    {
+      "country": "AU",
+      "jurisdiction": "National",
+      "guide_type": "work-visa",
+      "name": "Australia Global Talent Visa (858) Guide",
+      "url": "https://immigrationstartguide.com/au/global-talent-858/"
+    },
+    {
+      "country": "AU",
+      "jurisdiction": "National",
+      "guide_type": "family",
+      "name": "Australia Parent Visa Guide",
+      "url": "https://immigrationstartguide.com/au/parent-visa/"
+    },
+    {
+      "country": "AU",
+      "jurisdiction": "National",
+      "guide_type": "family",
+      "name": "Australia Partner Visa (820/801) Guide",
+      "url": "https://immigrationstartguide.com/au/partner-visa/"
+    },
+    {
+      "country": "AU",
+      "jurisdiction": "National",
+      "guide_type": "permanent-residency",
+      "name": "Australia Skilled Independent Visa (189) Guide",
+      "url": "https://immigrationstartguide.com/au/skilled-189/"
+    },
+    {
+      "country": "AU",
+      "jurisdiction": "National",
+      "guide_type": "permanent-residency",
+      "name": "Australia Skilled Nominated Visa (190) Guide",
+      "url": "https://immigrationstartguide.com/au/skilled-190/"
+    },
+    {
+      "country": "AU",
+      "jurisdiction": "National",
+      "guide_type": "work-visa",
+      "name": "Australia Skilled Work Regional Visa (491) Guide",
+      "url": "https://immigrationstartguide.com/au/skilled-491/"
+    },
+    {
+      "country": "AU",
+      "jurisdiction": "National",
+      "guide_type": "student",
+      "name": "Australia Student Visa (500) + Post-Study Work Guide",
+      "url": "https://immigrationstartguide.com/au/student-500-post-study/"
+    },
+    {
+      "country": "AU",
+      "jurisdiction": "National",
+      "guide_type": "work-visa",
+      "name": "Australia Temporary Skill Shortage (TSS 482) Visa Guide",
+      "url": "https://immigrationstartguide.com/au/tss-482/"
+    },
+    {
+      "country": "AU",
+      "jurisdiction": "Nigeria",
+      "guide_type": "origin-specific",
+      "name": "Nigeria \u2192 Australia Skilled Migration Guide",
+      "url": "https://immigrationstartguide.com/from-nigeria/au-skilled/"
+    },
+    {
+      "country": "AU",
+      "jurisdiction": "Pakistan",
+      "guide_type": "origin-specific",
+      "name": "Pakistan \u2192 Australia Skilled Migration Guide",
+      "url": "https://immigrationstartguide.com/from-pakistan/au-skilled/"
+    },
+    {
+      "country": "AU",
+      "jurisdiction": "Philippines",
+      "guide_type": "origin-specific",
+      "name": "Philippines \u2192 Australia Skilled Migration Guide",
+      "url": "https://immigrationstartguide.com/from-philippines/au-skilled/"
+    },
+    {
+      "country": "AU",
+      "jurisdiction": "South Africa",
+      "guide_type": "origin-specific",
+      "name": "South Africa \u2192 Australia Skilled Migration Guide",
+      "url": "https://immigrationstartguide.com/from-south-africa/au-skilled/"
+    },
+    {
+      "country": "AU",
+      "jurisdiction": "Vietnam",
+      "guide_type": "origin-specific",
+      "name": "Vietnam \u2192 Australia Skilled Migration Guide",
+      "url": "https://immigrationstartguide.com/from-vietnam/au-skilled/"
+    },
+    {
+      "country": "CA",
+      "jurisdiction": "Bangladesh",
+      "guide_type": "origin-specific",
+      "name": "Bangladesh \u2192 Canada Express Entry Guide",
+      "url": "https://immigrationstartguide.com/from-bangladesh/ca-express-entry/"
+    },
+    {
+      "country": "CA",
+      "jurisdiction": "Brazil",
+      "guide_type": "origin-specific",
+      "name": "Brazil \u2192 Canada Express Entry Guide",
+      "url": "https://immigrationstartguide.com/from-brazil/ca-express-entry/"
+    },
+    {
+      "country": "CA",
+      "jurisdiction": "China",
+      "guide_type": "origin-specific",
+      "name": "China \u2192 Canada Express Entry Guide",
+      "url": "https://immigrationstartguide.com/from-china/ca-express-entry/"
+    },
+    {
+      "country": "CA",
+      "jurisdiction": "Colombia",
+      "guide_type": "origin-specific",
+      "name": "Colombia \u2192 Canada Express Entry Guide",
+      "url": "https://immigrationstartguide.com/from-colombia/ca-express-entry/"
+    },
+    {
+      "country": "CA",
+      "jurisdiction": "Egypt",
+      "guide_type": "origin-specific",
+      "name": "Egypt \u2192 Canada Express Entry Guide",
+      "url": "https://immigrationstartguide.com/from-egypt/ca-express-entry/"
+    },
+    {
+      "country": "CA",
+      "jurisdiction": "India",
+      "guide_type": "origin-specific",
+      "name": "India \u2192 Canada Express Entry Guide",
+      "url": "https://immigrationstartguide.com/from-india/ca-express-entry/"
+    },
+    {
+      "country": "CA",
+      "jurisdiction": "Indonesia",
+      "guide_type": "origin-specific",
+      "name": "Indonesia \u2192 Canada Express Entry Guide",
+      "url": "https://immigrationstartguide.com/from-indonesia/ca-express-entry/"
+    },
+    {
+      "country": "CA",
+      "jurisdiction": "Iran",
+      "guide_type": "origin-specific",
+      "name": "Iran \u2192 Canada Express Entry Guide",
+      "url": "https://immigrationstartguide.com/from-iran/ca-express-entry/"
+    },
+    {
+      "country": "CA",
+      "jurisdiction": "Kenya",
+      "guide_type": "origin-specific",
+      "name": "Kenya \u2192 Canada Express Entry Guide",
+      "url": "https://immigrationstartguide.com/from-kenya/ca-express-entry/"
+    },
+    {
+      "country": "CA",
+      "jurisdiction": "Mexico",
+      "guide_type": "origin-specific",
+      "name": "Mexico \u2192 Canada Express Entry Guide",
+      "url": "https://immigrationstartguide.com/from-mexico/ca-express-entry/"
+    },
+    {
+      "country": "CA",
+      "jurisdiction": "National",
+      "guide_type": "permanent-residency",
+      "name": "Canada Atlantic Immigration Program Guide",
+      "url": "https://immigrationstartguide.com/ca/atlantic-immigration/"
+    },
+    {
+      "country": "CA",
+      "jurisdiction": "National",
+      "guide_type": "work-visa",
+      "name": "Canada Caregiver Program Guide",
+      "url": "https://immigrationstartguide.com/ca/caregiver-program/"
+    },
+    {
+      "country": "CA",
+      "jurisdiction": "National",
+      "guide_type": "citizenship",
+      "name": "Canada Citizenship Guide",
+      "url": "https://immigrationstartguide.com/ca/citizenship/"
+    },
+    {
+      "country": "CA",
+      "jurisdiction": "National",
+      "guide_type": "permanent-residency",
+      "name": "Canada Express Entry (Canadian Experience Class) Guide",
+      "url": "https://immigrationstartguide.com/ca/express-entry-cec/"
+    },
+    {
+      "country": "CA",
+      "jurisdiction": "National",
+      "guide_type": "permanent-residency",
+      "name": "Canada Express Entry (Federal Skilled Worker) Guide",
+      "url": "https://immigrationstartguide.com/ca/express-entry-fsw/"
+    },
+    {
+      "country": "CA",
+      "jurisdiction": "National",
+      "guide_type": "permanent-residency",
+      "name": "Canada Federal Skilled Trades Guide",
+      "url": "https://immigrationstartguide.com/ca/express-entry-fst/"
+    },
+    {
+      "country": "CA",
+      "jurisdiction": "National",
+      "guide_type": "family",
+      "name": "Canada Parent/Grandparent Sponsorship Guide",
+      "url": "https://immigrationstartguide.com/ca/parent-grandparent-sponsorship/"
+    },
+    {
+      "country": "CA",
+      "jurisdiction": "National",
+      "guide_type": "permanent-residency",
+      "name": "Canada Provincial Nominee Program (Alberta) Guide",
+      "url": "https://immigrationstartguide.com/ca/pnp-alberta/"
+    },
+    {
+      "country": "CA",
+      "jurisdiction": "National",
+      "guide_type": "permanent-residency",
+      "name": "Canada Provincial Nominee Program (British Columbia) Guide",
+      "url": "https://immigrationstartguide.com/ca/pnp-british-columbia/"
+    },
+    {
+      "country": "CA",
+      "jurisdiction": "National",
+      "guide_type": "permanent-residency",
+      "name": "Canada Provincial Nominee Program (Ontario) Guide",
+      "url": "https://immigrationstartguide.com/ca/pnp-ontario/"
+    },
+    {
+      "country": "CA",
+      "jurisdiction": "National",
+      "guide_type": "permanent-residency",
+      "name": "Canada Quebec Immigration (CSQ) Guide",
+      "url": "https://immigrationstartguide.com/ca/quebec-csq/"
+    },
+    {
+      "country": "CA",
+      "jurisdiction": "National",
+      "guide_type": "family",
+      "name": "Canada Spousal Sponsorship Guide",
+      "url": "https://immigrationstartguide.com/ca/spousal-sponsorship/"
+    },
+    {
+      "country": "CA",
+      "jurisdiction": "National",
+      "guide_type": "investment",
+      "name": "Canada Start-Up Visa Guide",
+      "url": "https://immigrationstartguide.com/ca/start-up-visa/"
+    },
+    {
+      "country": "CA",
+      "jurisdiction": "National",
+      "guide_type": "student",
+      "name": "Canada Study Permit + PGWP Guide",
+      "url": "https://immigrationstartguide.com/ca/study-permit-pgwp/"
+    },
+    {
+      "country": "CA",
+      "jurisdiction": "Nigeria",
+      "guide_type": "origin-specific",
+      "name": "Nigeria \u2192 Canada Express Entry Guide",
+      "url": "https://immigrationstartguide.com/from-nigeria/ca-express-entry/"
+    },
+    {
+      "country": "CA",
+      "jurisdiction": "Pakistan",
+      "guide_type": "origin-specific",
+      "name": "Pakistan \u2192 Canada Express Entry Guide",
+      "url": "https://immigrationstartguide.com/from-pakistan/ca-express-entry/"
+    },
+    {
+      "country": "CA",
+      "jurisdiction": "Philippines",
+      "guide_type": "origin-specific",
+      "name": "Philippines \u2192 Canada Caregiver Program Guide",
+      "url": "https://immigrationstartguide.com/from-philippines/ca-caregiver/"
+    },
+    {
+      "country": "CA",
+      "jurisdiction": "Philippines",
+      "guide_type": "origin-specific",
+      "name": "Philippines \u2192 Canada Express Entry Guide",
+      "url": "https://immigrationstartguide.com/from-philippines/ca-express-entry/"
+    },
+    {
+      "country": "CA",
+      "jurisdiction": "South Africa",
+      "guide_type": "origin-specific",
+      "name": "South Africa \u2192 Canada Express Entry Guide",
+      "url": "https://immigrationstartguide.com/from-south-africa/ca-express-entry/"
+    },
+    {
+      "country": "CA",
+      "jurisdiction": "Turkey",
+      "guide_type": "origin-specific",
+      "name": "Turkey \u2192 Canada Express Entry Guide",
+      "url": "https://immigrationstartguide.com/from-turkey/ca-express-entry/"
+    },
+    {
+      "country": "CA",
+      "jurisdiction": "Ukraine",
+      "guide_type": "origin-specific",
+      "name": "Ukraine \u2192 Canada CUAET/PR Pathway Guide",
+      "url": "https://immigrationstartguide.com/from-ukraine/ca-cuaet-pr/"
+    },
+    {
+      "country": "CA",
+      "jurisdiction": "Vietnam",
+      "guide_type": "origin-specific",
+      "name": "Vietnam \u2192 Canada Express Entry Guide",
+      "url": "https://immigrationstartguide.com/from-vietnam/ca-express-entry/"
+    },
+    {
+      "country": "DE",
+      "jurisdiction": "Egypt",
+      "guide_type": "origin-specific",
+      "name": "Egypt \u2192 Germany Blue Card Guide",
+      "url": "https://immigrationstartguide.com/from-egypt/de-blue-card/"
+    },
+    {
+      "country": "DE",
+      "jurisdiction": "India",
+      "guide_type": "origin-specific",
+      "name": "India \u2192 Germany Blue Card Guide",
+      "url": "https://immigrationstartguide.com/from-india/de-blue-card/"
+    },
+    {
+      "country": "DE",
+      "jurisdiction": "Iran",
+      "guide_type": "origin-specific",
+      "name": "Iran \u2192 Germany Skilled Worker Guide",
+      "url": "https://immigrationstartguide.com/from-iran/de-skilled-worker/"
+    },
+    {
+      "country": "DE",
+      "jurisdiction": "National",
+      "guide_type": "citizenship",
+      "name": "Germany Citizenship (Einb\u00fcrgerung) Guide",
+      "url": "https://immigrationstartguide.com/de/citizenship/"
+    },
+    {
+      "country": "DE",
+      "jurisdiction": "National",
+      "guide_type": "work-visa",
+      "name": "Germany EU Blue Card Guide",
+      "url": "https://immigrationstartguide.com/de/blue-card/"
+    },
+    {
+      "country": "DE",
+      "jurisdiction": "National",
+      "guide_type": "family",
+      "name": "Germany Family Reunion Visa Guide",
+      "url": "https://immigrationstartguide.com/de/family-reunion/"
+    },
+    {
+      "country": "DE",
+      "jurisdiction": "National",
+      "guide_type": "work-visa",
+      "name": "Germany Freelancer/Self-Employment Visa Guide",
+      "url": "https://immigrationstartguide.com/de/freelancer-visa/"
+    },
+    {
+      "country": "DE",
+      "jurisdiction": "National",
+      "guide_type": "work-visa",
+      "name": "Germany Job Seeker Visa Guide",
+      "url": "https://immigrationstartguide.com/de/job-seeker/"
+    },
+    {
+      "country": "DE",
+      "jurisdiction": "National",
+      "guide_type": "permanent-residency",
+      "name": "Germany Settlement Permit (Niederlassungserlaubnis) Guide",
+      "url": "https://immigrationstartguide.com/de/settlement-permit/"
+    },
+    {
+      "country": "DE",
+      "jurisdiction": "National",
+      "guide_type": "work-visa",
+      "name": "Germany Skilled Worker Visa Guide",
+      "url": "https://immigrationstartguide.com/de/skilled-worker/"
+    },
+    {
+      "country": "DE",
+      "jurisdiction": "National",
+      "guide_type": "student",
+      "name": "Germany Student Visa + Job Search Guide",
+      "url": "https://immigrationstartguide.com/de/student-job-search/"
+    },
+    {
+      "country": "DE",
+      "jurisdiction": "Turkey",
+      "guide_type": "origin-specific",
+      "name": "Turkey \u2192 Germany Skilled Worker Guide",
+      "url": "https://immigrationstartguide.com/from-turkey/de-skilled-worker/"
+    },
+    {
+      "country": "DE",
+      "jurisdiction": "Ukraine",
+      "guide_type": "origin-specific",
+      "name": "Ukraine \u2192 Germany Skilled Worker Guide",
+      "url": "https://immigrationstartguide.com/from-ukraine/de-skilled-worker/"
+    },
+    {
+      "country": "ES",
+      "jurisdiction": "Colombia",
+      "guide_type": "origin-specific",
+      "name": "Colombia \u2192 Spain Digital Nomad/Work Visa Guide",
+      "url": "https://immigrationstartguide.com/from-colombia/es-work-visa/"
+    },
+    {
+      "country": "ES",
+      "jurisdiction": "Mexico",
+      "guide_type": "origin-specific",
+      "name": "Mexico \u2192 Spain Work Visa Guide",
+      "url": "https://immigrationstartguide.com/from-mexico/es-work-visa/"
+    },
+    {
+      "country": "ES",
+      "jurisdiction": "National",
+      "guide_type": "work-visa",
+      "name": "Spain Digital Nomad Visa Guide",
+      "url": "https://immigrationstartguide.com/es/digital-nomad/"
+    },
+    {
+      "country": "ES",
+      "jurisdiction": "National",
+      "guide_type": "work-visa",
+      "name": "Spain Highly Skilled Professional Visa Guide",
+      "url": "https://immigrationstartguide.com/es/highly-skilled/"
+    },
+    {
+      "country": "ES",
+      "jurisdiction": "National",
+      "guide_type": "residency",
+      "name": "Spain Non-Lucrative Visa Guide",
+      "url": "https://immigrationstartguide.com/es/non-lucrative/"
+    },
+    {
+      "country": "FR",
+      "jurisdiction": "National",
+      "guide_type": "citizenship",
+      "name": "France Citizenship Guide",
+      "url": "https://immigrationstartguide.com/fr/citizenship/"
+    },
+    {
+      "country": "FR",
+      "jurisdiction": "National",
+      "guide_type": "work-visa",
+      "name": "France Employee Visa Guide",
+      "url": "https://immigrationstartguide.com/fr/employee-visa/"
+    },
+    {
+      "country": "FR",
+      "jurisdiction": "National",
+      "guide_type": "work-visa",
+      "name": "France Talent Passport Visa Guide",
+      "url": "https://immigrationstartguide.com/fr/talent-passport/"
+    },
+    {
+      "country": "IE",
+      "jurisdiction": "National",
+      "guide_type": "citizenship",
+      "name": "Ireland Citizenship (Naturalisation) Guide",
+      "url": "https://immigrationstartguide.com/ie/citizenship/"
+    },
+    {
+      "country": "IE",
+      "jurisdiction": "National",
+      "guide_type": "work-visa",
+      "name": "Ireland Critical Skills Employment Permit Guide",
+      "url": "https://immigrationstartguide.com/ie/critical-skills/"
+    },
+    {
+      "country": "IE",
+      "jurisdiction": "National",
+      "guide_type": "work-visa",
+      "name": "Ireland General Employment Permit Guide",
+      "url": "https://immigrationstartguide.com/ie/general-employment/"
+    },
+    {
+      "country": "IE",
+      "jurisdiction": "National",
+      "guide_type": "permanent-residency",
+      "name": "Ireland Stamp 4 (Long-Term Residency) Guide",
+      "url": "https://immigrationstartguide.com/ie/stamp4-residency/"
+    },
+    {
+      "country": "JP",
+      "jurisdiction": "Indonesia",
+      "guide_type": "origin-specific",
+      "name": "Indonesia \u2192 Japan Specified Skilled Worker Guide",
+      "url": "https://immigrationstartguide.com/from-indonesia/jp-specified-skilled/"
+    },
+    {
+      "country": "JP",
+      "jurisdiction": "National",
+      "guide_type": "work-visa",
+      "name": "Japan Highly Skilled Professional Visa Guide",
+      "url": "https://immigrationstartguide.com/jp/highly-skilled-professional/"
+    },
+    {
+      "country": "JP",
+      "jurisdiction": "National",
+      "guide_type": "permanent-residency",
+      "name": "Japan Permanent Residency Guide",
+      "url": "https://immigrationstartguide.com/jp/permanent-residency/"
+    },
+    {
+      "country": "JP",
+      "jurisdiction": "National",
+      "guide_type": "work-visa",
+      "name": "Japan Specified Skilled Worker Visa Guide",
+      "url": "https://immigrationstartguide.com/jp/specified-skilled-worker/"
+    },
+    {
+      "country": "JP",
+      "jurisdiction": "National",
+      "guide_type": "work-visa",
+      "name": "Japan Work Visa (Engineer/Specialist) Guide",
+      "url": "https://immigrationstartguide.com/jp/work-visa-engineer/"
+    },
+    {
+      "country": "JP",
+      "jurisdiction": "Vietnam",
+      "guide_type": "origin-specific",
+      "name": "Vietnam \u2192 Japan Work Visa Guide",
+      "url": "https://immigrationstartguide.com/from-vietnam/jp-work-visa/"
+    },
+    {
+      "country": "KR",
+      "jurisdiction": "National",
+      "guide_type": "investment",
+      "name": "South Korea D-8 Investment Visa Guide",
+      "url": "https://immigrationstartguide.com/kr/d8-investment/"
+    },
+    {
+      "country": "KR",
+      "jurisdiction": "National",
+      "guide_type": "work-visa",
+      "name": "South Korea E-7 Work Visa Guide",
+      "url": "https://immigrationstartguide.com/kr/e7-work-visa/"
+    },
+    {
+      "country": "KR",
+      "jurisdiction": "National",
+      "guide_type": "permanent-residency",
+      "name": "South Korea F-2 Points-Based Residency Guide",
+      "url": "https://immigrationstartguide.com/kr/f2-points-residency/"
+    },
+    {
+      "country": "KR",
+      "jurisdiction": "Vietnam",
+      "guide_type": "origin-specific",
+      "name": "Vietnam \u2192 South Korea E-7 Work Visa Guide",
+      "url": "https://immigrationstartguide.com/from-vietnam/kr-e7-work/"
+    },
+    {
+      "country": "NL",
+      "jurisdiction": "National",
+      "guide_type": "work-visa",
+      "name": "Netherlands DAFT (Self-Employment) Visa Guide",
+      "url": "https://immigrationstartguide.com/nl/daft-self-employment/"
+    },
+    {
+      "country": "NL",
+      "jurisdiction": "National",
+      "guide_type": "work-visa",
+      "name": "Netherlands Highly Skilled Migrant Visa Guide",
+      "url": "https://immigrationstartguide.com/nl/highly-skilled-migrant/"
+    },
+    {
+      "country": "NL",
+      "jurisdiction": "National",
+      "guide_type": "family",
+      "name": "Netherlands Partner/Family Visa Guide",
+      "url": "https://immigrationstartguide.com/nl/partner-family/"
+    },
+    {
+      "country": "NL",
+      "jurisdiction": "Turkey",
+      "guide_type": "origin-specific",
+      "name": "Turkey \u2192 Netherlands Highly Skilled Migrant Guide",
+      "url": "https://immigrationstartguide.com/from-turkey/nl-highly-skilled/"
+    },
+    {
+      "country": "NZ",
+      "jurisdiction": "National",
+      "guide_type": "work-visa",
+      "name": "New Zealand Accredited Employer Work Visa Guide",
+      "url": "https://immigrationstartguide.com/nz/aewv-work-visa/"
+    },
+    {
+      "country": "NZ",
+      "jurisdiction": "National",
+      "guide_type": "citizenship",
+      "name": "New Zealand Citizenship Guide",
+      "url": "https://immigrationstartguide.com/nz/citizenship/"
+    },
+    {
+      "country": "NZ",
+      "jurisdiction": "National",
+      "guide_type": "investment",
+      "name": "New Zealand Investor Visa Guide",
+      "url": "https://immigrationstartguide.com/nz/investor-visa/"
+    },
+    {
+      "country": "NZ",
+      "jurisdiction": "National",
+      "guide_type": "family",
+      "name": "New Zealand Parent Resident Visa Guide",
+      "url": "https://immigrationstartguide.com/nz/parent-resident/"
+    },
+    {
+      "country": "NZ",
+      "jurisdiction": "National",
+      "guide_type": "family",
+      "name": "New Zealand Partner Visa Guide",
+      "url": "https://immigrationstartguide.com/nz/partner-visa/"
+    },
+    {
+      "country": "NZ",
+      "jurisdiction": "National",
+      "guide_type": "permanent-residency",
+      "name": "New Zealand Skilled Migrant Category Guide",
+      "url": "https://immigrationstartguide.com/nz/skilled-migrant/"
+    },
+    {
+      "country": "NZ",
+      "jurisdiction": "National",
+      "guide_type": "student",
+      "name": "New Zealand Student Visa + Post-Study Work Guide",
+      "url": "https://immigrationstartguide.com/nz/student-post-study/"
+    },
+    {
+      "country": "NZ",
+      "jurisdiction": "South Africa",
+      "guide_type": "origin-specific",
+      "name": "South Africa \u2192 New Zealand Skilled Migrant Guide",
+      "url": "https://immigrationstartguide.com/from-south-africa/nz-skilled-migrant/"
+    },
+    {
+      "country": "PT",
+      "jurisdiction": "Brazil",
+      "guide_type": "origin-specific",
+      "name": "Brazil \u2192 Portugal D7/D8 Visa Guide",
+      "url": "https://immigrationstartguide.com/from-brazil/pt-d7-d8/"
+    },
+    {
+      "country": "PT",
+      "jurisdiction": "National",
+      "guide_type": "citizenship",
+      "name": "Portugal Citizenship Guide",
+      "url": "https://immigrationstartguide.com/pt/citizenship/"
+    },
+    {
+      "country": "PT",
+      "jurisdiction": "National",
+      "guide_type": "residency",
+      "name": "Portugal D7 Passive Income Visa Guide",
+      "url": "https://immigrationstartguide.com/pt/d7-passive-income/"
+    },
+    {
+      "country": "PT",
+      "jurisdiction": "National",
+      "guide_type": "work-visa",
+      "name": "Portugal Digital Nomad Visa (D8) Guide",
+      "url": "https://immigrationstartguide.com/pt/digital-nomad-d8/"
+    },
+    {
+      "country": "SE",
+      "jurisdiction": "National",
+      "guide_type": "permanent-residency",
+      "name": "Sweden Permanent Residency Guide",
+      "url": "https://immigrationstartguide.com/se/permanent-residency/"
+    },
+    {
+      "country": "SE",
+      "jurisdiction": "National",
+      "guide_type": "work-visa",
+      "name": "Sweden Work Permit Guide",
+      "url": "https://immigrationstartguide.com/se/work-permit/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "Bangladesh",
+      "guide_type": "origin-specific",
+      "name": "Bangladesh \u2192 UK Skilled Worker Guide",
+      "url": "https://immigrationstartguide.com/from-bangladesh/uk-skilled-worker/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "China",
+      "guide_type": "origin-specific",
+      "name": "China \u2192 UK Global Talent Guide",
+      "url": "https://immigrationstartguide.com/from-china/uk-global-talent/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "India",
+      "guide_type": "origin-specific",
+      "name": "India \u2192 UK Skilled Worker Guide",
+      "url": "https://immigrationstartguide.com/from-india/uk-skilled-worker/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "Kenya",
+      "guide_type": "origin-specific",
+      "name": "Kenya \u2192 UK Skilled Worker Guide",
+      "url": "https://immigrationstartguide.com/from-kenya/uk-skilled-worker/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "National",
+      "guide_type": "permanent-residency",
+      "name": "UK Ancestry Visa Guide",
+      "url": "https://immigrationstartguide.com/uk/ancestry-visa/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "National",
+      "guide_type": "citizenship",
+      "name": "UK British Citizenship (Naturalisation) Guide",
+      "url": "https://immigrationstartguide.com/uk/british-citizenship/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "National",
+      "guide_type": "work-visa",
+      "name": "UK Global Talent Visa Guide",
+      "url": "https://immigrationstartguide.com/uk/global-talent/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "National",
+      "guide_type": "work-visa",
+      "name": "UK Health & Care Worker Visa Guide",
+      "url": "https://immigrationstartguide.com/uk/health-care-worker/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "National",
+      "guide_type": "permanent-residency",
+      "name": "UK Indefinite Leave to Remain (ILR) Guide",
+      "url": "https://immigrationstartguide.com/uk/ilr-settlement/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "National",
+      "guide_type": "investment",
+      "name": "UK Innovator Founder Visa Guide",
+      "url": "https://immigrationstartguide.com/uk/innovator-founder/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "National",
+      "guide_type": "work-visa",
+      "name": "UK Skilled Worker Visa Guide",
+      "url": "https://immigrationstartguide.com/uk/skilled-worker/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "National",
+      "guide_type": "family",
+      "name": "UK Spouse/Partner Visa Guide",
+      "url": "https://immigrationstartguide.com/uk/spouse-partner/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "National",
+      "guide_type": "student",
+      "name": "UK Student Visa + Graduate Route Guide",
+      "url": "https://immigrationstartguide.com/uk/student-graduate-route/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "National",
+      "guide_type": "exchange",
+      "name": "UK Youth Mobility Scheme Guide",
+      "url": "https://immigrationstartguide.com/uk/youth-mobility/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "Nigeria",
+      "guide_type": "origin-specific",
+      "name": "Nigeria \u2192 UK Skilled Worker Guide",
+      "url": "https://immigrationstartguide.com/from-nigeria/uk-skilled-worker/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "Pakistan",
+      "guide_type": "origin-specific",
+      "name": "Pakistan \u2192 UK Skilled Worker Guide",
+      "url": "https://immigrationstartguide.com/from-pakistan/uk-skilled-worker/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "Philippines",
+      "guide_type": "origin-specific",
+      "name": "Philippines \u2192 UK Health & Care Worker Guide",
+      "url": "https://immigrationstartguide.com/from-philippines/uk-health-care/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "South Africa",
+      "guide_type": "origin-specific",
+      "name": "South Africa \u2192 UK Ancestry Visa Guide",
+      "url": "https://immigrationstartguide.com/from-south-africa/uk-ancestry/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "Ukraine",
+      "guide_type": "origin-specific",
+      "name": "Ukraine \u2192 UK Visa Pathway Guide",
+      "url": "https://immigrationstartguide.com/from-ukraine/uk-visa-pathway/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Brazil",
+      "guide_type": "origin-specific",
+      "name": "Brazil \u2192 US EB-2/EB-3 Green Card Guide",
+      "url": "https://immigrationstartguide.com/from-brazil/us-eb2-eb3/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "China",
+      "guide_type": "origin-specific",
+      "name": "China \u2192 US EB-5 Investor Visa Guide",
+      "url": "https://immigrationstartguide.com/from-china/us-eb5/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Colombia",
+      "guide_type": "origin-specific",
+      "name": "Colombia \u2192 US Diversity Visa Lottery Guide",
+      "url": "https://immigrationstartguide.com/from-colombia/us-dv-lottery/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "India",
+      "guide_type": "origin-specific",
+      "name": "India \u2192 US H-1B Visa Guide",
+      "url": "https://immigrationstartguide.com/from-india/us-h1b/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Mexico",
+      "guide_type": "origin-specific",
+      "name": "Mexico \u2192 US TN Visa (USMCA) Guide",
+      "url": "https://immigrationstartguide.com/from-mexico/us-tn-visa/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "National",
+      "guide_type": "lottery",
+      "name": "US Diversity Visa Lottery Guide",
+      "url": "https://immigrationstartguide.com/us/diversity-visa-lottery/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "National",
+      "guide_type": "investment",
+      "name": "US E-2 Treaty Investor Visa Guide",
+      "url": "https://immigrationstartguide.com/us/e2-treaty-investor/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "National",
+      "guide_type": "permanent-residency",
+      "name": "US EB-1 Extraordinary Ability Green Card Guide",
+      "url": "https://immigrationstartguide.com/us/eb1-green-card/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "National",
+      "guide_type": "permanent-residency",
+      "name": "US EB-2 Employment-Based Green Card Guide",
+      "url": "https://immigrationstartguide.com/us/eb2-green-card/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "National",
+      "guide_type": "permanent-residency",
+      "name": "US EB-3 Skilled Worker Green Card Guide",
+      "url": "https://immigrationstartguide.com/us/eb3-green-card/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "National",
+      "guide_type": "investment",
+      "name": "US EB-5 Investor Visa Guide",
+      "url": "https://immigrationstartguide.com/us/eb5-investor-visa/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "National",
+      "guide_type": "student",
+      "name": "US F-1 Student Visa + OPT Pathway Guide",
+      "url": "https://immigrationstartguide.com/us/f1-student-opt/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "National",
+      "guide_type": "family",
+      "name": "US Green Card Through Marriage (CR-1/IR-1) Guide",
+      "url": "https://immigrationstartguide.com/us/marriage-green-card/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "National",
+      "guide_type": "work-visa",
+      "name": "US H-1B Specialty Occupation Visa Guide",
+      "url": "https://immigrationstartguide.com/us/h1b-work-visa/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "National",
+      "guide_type": "dependent",
+      "name": "US H-4 EAD (Dependent Work Authorization) Guide",
+      "url": "https://immigrationstartguide.com/us/h4-ead/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "National",
+      "guide_type": "permanent-residency",
+      "name": "US I-485 Adjustment of Status Guide",
+      "url": "https://immigrationstartguide.com/us/i485-adjustment-of-status/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "National",
+      "guide_type": "exchange",
+      "name": "US J-1 Exchange Visitor Visa Guide",
+      "url": "https://immigrationstartguide.com/us/j1-exchange-visitor/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "National",
+      "guide_type": "family",
+      "name": "US K-1 Fianc\u00e9 Visa Guide",
+      "url": "https://immigrationstartguide.com/us/k1-fiance-visa/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "National",
+      "guide_type": "work-visa",
+      "name": "US L-1 Intracompany Transfer Visa Guide",
+      "url": "https://immigrationstartguide.com/us/l1-intracompany-transfer/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "National",
+      "guide_type": "citizenship",
+      "name": "US Naturalization (N-400) Citizenship Guide",
+      "url": "https://immigrationstartguide.com/us/naturalization-citizenship/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "National",
+      "guide_type": "work-visa",
+      "name": "US O-1 Extraordinary Ability Visa Guide",
+      "url": "https://immigrationstartguide.com/us/o1-extraordinary-ability/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "National",
+      "guide_type": "student",
+      "name": "US STEM OPT Extension Guide",
+      "url": "https://immigrationstartguide.com/us/stem-opt-extension/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "National",
+      "guide_type": "work-visa",
+      "name": "US TN Visa (USMCA) Guide",
+      "url": "https://immigrationstartguide.com/us/tn-visa-usmca/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Nigeria",
+      "guide_type": "origin-specific",
+      "name": "Nigeria \u2192 US Diversity Visa Lottery Guide",
+      "url": "https://immigrationstartguide.com/from-nigeria/us-dv-lottery/"
+    }
+  ]
+}

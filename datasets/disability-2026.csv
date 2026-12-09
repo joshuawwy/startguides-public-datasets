@@ -1,0 +1,133 @@
+country,jurisdiction,guide_type,name,url
+AU,Australia,claim,Carer Allowance in Australia: Claiming for an Adult or a Child You Care For,https://disabilitystartguide.com/au/carer-allowance/
+AU,Australia,claim,"Carer Payment in Australia: Eligibility, the Care Questionnaire and the 100-Hour Rule",https://disabilitystartguide.com/au/carer-payment/
+AU,Australia,challenge,Carer Payment or Carer Allowance Rejected? Reviews and Appeals in Australia,https://disabilitystartguide.com/au/carer-payment-review-appeal/
+AU,Australia,challenge,DSP Rejected? Internal Review and the Administrative Review Tribunal,https://disabilitystartguide.com/au/dsp-review-appeal/
+AU,Australia,claim,"Disability Support Pension in Australia: The Impairment Tables, Evidence and How to Claim",https://disabilitystartguide.com/au/disability-support-pension/
+AU,Australia,claim,"JobSeeker with a Medical Condition in Australia: Certificates, Exemptions and Partial Capacity",https://disabilitystartguide.com/au/jobseeker-partial-capacity/
+CA,Alberta,claim,"AISH in Alberta: Eligibility, the Medical Report and How to Apply",https://disabilitystartguide.com/ca/alberta/aish/
+CA,British Columbia,claim,BC Disability Assistance: Applying for the Persons with Disabilities (PWD) Designation,https://disabilitystartguide.com/ca/british-columbia/pwd-designation/
+CA,Canada,claim,"CPP Disability Benefit: Eligibility, the Application and the Medical Report",https://disabilitystartguide.com/ca/cpp-disability/
+CA,Canada,claim,"The Canada Disability Benefit: Who Qualifies, the DTC Link and How to Apply",https://disabilitystartguide.com/ca/canada-disability-benefit/
+CA,Canada,claim,The Disability Tax Credit Without a Fee: Form T2201 Step by Step,https://disabilitystartguide.com/ca/disability-tax-credit/
+CA,Manitoba,claim,Manitoba Disability Income Support: Supports for Persons with Disabilities and EIA,https://disabilitystartguide.com/ca/manitoba/disability-supports/
+CA,New Brunswick,claim,New Brunswick Disability Assistance: The Extended Benefits Program and Disability Supports,https://disabilitystartguide.com/ca/new-brunswick/disability-income-assistance/
+CA,Nova Scotia,claim,"Nova Scotia Income Assistance with a Disability: Eligibility, Medical Forms and Appeals",https://disabilitystartguide.com/ca/nova-scotia/disability-income-assistance/
+CA,Ontario,claim,"ODSP Application Guide for Ontario: Eligibility, Medical Forms and the Decision",https://disabilitystartguide.com/ca/ontario/odsp-application/
+CA,Ontario,challenge,ODSP Refused in Ontario? Internal Review and the Social Benefits Tribunal,https://disabilitystartguide.com/ca/ontario/odsp-appeal/
+CA,Quebec,claim,Quebec Disability Assistance: The Social Solidarity Program and the Basic Income Program,https://disabilitystartguide.com/ca/quebec/social-solidarity-program/
+CA,Saskatchewan,claim,"SAID in Saskatchewan: Eligibility, the Disability Impact Assessment and How to Apply",https://disabilitystartguide.com/ca/saskatchewan/said/
+IE,Ireland,claim,"Blind Pension in Ireland: Eligibility, the Means Test and How to Apply",https://disabilitystartguide.com/ie/blind-pension/
+IE,Ireland,claim,"Carer's Allowance in Ireland: Eligibility, the Means Test and How to Apply",https://disabilitystartguide.com/ie/carers-allowance/
+IE,Ireland,claim,Carer's Benefit and Carer's Leave in Ireland: A Guide for Working Carers,https://disabilitystartguide.com/ie/carers-benefit/
+IE,Ireland,claim,"Disability Allowance in Ireland: Eligibility, the Means Test and How to Apply",https://disabilitystartguide.com/ie/disability-allowance/
+IE,Ireland,challenge,Domiciliary Care Allowance Refused? Reviews and Appeals in Ireland,https://disabilitystartguide.com/ie/domiciliary-care-allowance-appeal/
+IE,Ireland,claim,Domiciliary Care Allowance in Ireland: A Claim Guide for Parents,https://disabilitystartguide.com/ie/domiciliary-care-allowance/
+IE,Ireland,claim,"Invalidity Pension in Ireland: PRSI Conditions, Medical Evidence and How to Apply",https://disabilitystartguide.com/ie/invalidity-pension/
+IE,Ireland,claim,Partial Capacity Benefit in Ireland: Returning to Work with an Illness or Disability,https://disabilitystartguide.com/ie/partial-capacity-benefit/
+IE,Ireland,challenge,Social Welfare Appeals in Ireland: Challenging Disability and Carer Payment Decisions,https://disabilitystartguide.com/ie/social-welfare-appeal/
+NZ,New Zealand,challenge,Challenging a Work and Income Decision in New Zealand: Reviews and Appeals,https://disabilitystartguide.com/nz/benefit-review-appeal/
+NZ,New Zealand,claim,Child Disability Allowance in New Zealand: A Claim Guide for Parents and Carers,https://disabilitystartguide.com/nz/child-disability-allowance/
+NZ,New Zealand,claim,Disability Allowance in New Zealand: Claiming Help with Ongoing Disability Costs,https://disabilitystartguide.com/nz/disability-allowance/
+NZ,New Zealand,claim,Jobseeker Support with a Health Condition or Disability in New Zealand,https://disabilitystartguide.com/nz/jobseeker-support-health-condition/
+NZ,New Zealand,claim,"Supported Living Payment in New Zealand: Eligibility, Medical Certificates and How to Apply",https://disabilitystartguide.com/nz/supported-living-payment/
+UK,England,extra-help,"Blue Badge Applications in England: Eligibility, Hidden Disabilities and Renewals",https://disabilitystartguide.com/uk/england/blue-badge/
+UK,England,extra-help,Disabled Facilities Grants in England: Home Adaptations from Application to Completion,https://disabilitystartguide.com/uk/england/disabled-facilities-grant/
+UK,England,health-charges,Free NHS Prescriptions and Dental Care on Universal Credit in England: The Earnings Rule,https://disabilitystartguide.com/uk/england/universal-credit-free-prescriptions/
+UK,England,health-charges,"NHS Dental Charges in England: Bands, Disputed Bills and Complaints",https://disabilitystartguide.com/uk/england/nhs-dental-charges/
+UK,England,health-charges,"NHS Dental Penalty Charge Notices in England: Check, Challenge or Pay",https://disabilitystartguide.com/uk/england/dental-penalty-charge-notice/
+UK,England,health-charges,"NHS Hospital Charges for Overseas Visitors in England: Bills, Exemptions and Disputes",https://disabilitystartguide.com/uk/england/nhs-overseas-visitor-charges/
+UK,England,health-charges,NHS Maternity Exemption Certificates in England: Free Prescriptions and Dental Care Around Birth,https://disabilitystartguide.com/uk/england/maternity-exemption-certificate/
+UK,England,health-charges,"NHS Medical Exemption Certificates in England: Qualifying Conditions, FP92A and Renewals",https://disabilitystartguide.com/uk/england/medical-exemption-certificate/
+UK,England,health-charges,"Prescription Penalty Charge Notices in England: Check, Challenge or Pay",https://disabilitystartguide.com/uk/england/prescription-penalty-charge-notice/
+UK,England,health-charges,"Prescription Prepayment Certificates in England: When One Pays Off, Refunds and Renewals",https://disabilitystartguide.com/uk/england/prescription-prepayment-certificate/
+UK,England,health-charges,The HRT Prescription Prepayment Certificate in England: What It Covers and When It Pays Off,https://disabilitystartguide.com/uk/england/hrt-prescription-prepayment-certificate/
+UK,England,health-charges,The NHS Low Income Scheme in England: HC1 Claims and HC2 and HC3 Certificates,https://disabilitystartguide.com/uk/england/nhs-low-income-scheme/
+UK,England and Wales,challenge,"Complaints About PIP Assessments in England and Wales: DWP, Providers and the ICE",https://disabilitystartguide.com/uk/england-wales/pip-complaint/
+UK,England and Wales,challenge,PIP Award Reviews in England and Wales: The AR1 Review Form and Reporting Changes,https://disabilitystartguide.com/uk/england-wales/pip-award-review/
+UK,England and Wales,claim,PIP Claim Guide for England and Wales: From the First Call to the Decision,https://disabilitystartguide.com/uk/england-wales/pip-claim/
+UK,England and Wales,challenge,PIP Mandatory Reconsideration in England and Wales: How to Challenge a Decision,https://disabilitystartguide.com/uk/england-wales/pip-mandatory-reconsideration/
+UK,England and Wales,challenge,PIP Tribunal Appeals in England and Wales: From the SSCS1 Form to the Hearing,https://disabilitystartguide.com/uk/england-wales/pip-tribunal-appeal/
+UK,England and Wales,claim,The PIP Assessment in England and Wales: What Happens and How to Prepare,https://disabilitystartguide.com/uk/england-wales/pip-assessment/
+UK,Northern Ireland,extra-help,Blue Badge Applications in Northern Ireland: Eligibility and the Department for Infrastructure,https://disabilitystartguide.com/uk/northern-ireland/blue-badge/
+UK,Northern Ireland,claim,"PIP Claim Guide for Northern Ireland: Forms, Assessment and Decision",https://disabilitystartguide.com/uk/northern-ireland/pip-claim/
+UK,Northern Ireland,challenge,PIP Reconsiderations and Appeals in Northern Ireland: A Step-by-Step Guide,https://disabilitystartguide.com/uk/northern-ireland/pip-reconsideration-appeal/
+UK,Scotland,challenge,ADP Redeterminations in Scotland: Asking Social Security Scotland to Look Again,https://disabilitystartguide.com/uk/scotland/adp-redetermination/
+UK,Scotland,challenge,Adult Disability Payment Appeals in Scotland: The Social Security Chamber Tribunal,https://disabilitystartguide.com/uk/scotland/adp-appeal/
+UK,Scotland,claim,Adult Disability Payment in Scotland: A Plain-Language Claim Guide,https://disabilitystartguide.com/uk/scotland/adult-disability-payment/
+UK,Scotland,extra-help,Blue Badge Applications in Scotland: Eligibility and How Councils Decide,https://disabilitystartguide.com/uk/scotland/blue-badge/
+UK,Scotland,claim,"Carer Support Payment in Scotland: Eligibility, Earnings and How to Apply",https://disabilitystartguide.com/uk/scotland/carer-support-payment/
+UK,Scotland,challenge,Child Disability Payment Redeterminations and Appeals in Scotland,https://disabilitystartguide.com/uk/scotland/child-disability-payment-challenge/
+UK,Scotland,claim,Child Disability Payment in Scotland: A Claim Guide for Parents and Carers,https://disabilitystartguide.com/uk/scotland/child-disability-payment/
+UK,Scotland,challenge,Pension Age Disability Payment Redeterminations and Appeals in Scotland,https://disabilitystartguide.com/uk/scotland/pension-age-disability-payment-challenge/
+UK,Scotland,claim,Pension Age Disability Payment in Scotland: A Claim Guide for Older People and Families,https://disabilitystartguide.com/uk/scotland/pension-age-disability-payment/
+UK,United Kingdom,extra-help,Access to Work: Applying for Support and Equipment for a Job,https://disabilitystartguide.com/uk/access-to-work/
+UK,United Kingdom,claim,"Attendance Allowance Claim Guide: Eligibility, the AA1 Form and the Decision",https://disabilitystartguide.com/uk/attendance-allowance/
+UK,United Kingdom,challenge,Attendance Allowance Refused? Mandatory Reconsideration and Appeals Explained,https://disabilitystartguide.com/uk/attendance-allowance-reconsideration-appeal/
+UK,United Kingdom,condition,Attendance Allowance and Pension Age Disability Payment for Arthritis: A UK Claim Guide,https://disabilitystartguide.com/uk/attendance-allowance-arthritis/
+UK,United Kingdom,condition,Attendance Allowance and Pension Age Disability Payment for COPD: A UK Claim Guide,https://disabilitystartguide.com/uk/attendance-allowance-copd/
+UK,United Kingdom,condition,Attendance Allowance and Pension Age Disability Payment for Dementia: A UK Claim Guide,https://disabilitystartguide.com/uk/attendance-allowance-dementia/
+UK,United Kingdom,condition,Attendance Allowance and Pension Age Disability Payment for Heart Conditions: A UK Claim Guide,https://disabilitystartguide.com/uk/attendance-allowance-heart-conditions/
+UK,United Kingdom,condition,Attendance Allowance and Pension Age Disability Payment for Parkinson's: A UK Claim Guide,https://disabilitystartguide.com/uk/attendance-allowance-parkinsons/
+UK,United Kingdom,condition,Attendance Allowance and Pension Age Disability Payment for Sight Loss: A UK Claim Guide,https://disabilitystartguide.com/uk/attendance-allowance-sight-loss/
+UK,United Kingdom,claim,"Carer's Allowance Claim Guide: Eligibility, the Earnings Limit and Other Benefits",https://disabilitystartguide.com/uk/carers-allowance/
+UK,United Kingdom,challenge,"Carer's Allowance Overpayments: Checking, Challenging and Repaying",https://disabilitystartguide.com/uk/carers-allowance-overpayment/
+UK,United Kingdom,challenge,Challenging a Child DLA Decision: Mandatory Reconsideration and Tribunal Appeals,https://disabilitystartguide.com/uk/child-dla-reconsideration-appeal/
+UK,United Kingdom,condition,Child DLA and Child Disability Payment for a Child with ADHD: A UK Guide for Parents,https://disabilitystartguide.com/uk/child-dla-adhd/
+UK,United Kingdom,condition,Child DLA and Child Disability Payment for a Child with Cerebral Palsy: A UK Guide for Parents,https://disabilitystartguide.com/uk/child-dla-cerebral-palsy/
+UK,United Kingdom,condition,Child DLA and Child Disability Payment for a Child with Down Syndrome: A UK Guide for Parents,https://disabilitystartguide.com/uk/child-dla-down-syndrome/
+UK,United Kingdom,condition,Child DLA and Child Disability Payment for a Child with Epilepsy: A UK Guide for Parents,https://disabilitystartguide.com/uk/child-dla-epilepsy/
+UK,United Kingdom,condition,Child DLA and Child Disability Payment for a Child with Type 1 Diabetes: A UK Guide for Parents,https://disabilitystartguide.com/uk/child-dla-type-1-diabetes/
+UK,United Kingdom,condition,Child DLA and Child Disability Payment for an Autistic Child: A UK Guide for Parents,https://disabilitystartguide.com/uk/child-dla-autism/
+UK,United Kingdom,claim,Child Disability Living Allowance (DLA): A Claim Guide for Parents and Carers,https://disabilitystartguide.com/uk/child-dla/
+UK,United Kingdom,claim,"Fast-Track Disability Benefits at the End of Life: PIP, ADP, Attendance Allowance and DLA",https://disabilitystartguide.com/uk/special-rules-terminal-illness/
+UK,United Kingdom,health-charges,"Free Prescriptions in Wales, Scotland and Northern Ireland: Cross-Border Patients and Other Charges",https://disabilitystartguide.com/uk/free-prescriptions-wales-scotland-northern-ireland/
+UK,United Kingdom,health-charges,Immigration Health Surcharge Refunds and Reimbursements: A UK Guide,https://disabilitystartguide.com/uk/immigration-health-surcharge-refund/
+UK,United Kingdom,claim,Industrial Injuries Disablement Benefit: A Claim Guide for Work Accidents and Diseases,https://disabilitystartguide.com/uk/industrial-injuries-disablement-benefit/
+UK,United Kingdom,claim,"New Style ESA Claim Guide: National Insurance, Fit Notes and the Assessment",https://disabilitystartguide.com/uk/new-style-esa/
+UK,United Kingdom,condition,PIP and Adult Disability Payment for ADHD: A UK Claim Guide,https://disabilitystartguide.com/uk/pip-adhd/
+UK,United Kingdom,condition,PIP and Adult Disability Payment for Amputation: A UK Claim Guide,https://disabilitystartguide.com/uk/pip-amputation/
+UK,United Kingdom,condition,PIP and Adult Disability Payment for Anxiety: A UK Claim Guide,https://disabilitystartguide.com/uk/pip-anxiety/
+UK,United Kingdom,condition,PIP and Adult Disability Payment for Arthritis: A UK Claim Guide,https://disabilitystartguide.com/uk/pip-arthritis/
+UK,United Kingdom,condition,PIP and Adult Disability Payment for Autism: A UK Claim Guide,https://disabilitystartguide.com/uk/pip-autism/
+UK,United Kingdom,condition,PIP and Adult Disability Payment for Bipolar Disorder: A UK Claim Guide,https://disabilitystartguide.com/uk/pip-bipolar-disorder/
+UK,United Kingdom,condition,PIP and Adult Disability Payment for Brain Injury: A UK Claim Guide,https://disabilitystartguide.com/uk/pip-brain-injury/
+UK,United Kingdom,condition,PIP and Adult Disability Payment for COPD: A UK Claim Guide,https://disabilitystartguide.com/uk/pip-copd/
+UK,United Kingdom,condition,PIP and Adult Disability Payment for Cancer: A UK Claim Guide,https://disabilitystartguide.com/uk/pip-cancer/
+UK,United Kingdom,condition,PIP and Adult Disability Payment for Cerebral Palsy: A UK Claim Guide,https://disabilitystartguide.com/uk/pip-cerebral-palsy/
+UK,United Kingdom,condition,PIP and Adult Disability Payment for Chronic Back Pain: A UK Claim Guide,https://disabilitystartguide.com/uk/pip-chronic-back-pain/
+UK,United Kingdom,condition,PIP and Adult Disability Payment for Crohn's and Colitis: A UK Claim Guide,https://disabilitystartguide.com/uk/pip-crohns-colitis/
+UK,United Kingdom,condition,PIP and Adult Disability Payment for Depression: A UK Claim Guide,https://disabilitystartguide.com/uk/pip-depression/
+UK,United Kingdom,condition,PIP and Adult Disability Payment for Diabetes: A UK Claim Guide,https://disabilitystartguide.com/uk/pip-diabetes/
+UK,United Kingdom,condition,PIP and Adult Disability Payment for EDS and Hypermobility: A UK Claim Guide,https://disabilitystartguide.com/uk/pip-eds-hypermobility/
+UK,United Kingdom,condition,PIP and Adult Disability Payment for Eating Disorders: A UK Claim Guide,https://disabilitystartguide.com/uk/pip-eating-disorders/
+UK,United Kingdom,condition,PIP and Adult Disability Payment for Endometriosis: A UK Claim Guide,https://disabilitystartguide.com/uk/pip-endometriosis/
+UK,United Kingdom,condition,PIP and Adult Disability Payment for Epilepsy: A UK Claim Guide,https://disabilitystartguide.com/uk/pip-epilepsy/
+UK,United Kingdom,condition,PIP and Adult Disability Payment for Fibromyalgia: A UK Claim Guide,https://disabilitystartguide.com/uk/pip-fibromyalgia/
+UK,United Kingdom,condition,PIP and Adult Disability Payment for Functional Neurological Disorder (FND): A UK Claim Guide,https://disabilitystartguide.com/uk/pip-fnd/
+UK,United Kingdom,condition,PIP and Adult Disability Payment for Hearing Loss: A UK Claim Guide,https://disabilitystartguide.com/uk/pip-hearing-loss/
+UK,United Kingdom,condition,PIP and Adult Disability Payment for Heart Failure: A UK Claim Guide,https://disabilitystartguide.com/uk/pip-heart-failure/
+UK,United Kingdom,condition,PIP and Adult Disability Payment for Kidney Disease: A UK Claim Guide,https://disabilitystartguide.com/uk/pip-kidney-disease/
+UK,United Kingdom,condition,PIP and Adult Disability Payment for Learning Disability: A UK Claim Guide,https://disabilitystartguide.com/uk/pip-learning-disability/
+UK,United Kingdom,condition,PIP and Adult Disability Payment for Long COVID: A UK Claim Guide,https://disabilitystartguide.com/uk/pip-long-covid/
+UK,United Kingdom,condition,PIP and Adult Disability Payment for Lupus: A UK Claim Guide,https://disabilitystartguide.com/uk/pip-lupus/
+UK,United Kingdom,condition,PIP and Adult Disability Payment for ME/CFS: A UK Claim Guide,https://disabilitystartguide.com/uk/pip-me-cfs/
+UK,United Kingdom,condition,PIP and Adult Disability Payment for Migraine: A UK Claim Guide,https://disabilitystartguide.com/uk/pip-migraine/
+UK,United Kingdom,condition,PIP and Adult Disability Payment for Motor Neurone Disease (MND): A UK Claim Guide,https://disabilitystartguide.com/uk/pip-mnd/
+UK,United Kingdom,condition,PIP and Adult Disability Payment for Multiple Sclerosis: A UK Claim Guide,https://disabilitystartguide.com/uk/pip-multiple-sclerosis/
+UK,United Kingdom,condition,PIP and Adult Disability Payment for OCD: A UK Claim Guide,https://disabilitystartguide.com/uk/pip-ocd/
+UK,United Kingdom,condition,PIP and Adult Disability Payment for POTS: A UK Claim Guide,https://disabilitystartguide.com/uk/pip-pots/
+UK,United Kingdom,condition,PIP and Adult Disability Payment for PTSD: A UK Claim Guide,https://disabilitystartguide.com/uk/pip-ptsd/
+UK,United Kingdom,condition,PIP and Adult Disability Payment for Parkinson's: A UK Claim Guide,https://disabilitystartguide.com/uk/pip-parkinsons/
+UK,United Kingdom,condition,PIP and Adult Disability Payment for Personality Disorder (EUPD/BPD): A UK Claim Guide,https://disabilitystartguide.com/uk/pip-personality-disorder/
+UK,United Kingdom,condition,PIP and Adult Disability Payment for Schizophrenia: A UK Claim Guide,https://disabilitystartguide.com/uk/pip-schizophrenia/
+UK,United Kingdom,condition,PIP and Adult Disability Payment for Sickle Cell Disease: A UK Claim Guide,https://disabilitystartguide.com/uk/pip-sickle-cell/
+UK,United Kingdom,condition,PIP and Adult Disability Payment for Sight Loss: A UK Claim Guide,https://disabilitystartguide.com/uk/pip-sight-loss/
+UK,United Kingdom,condition,PIP and Adult Disability Payment for Spinal Cord Injury: A UK Claim Guide,https://disabilitystartguide.com/uk/pip-spinal-cord-injury/
+UK,United Kingdom,condition,PIP and Adult Disability Payment for Stroke: A UK Claim Guide,https://disabilitystartguide.com/uk/pip-stroke/
+UK,United Kingdom,claim,Pension Credit for Disabled People and Carers: The Severe Disability and Carer Additions,https://disabilitystartguide.com/uk/pension-credit-disability-carers/
+UK,United Kingdom,extra-help,"The Motability Scheme: Eligibility, Leasing a Car and What Happens if an Award Changes",https://disabilitystartguide.com/uk/motability-scheme/
+UK,United Kingdom,claim,The Universal Credit Health Element (LCWRA): A Work Capability Assessment Guide,https://disabilitystartguide.com/uk/universal-credit-lcwra/
+UK,United Kingdom,challenge,Work Capability Assessment Appeals: Challenging Universal Credit and ESA Decisions,https://disabilitystartguide.com/uk/universal-credit-wca-appeal/
+UK,Wales,extra-help,"Blue Badge Applications in Wales: Eligibility, Assessment and Renewals",https://disabilitystartguide.com/uk/wales/blue-badge/
+US,United States,claim,SSI for Children with Disabilities: A Plain-Language Application Guide for Parents,https://disabilitystartguide.com/us/child-ssi-application/

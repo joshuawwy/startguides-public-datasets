@@ -1,0 +1,711 @@
+{
+  "umbrella": "council-tax",
+  "site_name": "Council Tax Start Guide",
+  "domain": "counciltaxstartguide.com",
+  "canonical_directory": "https://counciltaxstartguide.com/blog/council-tax-reference-directory-2026",
+  "updated": "2026-12-09",
+  "license": "CC-BY-4.0",
+  "record_count": 100,
+  "records": [
+    {
+      "country": "AU",
+      "jurisdiction": "Australian Capital Territory",
+      "guide_type": "rates-concessions",
+      "name": "Rates Rebate and Deferral for Pensioners in the ACT: Step-by-Step Guide",
+      "url": "https://counciltaxstartguide.com/au/australian-capital-territory/rates-rebate-deferral/"
+    },
+    {
+      "country": "AU",
+      "jurisdiction": "New South Wales",
+      "guide_type": "rates-concessions",
+      "name": "Pensioner Council Rates Rebate in New South Wales: Step-by-Step Claim Guide",
+      "url": "https://counciltaxstartguide.com/au/new-south-wales/pensioner-rates-rebate/"
+    },
+    {
+      "country": "AU",
+      "jurisdiction": "Northern Territory",
+      "guide_type": "rates-concessions",
+      "name": "Council Rates Concessions for Pensioners and Carers in the Northern Territory",
+      "url": "https://counciltaxstartguide.com/au/northern-territory/rates-concession/"
+    },
+    {
+      "country": "AU",
+      "jurisdiction": "Queensland",
+      "guide_type": "rates-concessions",
+      "name": "Claiming the Queensland Pensioner Rate Subsidy: Council Rates Concessions Step by Step",
+      "url": "https://counciltaxstartguide.com/au/queensland/pensioner-rate-subsidy/"
+    },
+    {
+      "country": "AU",
+      "jurisdiction": "South Australia",
+      "guide_type": "rates-concessions",
+      "name": "Council Rates Help for Pensioners in South Australia: Concessions and Postponement Guide",
+      "url": "https://counciltaxstartguide.com/au/south-australia/council-rates-help/"
+    },
+    {
+      "country": "AU",
+      "jurisdiction": "Tasmania",
+      "guide_type": "rates-concessions",
+      "name": "Pensioner Rates Remission in Tasmania: Step-by-Step Claim Guide",
+      "url": "https://counciltaxstartguide.com/au/tasmania/pensioner-rates-remission/"
+    },
+    {
+      "country": "AU",
+      "jurisdiction": "Victoria",
+      "guide_type": "rates-concessions",
+      "name": "Pensioner Rates Concession in Victoria: Council Rates and Emergency Services Levy Guide",
+      "url": "https://counciltaxstartguide.com/au/victoria/pensioner-rates-concession/"
+    },
+    {
+      "country": "AU",
+      "jurisdiction": "Western Australia",
+      "guide_type": "rates-concessions",
+      "name": "Seniors and Pensioners Rates Concessions in Western Australia: Rebates and Deferral Guide",
+      "url": "https://counciltaxstartguide.com/au/western-australia/rates-concessions/"
+    },
+    {
+      "country": "CA",
+      "jurisdiction": "Alberta",
+      "guide_type": "rates-concessions",
+      "name": "Applying for the Alberta Seniors Property Tax Deferral: Step-by-Step Guide",
+      "url": "https://counciltaxstartguide.com/ca/alberta/seniors-property-tax-deferral/"
+    },
+    {
+      "country": "CA",
+      "jurisdiction": "British Columbia",
+      "guide_type": "rates-concessions",
+      "name": "BC Property Tax Deferment and Home Owner Grant for Seniors: Step-by-Step Guide",
+      "url": "https://counciltaxstartguide.com/ca/british-columbia/property-tax-deferment/"
+    },
+    {
+      "country": "CA",
+      "jurisdiction": "Manitoba",
+      "guide_type": "rates-concessions",
+      "name": "Manitoba Property Tax Credits and School Tax Relief for Seniors: Step-by-Step Guide",
+      "url": "https://counciltaxstartguide.com/ca/manitoba/seniors-property-tax-credits/"
+    },
+    {
+      "country": "CA",
+      "jurisdiction": "Nova Scotia",
+      "guide_type": "rates-concessions",
+      "name": "Nova Scotia Property Tax Rebate for Seniors and Deferral Options: Step-by-Step Guide",
+      "url": "https://counciltaxstartguide.com/ca/nova-scotia/seniors-property-tax-rebate/"
+    },
+    {
+      "country": "CA",
+      "jurisdiction": "Ontario",
+      "guide_type": "rates-concessions",
+      "name": "Ontario Property Tax Relief for Seniors: Grants, Credits and Municipal Deferrals",
+      "url": "https://counciltaxstartguide.com/ca/ontario/seniors-property-tax-relief/"
+    },
+    {
+      "country": "NZ",
+      "jurisdiction": "New Zealand",
+      "guide_type": "rates-concessions",
+      "name": "Rates Rebates in New Zealand: Eligibility, Applying and Rates Postponement Guide",
+      "url": "https://counciltaxstartguide.com/nz/rates-rebate/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "England",
+      "guide_type": "band-appeals",
+      "name": "Challenging Your Council Tax Band in England: Step-by-Step Guide",
+      "url": "https://counciltaxstartguide.com/uk/england/council-tax-band-challenge/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "England",
+      "guide_type": "band-appeals",
+      "name": "Council Tax Appeals to the Valuation Tribunal in England: Step-by-Step Guide",
+      "url": "https://counciltaxstartguide.com/uk/england/valuation-tribunal-appeal/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "England",
+      "guide_type": "disability-care",
+      "name": "Council Tax Carer Disregard in England: Live-In Carers and Discounts Guide",
+      "url": "https://counciltaxstartguide.com/uk/england/carer-disregard/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "England",
+      "guide_type": "disability-care",
+      "name": "Council Tax Disabled Band Reduction in England: Step-by-Step Claim Guide",
+      "url": "https://counciltaxstartguide.com/uk/england/disabled-band-reduction/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "England",
+      "guide_type": "council-tax-reduction",
+      "name": "Council Tax Reduction for Pensioners in England: Step-by-Step Claim Guide",
+      "url": "https://counciltaxstartguide.com/uk/england/pensioner-council-tax-reduction/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "England",
+      "guide_type": "council-tax-reduction",
+      "name": "Council Tax Reduction in England: How Council Schemes Work and How to Claim",
+      "url": "https://counciltaxstartguide.com/uk/england/council-tax-reduction/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "England",
+      "guide_type": "discounts-exemptions",
+      "name": "Council Tax Single Person Discount in England: Eligibility, Disregards and Claims",
+      "url": "https://counciltaxstartguide.com/uk/england/single-person-discount/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "England",
+      "guide_type": "discounts-exemptions",
+      "name": "Council Tax Student Exemption in England: Certificates, Mixed Households and Claims",
+      "url": "https://counciltaxstartguide.com/uk/england/student-exemption/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "England",
+      "guide_type": "disability-care",
+      "name": "Council Tax When Someone Moves into a Care Home or Hospital in England: Claim Guide",
+      "url": "https://counciltaxstartguide.com/uk/england/care-home-hospital-exemption/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "England",
+      "guide_type": "discounts-exemptions",
+      "name": "Council Tax for Care Leavers in England: Discounts and Exemptions by Council",
+      "url": "https://counciltaxstartguide.com/uk/england/care-leaver-discounts/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "England",
+      "guide_type": "discounts-exemptions",
+      "name": "Council Tax on Annexes in England: Discounts and Exemptions Guide",
+      "url": "https://counciltaxstartguide.com/uk/england/annexe-discounts/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "England",
+      "guide_type": "second-empty-homes",
+      "name": "Empty Home Council Tax Premium in England: Exemptions, Exceptions and Challenges",
+      "url": "https://counciltaxstartguide.com/uk/england/empty-home-premium/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "England",
+      "guide_type": "council-scheme",
+      "name": "How to Claim Council Tax Reduction in Barnet: Step-by-Step Guide",
+      "url": "https://counciltaxstartguide.com/uk/england/barnet-council-tax-reduction/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "England",
+      "guide_type": "council-scheme",
+      "name": "How to Claim Council Tax Reduction in Birmingham: Step-by-Step Guide",
+      "url": "https://counciltaxstartguide.com/uk/england/birmingham-council-tax-reduction/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "England",
+      "guide_type": "council-scheme",
+      "name": "How to Claim Council Tax Reduction in Bolton: Step-by-Step Guide",
+      "url": "https://counciltaxstartguide.com/uk/england/bolton-council-tax-reduction/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "England",
+      "guide_type": "council-scheme",
+      "name": "How to Claim Council Tax Reduction in Bournemouth, Christchurch and Poole: Step-by-Step Guide",
+      "url": "https://counciltaxstartguide.com/uk/england/bcp-council-tax-reduction/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "England",
+      "guide_type": "council-scheme",
+      "name": "How to Claim Council Tax Reduction in Bradford: Step-by-Step Guide",
+      "url": "https://counciltaxstartguide.com/uk/england/bradford-council-tax-reduction/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "England",
+      "guide_type": "council-scheme",
+      "name": "How to Claim Council Tax Reduction in Brent: Step-by-Step Guide",
+      "url": "https://counciltaxstartguide.com/uk/england/brent-council-tax-reduction/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "England",
+      "guide_type": "council-scheme",
+      "name": "How to Claim Council Tax Reduction in Bristol: Step-by-Step Guide",
+      "url": "https://counciltaxstartguide.com/uk/england/bristol-council-tax-reduction/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "England",
+      "guide_type": "council-scheme",
+      "name": "How to Claim Council Tax Reduction in Bromley: Step-by-Step Guide",
+      "url": "https://counciltaxstartguide.com/uk/england/bromley-council-tax-reduction/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "England",
+      "guide_type": "council-scheme",
+      "name": "How to Claim Council Tax Reduction in Buckinghamshire: Step-by-Step Guide",
+      "url": "https://counciltaxstartguide.com/uk/england/buckinghamshire-council-tax-reduction/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "England",
+      "guide_type": "council-scheme",
+      "name": "How to Claim Council Tax Reduction in Central Bedfordshire: Step-by-Step Guide",
+      "url": "https://counciltaxstartguide.com/uk/england/central-bedfordshire-council-tax-reduction/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "England",
+      "guide_type": "council-scheme",
+      "name": "How to Claim Council Tax Reduction in Cheshire East: Step-by-Step Guide",
+      "url": "https://counciltaxstartguide.com/uk/england/cheshire-east-council-tax-reduction/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "England",
+      "guide_type": "council-scheme",
+      "name": "How to Claim Council Tax Reduction in Cheshire West and Chester: Step-by-Step Guide",
+      "url": "https://counciltaxstartguide.com/uk/england/cheshire-west-and-chester-council-tax-reduction/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "England",
+      "guide_type": "council-scheme",
+      "name": "How to Claim Council Tax Reduction in Cornwall: Step-by-Step Guide",
+      "url": "https://counciltaxstartguide.com/uk/england/cornwall-council-tax-reduction/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "England",
+      "guide_type": "council-scheme",
+      "name": "How to Claim Council Tax Reduction in County Durham: Step-by-Step Guide",
+      "url": "https://counciltaxstartguide.com/uk/england/county-durham-council-tax-reduction/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "England",
+      "guide_type": "council-scheme",
+      "name": "How to Claim Council Tax Reduction in Coventry: Step-by-Step Guide",
+      "url": "https://counciltaxstartguide.com/uk/england/coventry-council-tax-reduction/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "England",
+      "guide_type": "council-scheme",
+      "name": "How to Claim Council Tax Reduction in Croydon: Step-by-Step Guide",
+      "url": "https://counciltaxstartguide.com/uk/england/croydon-council-tax-reduction/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "England",
+      "guide_type": "council-scheme",
+      "name": "How to Claim Council Tax Reduction in Doncaster: Step-by-Step Guide",
+      "url": "https://counciltaxstartguide.com/uk/england/doncaster-council-tax-reduction/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "England",
+      "guide_type": "council-scheme",
+      "name": "How to Claim Council Tax Reduction in Dorset: Step-by-Step Guide",
+      "url": "https://counciltaxstartguide.com/uk/england/dorset-council-tax-reduction/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "England",
+      "guide_type": "council-scheme",
+      "name": "How to Claim Council Tax Reduction in Dudley: Step-by-Step Guide",
+      "url": "https://counciltaxstartguide.com/uk/england/dudley-council-tax-reduction/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "England",
+      "guide_type": "council-scheme",
+      "name": "How to Claim Council Tax Reduction in Ealing: Step-by-Step Guide",
+      "url": "https://counciltaxstartguide.com/uk/england/ealing-council-tax-reduction/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "England",
+      "guide_type": "council-scheme",
+      "name": "How to Claim Council Tax Reduction in East Riding of Yorkshire: Step-by-Step Guide",
+      "url": "https://counciltaxstartguide.com/uk/england/east-riding-council-tax-reduction/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "England",
+      "guide_type": "council-scheme",
+      "name": "How to Claim Council Tax Reduction in Enfield: Step-by-Step Guide",
+      "url": "https://counciltaxstartguide.com/uk/england/enfield-council-tax-reduction/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "England",
+      "guide_type": "council-scheme",
+      "name": "How to Claim Council Tax Reduction in Greenwich: Step-by-Step Guide",
+      "url": "https://counciltaxstartguide.com/uk/england/greenwich-council-tax-reduction/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "England",
+      "guide_type": "council-scheme",
+      "name": "How to Claim Council Tax Reduction in Hillingdon: Step-by-Step Guide",
+      "url": "https://counciltaxstartguide.com/uk/england/hillingdon-council-tax-reduction/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "England",
+      "guide_type": "council-scheme",
+      "name": "How to Claim Council Tax Reduction in Hounslow: Step-by-Step Guide",
+      "url": "https://counciltaxstartguide.com/uk/england/hounslow-council-tax-reduction/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "England",
+      "guide_type": "council-scheme",
+      "name": "How to Claim Council Tax Reduction in Kirklees: Step-by-Step Guide",
+      "url": "https://counciltaxstartguide.com/uk/england/kirklees-council-tax-reduction/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "England",
+      "guide_type": "council-scheme",
+      "name": "How to Claim Council Tax Reduction in Lambeth: Step-by-Step Guide",
+      "url": "https://counciltaxstartguide.com/uk/england/lambeth-council-tax-reduction/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "England",
+      "guide_type": "council-scheme",
+      "name": "How to Claim Council Tax Reduction in Leeds: Step-by-Step Guide",
+      "url": "https://counciltaxstartguide.com/uk/england/leeds-council-tax-reduction/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "England",
+      "guide_type": "council-scheme",
+      "name": "How to Claim Council Tax Reduction in Leicester: Step-by-Step Guide",
+      "url": "https://counciltaxstartguide.com/uk/england/leicester-council-tax-reduction/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "England",
+      "guide_type": "council-scheme",
+      "name": "How to Claim Council Tax Reduction in Lewisham: Step-by-Step Guide",
+      "url": "https://counciltaxstartguide.com/uk/england/lewisham-council-tax-reduction/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "England",
+      "guide_type": "council-scheme",
+      "name": "How to Claim Council Tax Reduction in Liverpool: Step-by-Step Guide",
+      "url": "https://counciltaxstartguide.com/uk/england/liverpool-council-tax-reduction/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "England",
+      "guide_type": "council-scheme",
+      "name": "How to Claim Council Tax Reduction in Manchester: Step-by-Step Guide",
+      "url": "https://counciltaxstartguide.com/uk/england/manchester-council-tax-reduction/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "England",
+      "guide_type": "council-scheme",
+      "name": "How to Claim Council Tax Reduction in Milton Keynes: Step-by-Step Guide",
+      "url": "https://counciltaxstartguide.com/uk/england/milton-keynes-council-tax-reduction/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "England",
+      "guide_type": "council-scheme",
+      "name": "How to Claim Council Tax Reduction in Newcastle upon Tyne: Step-by-Step Guide",
+      "url": "https://counciltaxstartguide.com/uk/england/newcastle-council-tax-reduction/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "England",
+      "guide_type": "council-scheme",
+      "name": "How to Claim Council Tax Reduction in Newham: Step-by-Step Guide",
+      "url": "https://counciltaxstartguide.com/uk/england/newham-council-tax-reduction/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "England",
+      "guide_type": "council-scheme",
+      "name": "How to Claim Council Tax Reduction in North Northamptonshire: Step-by-Step Guide",
+      "url": "https://counciltaxstartguide.com/uk/england/north-northamptonshire-council-tax-reduction/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "England",
+      "guide_type": "council-scheme",
+      "name": "How to Claim Council Tax Reduction in North Yorkshire: Step-by-Step Guide",
+      "url": "https://counciltaxstartguide.com/uk/england/north-yorkshire-council-tax-reduction/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "England",
+      "guide_type": "council-scheme",
+      "name": "How to Claim Council Tax Reduction in Northumberland: Step-by-Step Guide",
+      "url": "https://counciltaxstartguide.com/uk/england/northumberland-council-tax-reduction/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "England",
+      "guide_type": "council-scheme",
+      "name": "How to Claim Council Tax Reduction in Nottingham: Step-by-Step Guide",
+      "url": "https://counciltaxstartguide.com/uk/england/nottingham-council-tax-reduction/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "England",
+      "guide_type": "council-scheme",
+      "name": "How to Claim Council Tax Reduction in Plymouth: Step-by-Step Guide",
+      "url": "https://counciltaxstartguide.com/uk/england/plymouth-council-tax-reduction/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "England",
+      "guide_type": "council-scheme",
+      "name": "How to Claim Council Tax Reduction in Redbridge: Step-by-Step Guide",
+      "url": "https://counciltaxstartguide.com/uk/england/redbridge-council-tax-reduction/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "England",
+      "guide_type": "council-scheme",
+      "name": "How to Claim Council Tax Reduction in Salford: Step-by-Step Guide",
+      "url": "https://counciltaxstartguide.com/uk/england/salford-council-tax-reduction/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "England",
+      "guide_type": "council-scheme",
+      "name": "How to Claim Council Tax Reduction in Sandwell: Step-by-Step Guide",
+      "url": "https://counciltaxstartguide.com/uk/england/sandwell-council-tax-reduction/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "England",
+      "guide_type": "council-scheme",
+      "name": "How to Claim Council Tax Reduction in Sefton: Step-by-Step Guide",
+      "url": "https://counciltaxstartguide.com/uk/england/sefton-council-tax-reduction/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "England",
+      "guide_type": "council-scheme",
+      "name": "How to Claim Council Tax Reduction in Sheffield: Step-by-Step Guide",
+      "url": "https://counciltaxstartguide.com/uk/england/sheffield-council-tax-reduction/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "England",
+      "guide_type": "council-scheme",
+      "name": "How to Claim Council Tax Reduction in Shropshire: Step-by-Step Guide",
+      "url": "https://counciltaxstartguide.com/uk/england/shropshire-council-tax-reduction/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "England",
+      "guide_type": "council-scheme",
+      "name": "How to Claim Council Tax Reduction in Somerset: Step-by-Step Guide",
+      "url": "https://counciltaxstartguide.com/uk/england/somerset-council-tax-reduction/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "England",
+      "guide_type": "council-scheme",
+      "name": "How to Claim Council Tax Reduction in South Gloucestershire: Step-by-Step Guide",
+      "url": "https://counciltaxstartguide.com/uk/england/south-gloucestershire-council-tax-reduction/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "England",
+      "guide_type": "council-scheme",
+      "name": "How to Claim Council Tax Reduction in Southwark: Step-by-Step Guide",
+      "url": "https://counciltaxstartguide.com/uk/england/southwark-council-tax-reduction/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "England",
+      "guide_type": "council-scheme",
+      "name": "How to Claim Council Tax Reduction in Stockport: Step-by-Step Guide",
+      "url": "https://counciltaxstartguide.com/uk/england/stockport-council-tax-reduction/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "England",
+      "guide_type": "council-scheme",
+      "name": "How to Claim Council Tax Reduction in Sunderland: Step-by-Step Guide",
+      "url": "https://counciltaxstartguide.com/uk/england/sunderland-council-tax-reduction/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "England",
+      "guide_type": "council-scheme",
+      "name": "How to Claim Council Tax Reduction in Tower Hamlets: Step-by-Step Guide",
+      "url": "https://counciltaxstartguide.com/uk/england/tower-hamlets-council-tax-reduction/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "England",
+      "guide_type": "council-scheme",
+      "name": "How to Claim Council Tax Reduction in Wakefield: Step-by-Step Guide",
+      "url": "https://counciltaxstartguide.com/uk/england/wakefield-council-tax-reduction/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "England",
+      "guide_type": "council-scheme",
+      "name": "How to Claim Council Tax Reduction in Walsall: Step-by-Step Guide",
+      "url": "https://counciltaxstartguide.com/uk/england/walsall-council-tax-reduction/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "England",
+      "guide_type": "council-scheme",
+      "name": "How to Claim Council Tax Reduction in Waltham Forest: Step-by-Step Guide",
+      "url": "https://counciltaxstartguide.com/uk/england/waltham-forest-council-tax-reduction/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "England",
+      "guide_type": "council-scheme",
+      "name": "How to Claim Council Tax Reduction in Wandsworth: Step-by-Step Guide",
+      "url": "https://counciltaxstartguide.com/uk/england/wandsworth-council-tax-reduction/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "England",
+      "guide_type": "council-scheme",
+      "name": "How to Claim Council Tax Reduction in West Northamptonshire: Step-by-Step Guide",
+      "url": "https://counciltaxstartguide.com/uk/england/west-northamptonshire-council-tax-reduction/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "England",
+      "guide_type": "council-scheme",
+      "name": "How to Claim Council Tax Reduction in Wigan: Step-by-Step Guide",
+      "url": "https://counciltaxstartguide.com/uk/england/wigan-council-tax-reduction/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "England",
+      "guide_type": "council-scheme",
+      "name": "How to Claim Council Tax Reduction in Wiltshire: Step-by-Step Guide",
+      "url": "https://counciltaxstartguide.com/uk/england/wiltshire-council-tax-reduction/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "England",
+      "guide_type": "council-scheme",
+      "name": "How to Claim Council Tax Reduction in Wirral: Step-by-Step Guide",
+      "url": "https://counciltaxstartguide.com/uk/england/wirral-council-tax-reduction/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "England",
+      "guide_type": "second-empty-homes",
+      "name": "Second Home Council Tax Premium in England: Exceptions and How to Claim Them",
+      "url": "https://counciltaxstartguide.com/uk/england/second-home-premium/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "England",
+      "guide_type": "disability-care",
+      "name": "Severe Mental Impairment Council Tax Exemption in England: Claiming and Backdating Guide",
+      "url": "https://counciltaxstartguide.com/uk/england/severe-mental-impairment-exemption/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "Northern Ireland",
+      "guide_type": "band-appeals",
+      "name": "Challenging Your Rates Valuation in Northern Ireland: Step-by-Step Guide",
+      "url": "https://counciltaxstartguide.com/uk/northern-ireland/rates-valuation-challenge/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "Northern Ireland",
+      "guide_type": "discounts-exemptions",
+      "name": "Lone Pensioner Allowance and Disabled Persons Allowance for Rates in Northern Ireland",
+      "url": "https://counciltaxstartguide.com/uk/northern-ireland/rates-allowances/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "Northern Ireland",
+      "guide_type": "council-tax-reduction",
+      "name": "Rate Relief and Housing Benefit for Rates in Northern Ireland: Step-by-Step Guide",
+      "url": "https://counciltaxstartguide.com/uk/northern-ireland/rate-relief/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "Scotland",
+      "guide_type": "band-appeals",
+      "name": "Appealing Your Council Tax Band in Scotland: Assessor Proposals and Tribunal Appeals",
+      "url": "https://counciltaxstartguide.com/uk/scotland/council-tax-band-appeal/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "Scotland",
+      "guide_type": "discounts-exemptions",
+      "name": "Council Tax Discounts and Exemptions in Scotland: Single Person, Students and Care Leavers",
+      "url": "https://counciltaxstartguide.com/uk/scotland/council-tax-discounts-exemptions/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "Scotland",
+      "guide_type": "disability-care",
+      "name": "Council Tax Exemptions for Severe Mental Impairment and Disability in Scotland",
+      "url": "https://counciltaxstartguide.com/uk/scotland/severe-mental-impairment-disability/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "Scotland",
+      "guide_type": "council-tax-reduction",
+      "name": "Council Tax Reduction in Scotland: Step-by-Step Claim Guide",
+      "url": "https://counciltaxstartguide.com/uk/scotland/council-tax-reduction/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "Scotland",
+      "guide_type": "second-empty-homes",
+      "name": "Second Homes and Empty Homes Council Tax in Scotland: Charges, Discounts and Exceptions",
+      "url": "https://counciltaxstartguide.com/uk/scotland/second-home-empty-home-charges/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "Wales",
+      "guide_type": "band-appeals",
+      "name": "Challenging Your Council Tax Band in Wales: Proposals and Valuation Tribunal Appeals",
+      "url": "https://counciltaxstartguide.com/uk/wales/council-tax-band-challenge/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "Wales",
+      "guide_type": "discounts-exemptions",
+      "name": "Council Tax Discounts and Exemptions in Wales: Disability, SMI, Carers and Care Leavers",
+      "url": "https://counciltaxstartguide.com/uk/wales/council-tax-discounts-exemptions/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "Wales",
+      "guide_type": "council-tax-reduction",
+      "name": "Council Tax Reduction in Wales: Step-by-Step Claim Guide",
+      "url": "https://counciltaxstartguide.com/uk/wales/council-tax-reduction/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "Wales",
+      "guide_type": "second-empty-homes",
+      "name": "Second Home and Empty Home Council Tax Premiums in Wales: Exceptions Guide",
+      "url": "https://counciltaxstartguide.com/uk/wales/second-home-empty-home-premiums/"
+    }
+  ]
+}

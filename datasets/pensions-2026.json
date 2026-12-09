@@ -5,7 +5,7 @@
   "canonical_directory": "https://pensionstartguide.com/blog/public-pension-systems-reference-directory-2026",
   "updated": "2026-12-09",
   "license": "CC-BY-4.0",
-  "record_count": 61,
+  "record_count": 63,
   "records": [
     {
       "country": "AU",
@@ -41,6 +41,13 @@
       "guide_type": "state-pension-claim",
       "name": "CPP Retirement Pension: Applying, Start Dates From 60 to 70 and the Post-Retirement Benefit",
       "url": "https://pensionstartguide.com/ca/cpp-retirement/"
+    },
+    {
+      "country": "CA",
+      "jurisdiction": "Canada",
+      "guide_type": "public-sector-scheme",
+      "name": "Canada Federal Public Service Pension Guide: Group 1 & Group 2 Retirement, Bridge Benefit and Applying",
+      "url": "https://pensionstartguide.com/ca/federal-pspp-retirement/"
     },
     {
       "country": "CA",
@@ -321,6 +328,13 @@
       "guide_type": "survivor-benefits",
       "name": "The TRS Illinois Survivor Benefits Guide: Claiming After a Member or Retiree Dies",
       "url": "https://pensionstartguide.com/us/illinois/trs-survivor-benefits/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Massachusetts",
+      "guide_type": "retirement-application",
+      "name": "The Massachusetts State Retirement (MSRB) Guide: Groups 1-4, Options A, B & C and Application",
+      "url": "https://pensionstartguide.com/us/massachusetts/msrb-retirement/"
     },
     {
       "country": "US",

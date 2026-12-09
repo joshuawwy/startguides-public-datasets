@@ -1,0 +1,1131 @@
+{
+  "umbrella": "second-chances",
+  "site_name": "Second Chance Start Guide",
+  "domain": "secondchancestartguide.com",
+  "canonical_directory": "https://secondchancestartguide.com/blog/second-chances-reference-directory-2026",
+  "updated": "2026-12-09",
+  "license": "CC-BY-4.0",
+  "record_count": 160,
+  "records": [
+    {
+      "country": "ALL",
+      "jurisdiction": "Universal",
+      "guide_type": "second-chance-toolkit",
+      "name": "Court Debt, Fines & Fees: Payment Plans, Holds & Relief",
+      "url": "https://secondchancestartguide.com/guides/court-debt-and-fines/"
+    },
+    {
+      "country": "ALL",
+      "jurisdiction": "Universal",
+      "guide_type": "second-chance-toolkit",
+      "name": "FBI Identity History Summary Guide: Request, Read and Correct Your FBI Record",
+      "url": "https://secondchancestartguide.com/guides/fbi-identity-history-summary/"
+    },
+    {
+      "country": "ALL",
+      "jurisdiction": "Universal",
+      "guide_type": "second-chance-toolkit",
+      "name": "Get Your Own Criminal Record: Rap Sheets, FBI Checks & Reading Them",
+      "url": "https://secondchancestartguide.com/guides/get-your-own-record/"
+    },
+    {
+      "country": "ALL",
+      "jurisdiction": "Universal",
+      "guide_type": "second-chance-toolkit",
+      "name": "Pardons & Clemency: How the Application Process Works",
+      "url": "https://secondchancestartguide.com/guides/pardons-and-clemency/"
+    },
+    {
+      "country": "ALL",
+      "jurisdiction": "Universal",
+      "guide_type": "second-chance-toolkit",
+      "name": "Renting With a Record: The Housing Guide",
+      "url": "https://secondchancestartguide.com/guides/renting-with-a-record/"
+    },
+    {
+      "country": "ALL",
+      "jurisdiction": "Universal",
+      "guide_type": "second-chance-toolkit",
+      "name": "State Criminal Record Request Guide: Your Own State Rap Sheet, All 50 States and DC",
+      "url": "https://secondchancestartguide.com/guides/state-criminal-record-request/"
+    },
+    {
+      "country": "ALL",
+      "jurisdiction": "Universal",
+      "guide_type": "second-chance-toolkit",
+      "name": "The Job Search With a Record Playbook",
+      "url": "https://secondchancestartguide.com/guides/job-search-with-a-record/"
+    },
+    {
+      "country": "ALL",
+      "jurisdiction": "Universal",
+      "guide_type": "second-chance-toolkit",
+      "name": "What Employers Actually See: The Background Check Guide",
+      "url": "https://secondchancestartguide.com/guides/background-checks-explained/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Alabama",
+      "guide_type": "license-reinstatement",
+      "name": "Alabama Driver's License Reinstatement Guide",
+      "url": "https://secondchancestartguide.com/us/alabama/license-reinstatement/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Alabama",
+      "guide_type": "expungement",
+      "name": "Alabama Expungement & Record Sealing Guide",
+      "url": "https://secondchancestartguide.com/us/alabama/expungement/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Alabama",
+      "guide_type": "dui-first-offense",
+      "name": "Alabama First-Offense DUI Guide: Court, License & Costs",
+      "url": "https://secondchancestartguide.com/us/alabama/dui-first-offense/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Alaska",
+      "guide_type": "license-reinstatement",
+      "name": "Alaska Driver's License Reinstatement Guide",
+      "url": "https://secondchancestartguide.com/us/alaska/license-reinstatement/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Alaska",
+      "guide_type": "expungement",
+      "name": "Alaska Expungement & Record Sealing Guide",
+      "url": "https://secondchancestartguide.com/us/alaska/expungement/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Alaska",
+      "guide_type": "dui-first-offense",
+      "name": "Alaska First-Offense DUI Guide: Court, License & Costs",
+      "url": "https://secondchancestartguide.com/us/alaska/dui-first-offense/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Arizona",
+      "guide_type": "license-reinstatement",
+      "name": "Arizona Driver's License Reinstatement Guide",
+      "url": "https://secondchancestartguide.com/us/arizona/license-reinstatement/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Arizona",
+      "guide_type": "expungement",
+      "name": "Arizona Expungement & Record Sealing Guide",
+      "url": "https://secondchancestartguide.com/us/arizona/expungement/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Arizona",
+      "guide_type": "dui-first-offense",
+      "name": "Arizona First-Offense DUI Guide: Court, License & Costs",
+      "url": "https://secondchancestartguide.com/us/arizona/dui-first-offense/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Arkansas",
+      "guide_type": "license-reinstatement",
+      "name": "Arkansas Driver's License Reinstatement Guide",
+      "url": "https://secondchancestartguide.com/us/arkansas/license-reinstatement/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Arkansas",
+      "guide_type": "expungement",
+      "name": "Arkansas Expungement & Record Sealing Guide",
+      "url": "https://secondchancestartguide.com/us/arkansas/expungement/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Arkansas",
+      "guide_type": "dui-first-offense",
+      "name": "Arkansas First-Offense DUI Guide: Court, License & Costs",
+      "url": "https://secondchancestartguide.com/us/arkansas/dui-first-offense/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "California",
+      "guide_type": "license-reinstatement",
+      "name": "California Driver's License Reinstatement Guide",
+      "url": "https://secondchancestartguide.com/us/california/license-reinstatement/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "California",
+      "guide_type": "expungement",
+      "name": "California Expungement & Record Sealing Guide",
+      "url": "https://secondchancestartguide.com/us/california/expungement/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "California",
+      "guide_type": "dui-first-offense",
+      "name": "California First-Offense DUI Guide: Court, License & Costs",
+      "url": "https://secondchancestartguide.com/us/california/dui-first-offense/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Colorado",
+      "guide_type": "license-reinstatement",
+      "name": "Colorado Driver's License Reinstatement Guide",
+      "url": "https://secondchancestartguide.com/us/colorado/license-reinstatement/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Colorado",
+      "guide_type": "expungement",
+      "name": "Colorado Expungement & Record Sealing Guide",
+      "url": "https://secondchancestartguide.com/us/colorado/expungement/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Colorado",
+      "guide_type": "dui-first-offense",
+      "name": "Colorado First-Offense DUI Guide: Court, License & Costs",
+      "url": "https://secondchancestartguide.com/us/colorado/dui-first-offense/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Connecticut",
+      "guide_type": "license-reinstatement",
+      "name": "Connecticut Driver's License Reinstatement Guide",
+      "url": "https://secondchancestartguide.com/us/connecticut/license-reinstatement/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Connecticut",
+      "guide_type": "expungement",
+      "name": "Connecticut Expungement & Record Sealing Guide",
+      "url": "https://secondchancestartguide.com/us/connecticut/expungement/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Connecticut",
+      "guide_type": "dui-first-offense",
+      "name": "Connecticut First-Offense DUI Guide: Court, License & Costs",
+      "url": "https://secondchancestartguide.com/us/connecticut/dui-first-offense/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Delaware",
+      "guide_type": "license-reinstatement",
+      "name": "Delaware Driver's License Reinstatement Guide",
+      "url": "https://secondchancestartguide.com/us/delaware/license-reinstatement/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Delaware",
+      "guide_type": "expungement",
+      "name": "Delaware Expungement & Record Sealing Guide",
+      "url": "https://secondchancestartguide.com/us/delaware/expungement/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Delaware",
+      "guide_type": "dui-first-offense",
+      "name": "Delaware First-Offense DUI Guide: Court, License & Costs",
+      "url": "https://secondchancestartguide.com/us/delaware/dui-first-offense/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "District of Columbia",
+      "guide_type": "license-reinstatement",
+      "name": "District of Columbia Driver's License Reinstatement Guide",
+      "url": "https://secondchancestartguide.com/us/district-of-columbia/license-reinstatement/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "District of Columbia",
+      "guide_type": "expungement",
+      "name": "District of Columbia Expungement & Record Sealing Guide",
+      "url": "https://secondchancestartguide.com/us/district-of-columbia/expungement/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "District of Columbia",
+      "guide_type": "dui-first-offense",
+      "name": "District of Columbia First-Offense DUI Guide: Court, License & Costs",
+      "url": "https://secondchancestartguide.com/us/district-of-columbia/dui-first-offense/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Florida",
+      "guide_type": "license-reinstatement",
+      "name": "Florida Driver's License Reinstatement Guide",
+      "url": "https://secondchancestartguide.com/us/florida/license-reinstatement/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Florida",
+      "guide_type": "expungement",
+      "name": "Florida Expungement & Record Sealing Guide",
+      "url": "https://secondchancestartguide.com/us/florida/expungement/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Florida",
+      "guide_type": "dui-first-offense",
+      "name": "Florida First-Offense DUI Guide: Court, License & Costs",
+      "url": "https://secondchancestartguide.com/us/florida/dui-first-offense/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Georgia",
+      "guide_type": "license-reinstatement",
+      "name": "Georgia Driver's License Reinstatement Guide",
+      "url": "https://secondchancestartguide.com/us/georgia/license-reinstatement/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Georgia",
+      "guide_type": "expungement",
+      "name": "Georgia Expungement & Record Sealing Guide",
+      "url": "https://secondchancestartguide.com/us/georgia/expungement/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Georgia",
+      "guide_type": "dui-first-offense",
+      "name": "Georgia First-Offense DUI Guide: Court, License & Costs",
+      "url": "https://secondchancestartguide.com/us/georgia/dui-first-offense/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Hawaii",
+      "guide_type": "license-reinstatement",
+      "name": "Hawaii Driver's License Reinstatement Guide",
+      "url": "https://secondchancestartguide.com/us/hawaii/license-reinstatement/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Hawaii",
+      "guide_type": "expungement",
+      "name": "Hawaii Expungement & Record Sealing Guide",
+      "url": "https://secondchancestartguide.com/us/hawaii/expungement/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Hawaii",
+      "guide_type": "dui-first-offense",
+      "name": "Hawaii First-Offense DUI Guide: Court, License & Costs",
+      "url": "https://secondchancestartguide.com/us/hawaii/dui-first-offense/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Idaho",
+      "guide_type": "license-reinstatement",
+      "name": "Idaho Driver's License Reinstatement Guide",
+      "url": "https://secondchancestartguide.com/us/idaho/license-reinstatement/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Idaho",
+      "guide_type": "expungement",
+      "name": "Idaho Expungement & Record Sealing Guide",
+      "url": "https://secondchancestartguide.com/us/idaho/expungement/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Idaho",
+      "guide_type": "dui-first-offense",
+      "name": "Idaho First-Offense DUI Guide: Court, License & Costs",
+      "url": "https://secondchancestartguide.com/us/idaho/dui-first-offense/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Illinois",
+      "guide_type": "license-reinstatement",
+      "name": "Illinois Driver's License Reinstatement Guide",
+      "url": "https://secondchancestartguide.com/us/illinois/license-reinstatement/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Illinois",
+      "guide_type": "expungement",
+      "name": "Illinois Expungement & Record Sealing Guide",
+      "url": "https://secondchancestartguide.com/us/illinois/expungement/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Illinois",
+      "guide_type": "dui-first-offense",
+      "name": "Illinois First-Offense DUI Guide: Court, License & Costs",
+      "url": "https://secondchancestartguide.com/us/illinois/dui-first-offense/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Indiana",
+      "guide_type": "license-reinstatement",
+      "name": "Indiana Driver's License Reinstatement Guide",
+      "url": "https://secondchancestartguide.com/us/indiana/license-reinstatement/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Indiana",
+      "guide_type": "expungement",
+      "name": "Indiana Expungement & Record Sealing Guide",
+      "url": "https://secondchancestartguide.com/us/indiana/expungement/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Indiana",
+      "guide_type": "dui-first-offense",
+      "name": "Indiana First-Offense DUI Guide: Court, License & Costs",
+      "url": "https://secondchancestartguide.com/us/indiana/dui-first-offense/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Iowa",
+      "guide_type": "license-reinstatement",
+      "name": "Iowa Driver's License Reinstatement Guide",
+      "url": "https://secondchancestartguide.com/us/iowa/license-reinstatement/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Iowa",
+      "guide_type": "expungement",
+      "name": "Iowa Expungement & Record Sealing Guide",
+      "url": "https://secondchancestartguide.com/us/iowa/expungement/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Iowa",
+      "guide_type": "dui-first-offense",
+      "name": "Iowa First-Offense DUI Guide: Court, License & Costs",
+      "url": "https://secondchancestartguide.com/us/iowa/dui-first-offense/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Kansas",
+      "guide_type": "license-reinstatement",
+      "name": "Kansas Driver's License Reinstatement Guide",
+      "url": "https://secondchancestartguide.com/us/kansas/license-reinstatement/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Kansas",
+      "guide_type": "expungement",
+      "name": "Kansas Expungement & Record Sealing Guide",
+      "url": "https://secondchancestartguide.com/us/kansas/expungement/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Kansas",
+      "guide_type": "dui-first-offense",
+      "name": "Kansas First-Offense DUI Guide: Court, License & Costs",
+      "url": "https://secondchancestartguide.com/us/kansas/dui-first-offense/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Kentucky",
+      "guide_type": "license-reinstatement",
+      "name": "Kentucky Driver's License Reinstatement Guide",
+      "url": "https://secondchancestartguide.com/us/kentucky/license-reinstatement/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Kentucky",
+      "guide_type": "expungement",
+      "name": "Kentucky Expungement & Record Sealing Guide",
+      "url": "https://secondchancestartguide.com/us/kentucky/expungement/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Kentucky",
+      "guide_type": "dui-first-offense",
+      "name": "Kentucky First-Offense DUI Guide: Court, License & Costs",
+      "url": "https://secondchancestartguide.com/us/kentucky/dui-first-offense/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Louisiana",
+      "guide_type": "license-reinstatement",
+      "name": "Louisiana Driver's License Reinstatement Guide",
+      "url": "https://secondchancestartguide.com/us/louisiana/license-reinstatement/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Louisiana",
+      "guide_type": "expungement",
+      "name": "Louisiana Expungement & Record Sealing Guide",
+      "url": "https://secondchancestartguide.com/us/louisiana/expungement/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Maine",
+      "guide_type": "license-reinstatement",
+      "name": "Maine Driver's License Reinstatement Guide",
+      "url": "https://secondchancestartguide.com/us/maine/license-reinstatement/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Maine",
+      "guide_type": "expungement",
+      "name": "Maine Expungement & Record Sealing Guide",
+      "url": "https://secondchancestartguide.com/us/maine/expungement/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Maine",
+      "guide_type": "dui-first-offense",
+      "name": "Maine First-Offense DUI Guide: Court, License & Costs",
+      "url": "https://secondchancestartguide.com/us/maine/dui-first-offense/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Maryland",
+      "guide_type": "license-reinstatement",
+      "name": "Maryland Driver's License Reinstatement Guide",
+      "url": "https://secondchancestartguide.com/us/maryland/license-reinstatement/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Maryland",
+      "guide_type": "expungement",
+      "name": "Maryland Expungement & Record Sealing Guide",
+      "url": "https://secondchancestartguide.com/us/maryland/expungement/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Maryland",
+      "guide_type": "dui-first-offense",
+      "name": "Maryland First-Offense DUI Guide: Court, License & Costs",
+      "url": "https://secondchancestartguide.com/us/maryland/dui-first-offense/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Massachusetts",
+      "guide_type": "license-reinstatement",
+      "name": "Massachusetts Driver's License Reinstatement Guide",
+      "url": "https://secondchancestartguide.com/us/massachusetts/license-reinstatement/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Massachusetts",
+      "guide_type": "expungement",
+      "name": "Massachusetts Expungement & Record Sealing Guide",
+      "url": "https://secondchancestartguide.com/us/massachusetts/expungement/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Massachusetts",
+      "guide_type": "dui-first-offense",
+      "name": "Massachusetts First-Offense DUI Guide: Court, License & Costs",
+      "url": "https://secondchancestartguide.com/us/massachusetts/dui-first-offense/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Michigan",
+      "guide_type": "license-reinstatement",
+      "name": "Michigan Driver's License Reinstatement Guide",
+      "url": "https://secondchancestartguide.com/us/michigan/license-reinstatement/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Michigan",
+      "guide_type": "expungement",
+      "name": "Michigan Expungement & Record Sealing Guide",
+      "url": "https://secondchancestartguide.com/us/michigan/expungement/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Michigan",
+      "guide_type": "dui-first-offense",
+      "name": "Michigan First-Offense DUI Guide: Court, License & Costs",
+      "url": "https://secondchancestartguide.com/us/michigan/dui-first-offense/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Minnesota",
+      "guide_type": "license-reinstatement",
+      "name": "Minnesota Driver's License Reinstatement Guide",
+      "url": "https://secondchancestartguide.com/us/minnesota/license-reinstatement/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Minnesota",
+      "guide_type": "expungement",
+      "name": "Minnesota Expungement & Record Sealing Guide",
+      "url": "https://secondchancestartguide.com/us/minnesota/expungement/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Minnesota",
+      "guide_type": "dui-first-offense",
+      "name": "Minnesota First-Offense DUI Guide: Court, License & Costs",
+      "url": "https://secondchancestartguide.com/us/minnesota/dui-first-offense/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Mississippi",
+      "guide_type": "license-reinstatement",
+      "name": "Mississippi Driver's License Reinstatement Guide",
+      "url": "https://secondchancestartguide.com/us/mississippi/license-reinstatement/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Mississippi",
+      "guide_type": "expungement",
+      "name": "Mississippi Expungement & Record Sealing Guide",
+      "url": "https://secondchancestartguide.com/us/mississippi/expungement/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Mississippi",
+      "guide_type": "dui-first-offense",
+      "name": "Mississippi First-Offense DUI Guide: Court, License & Costs",
+      "url": "https://secondchancestartguide.com/us/mississippi/dui-first-offense/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Missouri",
+      "guide_type": "license-reinstatement",
+      "name": "Missouri Driver's License Reinstatement Guide",
+      "url": "https://secondchancestartguide.com/us/missouri/license-reinstatement/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Missouri",
+      "guide_type": "expungement",
+      "name": "Missouri Expungement & Record Sealing Guide",
+      "url": "https://secondchancestartguide.com/us/missouri/expungement/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Missouri",
+      "guide_type": "dui-first-offense",
+      "name": "Missouri First-Offense DUI Guide: Court, License & Costs",
+      "url": "https://secondchancestartguide.com/us/missouri/dui-first-offense/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Montana",
+      "guide_type": "license-reinstatement",
+      "name": "Montana Driver's License Reinstatement Guide",
+      "url": "https://secondchancestartguide.com/us/montana/license-reinstatement/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Montana",
+      "guide_type": "expungement",
+      "name": "Montana Expungement & Record Sealing Guide",
+      "url": "https://secondchancestartguide.com/us/montana/expungement/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Montana",
+      "guide_type": "dui-first-offense",
+      "name": "Montana First-Offense DUI Guide: Court, License & Costs",
+      "url": "https://secondchancestartguide.com/us/montana/dui-first-offense/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Nebraska",
+      "guide_type": "license-reinstatement",
+      "name": "Nebraska Driver's License Reinstatement Guide",
+      "url": "https://secondchancestartguide.com/us/nebraska/license-reinstatement/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Nebraska",
+      "guide_type": "expungement",
+      "name": "Nebraska Expungement & Record Sealing Guide",
+      "url": "https://secondchancestartguide.com/us/nebraska/expungement/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Nebraska",
+      "guide_type": "dui-first-offense",
+      "name": "Nebraska First-Offense DUI Guide: Court, License & Costs",
+      "url": "https://secondchancestartguide.com/us/nebraska/dui-first-offense/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Nevada",
+      "guide_type": "license-reinstatement",
+      "name": "Nevada Driver's License Reinstatement Guide",
+      "url": "https://secondchancestartguide.com/us/nevada/license-reinstatement/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Nevada",
+      "guide_type": "expungement",
+      "name": "Nevada Expungement & Record Sealing Guide",
+      "url": "https://secondchancestartguide.com/us/nevada/expungement/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Nevada",
+      "guide_type": "dui-first-offense",
+      "name": "Nevada First-Offense DUI Guide: Court, License & Costs",
+      "url": "https://secondchancestartguide.com/us/nevada/dui-first-offense/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "New Hampshire",
+      "guide_type": "license-reinstatement",
+      "name": "New Hampshire Driver's License Reinstatement Guide",
+      "url": "https://secondchancestartguide.com/us/new-hampshire/license-reinstatement/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "New Hampshire",
+      "guide_type": "expungement",
+      "name": "New Hampshire Expungement & Record Sealing Guide",
+      "url": "https://secondchancestartguide.com/us/new-hampshire/expungement/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "New Hampshire",
+      "guide_type": "dui-first-offense",
+      "name": "New Hampshire First-Offense DUI Guide: Court, License & Costs",
+      "url": "https://secondchancestartguide.com/us/new-hampshire/dui-first-offense/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "New Jersey",
+      "guide_type": "license-reinstatement",
+      "name": "New Jersey Driver's License Reinstatement Guide",
+      "url": "https://secondchancestartguide.com/us/new-jersey/license-reinstatement/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "New Jersey",
+      "guide_type": "expungement",
+      "name": "New Jersey Expungement & Record Sealing Guide",
+      "url": "https://secondchancestartguide.com/us/new-jersey/expungement/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "New Jersey",
+      "guide_type": "dui-first-offense",
+      "name": "New Jersey First-Offense DUI Guide: Court, License & Costs",
+      "url": "https://secondchancestartguide.com/us/new-jersey/dui-first-offense/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "New Mexico",
+      "guide_type": "license-reinstatement",
+      "name": "New Mexico Driver's License Reinstatement Guide",
+      "url": "https://secondchancestartguide.com/us/new-mexico/license-reinstatement/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "New Mexico",
+      "guide_type": "expungement",
+      "name": "New Mexico Expungement & Record Sealing Guide",
+      "url": "https://secondchancestartguide.com/us/new-mexico/expungement/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "New Mexico",
+      "guide_type": "dui-first-offense",
+      "name": "New Mexico First-Offense DUI Guide: Court, License & Costs",
+      "url": "https://secondchancestartguide.com/us/new-mexico/dui-first-offense/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "New York",
+      "guide_type": "license-reinstatement",
+      "name": "New York Driver's License Reinstatement Guide",
+      "url": "https://secondchancestartguide.com/us/new-york/license-reinstatement/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "New York",
+      "guide_type": "expungement",
+      "name": "New York Expungement & Record Sealing Guide",
+      "url": "https://secondchancestartguide.com/us/new-york/expungement/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "New York",
+      "guide_type": "dui-first-offense",
+      "name": "New York First-Offense DUI Guide: Court, License & Costs",
+      "url": "https://secondchancestartguide.com/us/new-york/dui-first-offense/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "North Carolina",
+      "guide_type": "license-reinstatement",
+      "name": "North Carolina Driver's License Reinstatement Guide",
+      "url": "https://secondchancestartguide.com/us/north-carolina/license-reinstatement/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "North Carolina",
+      "guide_type": "expungement",
+      "name": "North Carolina Expungement & Record Sealing Guide",
+      "url": "https://secondchancestartguide.com/us/north-carolina/expungement/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "North Carolina",
+      "guide_type": "dui-first-offense",
+      "name": "North Carolina First-Offense DUI Guide: Court, License & Costs",
+      "url": "https://secondchancestartguide.com/us/north-carolina/dui-first-offense/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "North Dakota",
+      "guide_type": "license-reinstatement",
+      "name": "North Dakota Driver's License Reinstatement Guide",
+      "url": "https://secondchancestartguide.com/us/north-dakota/license-reinstatement/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "North Dakota",
+      "guide_type": "expungement",
+      "name": "North Dakota Expungement & Record Sealing Guide",
+      "url": "https://secondchancestartguide.com/us/north-dakota/expungement/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "North Dakota",
+      "guide_type": "dui-first-offense",
+      "name": "North Dakota First-Offense DUI Guide: Court, License & Costs",
+      "url": "https://secondchancestartguide.com/us/north-dakota/dui-first-offense/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Ohio",
+      "guide_type": "license-reinstatement",
+      "name": "Ohio Driver's License Reinstatement Guide",
+      "url": "https://secondchancestartguide.com/us/ohio/license-reinstatement/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Ohio",
+      "guide_type": "expungement",
+      "name": "Ohio Expungement & Record Sealing Guide",
+      "url": "https://secondchancestartguide.com/us/ohio/expungement/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Ohio",
+      "guide_type": "dui-first-offense",
+      "name": "Ohio First-Offense DUI Guide: Court, License & Costs",
+      "url": "https://secondchancestartguide.com/us/ohio/dui-first-offense/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Oklahoma",
+      "guide_type": "license-reinstatement",
+      "name": "Oklahoma Driver's License Reinstatement Guide",
+      "url": "https://secondchancestartguide.com/us/oklahoma/license-reinstatement/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Oklahoma",
+      "guide_type": "expungement",
+      "name": "Oklahoma Expungement & Record Sealing Guide",
+      "url": "https://secondchancestartguide.com/us/oklahoma/expungement/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Oklahoma",
+      "guide_type": "dui-first-offense",
+      "name": "Oklahoma First-Offense DUI Guide: Court, License & Costs",
+      "url": "https://secondchancestartguide.com/us/oklahoma/dui-first-offense/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Oregon",
+      "guide_type": "license-reinstatement",
+      "name": "Oregon Driver's License Reinstatement Guide",
+      "url": "https://secondchancestartguide.com/us/oregon/license-reinstatement/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Oregon",
+      "guide_type": "expungement",
+      "name": "Oregon Expungement & Record Sealing Guide",
+      "url": "https://secondchancestartguide.com/us/oregon/expungement/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Oregon",
+      "guide_type": "dui-first-offense",
+      "name": "Oregon First-Offense DUI Guide: Court, License & Costs",
+      "url": "https://secondchancestartguide.com/us/oregon/dui-first-offense/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Pennsylvania",
+      "guide_type": "license-reinstatement",
+      "name": "Pennsylvania Driver's License Reinstatement Guide",
+      "url": "https://secondchancestartguide.com/us/pennsylvania/license-reinstatement/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Pennsylvania",
+      "guide_type": "expungement",
+      "name": "Pennsylvania Expungement & Record Sealing Guide",
+      "url": "https://secondchancestartguide.com/us/pennsylvania/expungement/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Pennsylvania",
+      "guide_type": "dui-first-offense",
+      "name": "Pennsylvania First-Offense DUI Guide: Court, License & Costs",
+      "url": "https://secondchancestartguide.com/us/pennsylvania/dui-first-offense/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Rhode Island",
+      "guide_type": "license-reinstatement",
+      "name": "Rhode Island Driver's License Reinstatement Guide",
+      "url": "https://secondchancestartguide.com/us/rhode-island/license-reinstatement/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Rhode Island",
+      "guide_type": "expungement",
+      "name": "Rhode Island Expungement & Record Sealing Guide",
+      "url": "https://secondchancestartguide.com/us/rhode-island/expungement/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Rhode Island",
+      "guide_type": "dui-first-offense",
+      "name": "Rhode Island First-Offense DUI Guide: Court, License & Costs",
+      "url": "https://secondchancestartguide.com/us/rhode-island/dui-first-offense/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "South Carolina",
+      "guide_type": "license-reinstatement",
+      "name": "South Carolina Driver's License Reinstatement Guide",
+      "url": "https://secondchancestartguide.com/us/south-carolina/license-reinstatement/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "South Carolina",
+      "guide_type": "expungement",
+      "name": "South Carolina Expungement & Record Sealing Guide",
+      "url": "https://secondchancestartguide.com/us/south-carolina/expungement/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "South Carolina",
+      "guide_type": "dui-first-offense",
+      "name": "South Carolina First-Offense DUI Guide: Court, License & Costs",
+      "url": "https://secondchancestartguide.com/us/south-carolina/dui-first-offense/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "South Dakota",
+      "guide_type": "license-reinstatement",
+      "name": "South Dakota Driver's License Reinstatement Guide",
+      "url": "https://secondchancestartguide.com/us/south-dakota/license-reinstatement/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "South Dakota",
+      "guide_type": "expungement",
+      "name": "South Dakota Expungement & Record Sealing Guide",
+      "url": "https://secondchancestartguide.com/us/south-dakota/expungement/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "South Dakota",
+      "guide_type": "dui-first-offense",
+      "name": "South Dakota First-Offense DUI Guide: Court, License & Costs",
+      "url": "https://secondchancestartguide.com/us/south-dakota/dui-first-offense/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Tennessee",
+      "guide_type": "license-reinstatement",
+      "name": "Tennessee Driver's License Reinstatement Guide",
+      "url": "https://secondchancestartguide.com/us/tennessee/license-reinstatement/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Tennessee",
+      "guide_type": "expungement",
+      "name": "Tennessee Expungement & Record Sealing Guide",
+      "url": "https://secondchancestartguide.com/us/tennessee/expungement/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Tennessee",
+      "guide_type": "dui-first-offense",
+      "name": "Tennessee First-Offense DUI Guide: Court, License & Costs",
+      "url": "https://secondchancestartguide.com/us/tennessee/dui-first-offense/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Texas",
+      "guide_type": "license-reinstatement",
+      "name": "Texas Driver's License Reinstatement Guide",
+      "url": "https://secondchancestartguide.com/us/texas/license-reinstatement/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Texas",
+      "guide_type": "expungement",
+      "name": "Texas Expungement & Record Sealing Guide",
+      "url": "https://secondchancestartguide.com/us/texas/expungement/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Texas",
+      "guide_type": "dui-first-offense",
+      "name": "Texas First-Offense DUI Guide: Court, License & Costs",
+      "url": "https://secondchancestartguide.com/us/texas/dui-first-offense/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Utah",
+      "guide_type": "license-reinstatement",
+      "name": "Utah Driver's License Reinstatement Guide",
+      "url": "https://secondchancestartguide.com/us/utah/license-reinstatement/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Utah",
+      "guide_type": "expungement",
+      "name": "Utah Expungement & Record Sealing Guide",
+      "url": "https://secondchancestartguide.com/us/utah/expungement/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Utah",
+      "guide_type": "dui-first-offense",
+      "name": "Utah First-Offense DUI Guide: Court, License & Costs",
+      "url": "https://secondchancestartguide.com/us/utah/dui-first-offense/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Vermont",
+      "guide_type": "license-reinstatement",
+      "name": "Vermont Driver's License Reinstatement Guide",
+      "url": "https://secondchancestartguide.com/us/vermont/license-reinstatement/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Vermont",
+      "guide_type": "expungement",
+      "name": "Vermont Expungement & Record Sealing Guide",
+      "url": "https://secondchancestartguide.com/us/vermont/expungement/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Vermont",
+      "guide_type": "dui-first-offense",
+      "name": "Vermont First-Offense DUI Guide: Court, License & Costs",
+      "url": "https://secondchancestartguide.com/us/vermont/dui-first-offense/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Virginia",
+      "guide_type": "license-reinstatement",
+      "name": "Virginia Driver's License Reinstatement Guide",
+      "url": "https://secondchancestartguide.com/us/virginia/license-reinstatement/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Virginia",
+      "guide_type": "expungement",
+      "name": "Virginia Expungement & Record Sealing Guide",
+      "url": "https://secondchancestartguide.com/us/virginia/expungement/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Virginia",
+      "guide_type": "dui-first-offense",
+      "name": "Virginia First-Offense DUI Guide: Court, License & Costs",
+      "url": "https://secondchancestartguide.com/us/virginia/dui-first-offense/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Washington",
+      "guide_type": "license-reinstatement",
+      "name": "Washington Driver's License Reinstatement Guide",
+      "url": "https://secondchancestartguide.com/us/washington/license-reinstatement/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Washington",
+      "guide_type": "expungement",
+      "name": "Washington Expungement & Record Sealing Guide",
+      "url": "https://secondchancestartguide.com/us/washington/expungement/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Washington",
+      "guide_type": "dui-first-offense",
+      "name": "Washington First-Offense DUI Guide: Court, License & Costs",
+      "url": "https://secondchancestartguide.com/us/washington/dui-first-offense/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "West Virginia",
+      "guide_type": "license-reinstatement",
+      "name": "West Virginia Driver's License Reinstatement Guide",
+      "url": "https://secondchancestartguide.com/us/west-virginia/license-reinstatement/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "West Virginia",
+      "guide_type": "expungement",
+      "name": "West Virginia Expungement & Record Sealing Guide",
+      "url": "https://secondchancestartguide.com/us/west-virginia/expungement/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "West Virginia",
+      "guide_type": "dui-first-offense",
+      "name": "West Virginia First-Offense DUI Guide: Court, License & Costs",
+      "url": "https://secondchancestartguide.com/us/west-virginia/dui-first-offense/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Wisconsin",
+      "guide_type": "license-reinstatement",
+      "name": "Wisconsin Driver's License Reinstatement Guide",
+      "url": "https://secondchancestartguide.com/us/wisconsin/license-reinstatement/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Wisconsin",
+      "guide_type": "expungement",
+      "name": "Wisconsin Expungement & Record Sealing Guide",
+      "url": "https://secondchancestartguide.com/us/wisconsin/expungement/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Wisconsin",
+      "guide_type": "dui-first-offense",
+      "name": "Wisconsin First-Offense DUI Guide: Court, License & Costs",
+      "url": "https://secondchancestartguide.com/us/wisconsin/dui-first-offense/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Wyoming",
+      "guide_type": "license-reinstatement",
+      "name": "Wyoming Driver's License Reinstatement Guide",
+      "url": "https://secondchancestartguide.com/us/wyoming/license-reinstatement/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Wyoming",
+      "guide_type": "expungement",
+      "name": "Wyoming Expungement & Record Sealing Guide",
+      "url": "https://secondchancestartguide.com/us/wyoming/expungement/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Wyoming",
+      "guide_type": "dui-first-offense",
+      "name": "Wyoming First-Offense DUI Guide: Court, License & Costs",
+      "url": "https://secondchancestartguide.com/us/wyoming/dui-first-offense/"
+    }
+  ]
+}

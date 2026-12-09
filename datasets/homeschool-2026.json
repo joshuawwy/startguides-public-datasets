@@ -1,0 +1,2027 @@
+{
+  "umbrella": "homeschool",
+  "site_name": "Homeschool Start Guide",
+  "domain": "homeschoolstartguide.com",
+  "canonical_directory": "https://homeschoolstartguide.com/blog/homeschool-reference-directory-2026",
+  "updated": "2026-12-09",
+  "license": "CC-BY-4.0",
+  "record_count": 288,
+  "records": [
+    {
+      "country": "ALL",
+      "jurisdiction": "National",
+      "guide_type": "neurodivergent",
+      "name": "ADHD Homeschooling Blueprint",
+      "url": "https://homeschoolstartguide.com/adhd-homeschooling/"
+    },
+    {
+      "country": "ALL",
+      "jurisdiction": "National",
+      "guide_type": "neurodivergent",
+      "name": "Autism Homeschooling Blueprint",
+      "url": "https://homeschoolstartguide.com/autism-homeschooling/"
+    },
+    {
+      "country": "ALL",
+      "jurisdiction": "National",
+      "guide_type": "neurodivergent",
+      "name": "Chronic Illness Homeschooling Blueprint (Medical Homeschooling for POTS, EDS, ME/CFS and More)",
+      "url": "https://homeschoolstartguide.com/chronic-illness-homeschooling/"
+    },
+    {
+      "country": "ALL",
+      "jurisdiction": "National",
+      "guide_type": "deschooling",
+      "name": "De-schooling Transition Protocol",
+      "url": "https://homeschoolstartguide.com/deschooling/"
+    },
+    {
+      "country": "ALL",
+      "jurisdiction": "National",
+      "guide_type": "neurodivergent",
+      "name": "Dyscalculia Homeschooling Blueprint",
+      "url": "https://homeschoolstartguide.com/dyscalculia-homeschooling/"
+    },
+    {
+      "country": "ALL",
+      "jurisdiction": "National",
+      "guide_type": "neurodivergent",
+      "name": "Dysgraphia and Dyspraxia (DCD) Homeschooling Blueprint",
+      "url": "https://homeschoolstartguide.com/dysgraphia-dyspraxia-homeschooling/"
+    },
+    {
+      "country": "ALL",
+      "jurisdiction": "National",
+      "guide_type": "neurodivergent",
+      "name": "Dyslexia Homeschooling Blueprint",
+      "url": "https://homeschoolstartguide.com/dyslexia-homeschooling/"
+    },
+    {
+      "country": "ALL",
+      "jurisdiction": "National",
+      "guide_type": "neurodivergent",
+      "name": "Gifted & Twice-Exceptional (2e) Homeschooling Blueprint",
+      "url": "https://homeschoolstartguide.com/gifted-2e-homeschooling/"
+    },
+    {
+      "country": "ALL",
+      "jurisdiction": "National",
+      "guide_type": "neurodivergent",
+      "name": "Neurodivergent Homeschooling Hack",
+      "url": "https://homeschoolstartguide.com/neurodivergent/"
+    },
+    {
+      "country": "ALL",
+      "jurisdiction": "National",
+      "guide_type": "neurodivergent",
+      "name": "PDA Homeschooling Blueprint (Pathological Demand Avoidance and Low-Demand Home Education)",
+      "url": "https://homeschoolstartguide.com/pda-home-education/"
+    },
+    {
+      "country": "ALL",
+      "jurisdiction": "National",
+      "guide_type": "neurodivergent",
+      "name": "School Refusal & Anxiety Withdrawal Blueprint",
+      "url": "https://homeschoolstartguide.com/school-refusal-withdrawal/"
+    },
+    {
+      "country": "ALL",
+      "jurisdiction": "National",
+      "guide_type": "neurodivergent",
+      "name": "Sensory Processing Differences Homeschooling Blueprint",
+      "url": "https://homeschoolstartguide.com/sensory-processing-homeschooling/"
+    },
+    {
+      "country": "AU",
+      "jurisdiction": "Australian Capital Territory",
+      "guide_type": "withdrawal",
+      "name": "Australian Capital Territory Legal Withdrawal Blueprint",
+      "url": "https://homeschoolstartguide.com/au/australian-capital-territory/withdrawal/"
+    },
+    {
+      "country": "AU",
+      "jurisdiction": "Australian Capital Territory",
+      "guide_type": "portfolio",
+      "name": "Australian Capital Territory Portfolio & Assessment Templates",
+      "url": "https://homeschoolstartguide.com/au/australian-capital-territory/portfolio/"
+    },
+    {
+      "country": "AU",
+      "jurisdiction": "National",
+      "guide_type": "curriculum",
+      "name": "Australia Curriculum Matching Matrix",
+      "url": "https://homeschoolstartguide.com/au/curriculum/"
+    },
+    {
+      "country": "AU",
+      "jurisdiction": "National",
+      "guide_type": "neurodivergent",
+      "name": "Australia NDIS and Home Education Guide (Funding, Therapies & What NDIS Won't Pay For)",
+      "url": "https://homeschoolstartguide.com/au/ndis-home-education/"
+    },
+    {
+      "country": "AU",
+      "jurisdiction": "National",
+      "guide_type": "socialization",
+      "name": "Australia Socialization & Extracurricular Playbook",
+      "url": "https://homeschoolstartguide.com/au/socialization/"
+    },
+    {
+      "country": "AU",
+      "jurisdiction": "National",
+      "guide_type": "university",
+      "name": "Australia University Admissions Framework",
+      "url": "https://homeschoolstartguide.com/au/university/"
+    },
+    {
+      "country": "AU",
+      "jurisdiction": "New South Wales",
+      "guide_type": "neurodivergent",
+      "name": "New South Wales Home Schooling a Child with Disability Guide",
+      "url": "https://homeschoolstartguide.com/au/new-south-wales/disability-home-education/"
+    },
+    {
+      "country": "AU",
+      "jurisdiction": "New South Wales",
+      "guide_type": "withdrawal",
+      "name": "New South Wales Legal Withdrawal Blueprint",
+      "url": "https://homeschoolstartguide.com/au/new-south-wales/withdrawal/"
+    },
+    {
+      "country": "AU",
+      "jurisdiction": "New South Wales",
+      "guide_type": "portfolio",
+      "name": "New South Wales Portfolio & Assessment Templates",
+      "url": "https://homeschoolstartguide.com/au/new-south-wales/portfolio/"
+    },
+    {
+      "country": "AU",
+      "jurisdiction": "New South Wales",
+      "guide_type": "attendance",
+      "name": "New South Wales School Attendance Enforcement Guide",
+      "url": "https://homeschoolstartguide.com/au/new-south-wales/attendance/"
+    },
+    {
+      "country": "AU",
+      "jurisdiction": "Northern Territory",
+      "guide_type": "withdrawal",
+      "name": "Northern Territory Legal Withdrawal Blueprint",
+      "url": "https://homeschoolstartguide.com/au/northern-territory/withdrawal/"
+    },
+    {
+      "country": "AU",
+      "jurisdiction": "Northern Territory",
+      "guide_type": "portfolio",
+      "name": "Northern Territory Portfolio & Assessment Templates",
+      "url": "https://homeschoolstartguide.com/au/northern-territory/portfolio/"
+    },
+    {
+      "country": "AU",
+      "jurisdiction": "Queensland",
+      "guide_type": "neurodivergent",
+      "name": "Queensland Home Education for a Child with Disability Guide",
+      "url": "https://homeschoolstartguide.com/au/queensland/disability-home-education/"
+    },
+    {
+      "country": "AU",
+      "jurisdiction": "Queensland",
+      "guide_type": "withdrawal",
+      "name": "Queensland Legal Withdrawal Blueprint",
+      "url": "https://homeschoolstartguide.com/au/queensland/withdrawal/"
+    },
+    {
+      "country": "AU",
+      "jurisdiction": "Queensland",
+      "guide_type": "portfolio",
+      "name": "Queensland Portfolio & Assessment Templates",
+      "url": "https://homeschoolstartguide.com/au/queensland/portfolio/"
+    },
+    {
+      "country": "AU",
+      "jurisdiction": "South Australia",
+      "guide_type": "withdrawal",
+      "name": "South Australia Legal Withdrawal Blueprint",
+      "url": "https://homeschoolstartguide.com/au/south-australia/withdrawal/"
+    },
+    {
+      "country": "AU",
+      "jurisdiction": "South Australia",
+      "guide_type": "portfolio",
+      "name": "South Australia Portfolio & Assessment Templates",
+      "url": "https://homeschoolstartguide.com/au/south-australia/portfolio/"
+    },
+    {
+      "country": "AU",
+      "jurisdiction": "Tasmania",
+      "guide_type": "withdrawal",
+      "name": "Tasmania Legal Withdrawal Blueprint",
+      "url": "https://homeschoolstartguide.com/au/tasmania/withdrawal/"
+    },
+    {
+      "country": "AU",
+      "jurisdiction": "Tasmania",
+      "guide_type": "portfolio",
+      "name": "Tasmania Portfolio & Assessment Templates",
+      "url": "https://homeschoolstartguide.com/au/tasmania/portfolio/"
+    },
+    {
+      "country": "AU",
+      "jurisdiction": "Victoria",
+      "guide_type": "neurodivergent",
+      "name": "Victoria Home Schooling a Child with Disability Guide",
+      "url": "https://homeschoolstartguide.com/au/victoria/disability-home-education/"
+    },
+    {
+      "country": "AU",
+      "jurisdiction": "Victoria",
+      "guide_type": "withdrawal",
+      "name": "Victoria Legal Withdrawal Blueprint",
+      "url": "https://homeschoolstartguide.com/au/victoria/withdrawal/"
+    },
+    {
+      "country": "AU",
+      "jurisdiction": "Victoria",
+      "guide_type": "microschool",
+      "name": "Victoria Micro-School & Pod Kit",
+      "url": "https://homeschoolstartguide.com/au/victoria/microschool/"
+    },
+    {
+      "country": "AU",
+      "jurisdiction": "Victoria",
+      "guide_type": "portfolio",
+      "name": "Victoria Portfolio & Assessment Templates",
+      "url": "https://homeschoolstartguide.com/au/victoria/portfolio/"
+    },
+    {
+      "country": "AU",
+      "jurisdiction": "Victoria",
+      "guide_type": "attendance",
+      "name": "Victoria School Attendance Enforcement Guide",
+      "url": "https://homeschoolstartguide.com/au/victoria/attendance/"
+    },
+    {
+      "country": "AU",
+      "jurisdiction": "Western Australia",
+      "guide_type": "neurodivergent",
+      "name": "Western Australia Home Education for a Child with Disability Guide",
+      "url": "https://homeschoolstartguide.com/au/western-australia/disability-home-education/"
+    },
+    {
+      "country": "AU",
+      "jurisdiction": "Western Australia",
+      "guide_type": "withdrawal",
+      "name": "Western Australia Legal Withdrawal Blueprint",
+      "url": "https://homeschoolstartguide.com/au/western-australia/withdrawal/"
+    },
+    {
+      "country": "AU",
+      "jurisdiction": "Western Australia",
+      "guide_type": "portfolio",
+      "name": "Western Australia Portfolio & Assessment Templates",
+      "url": "https://homeschoolstartguide.com/au/western-australia/portfolio/"
+    },
+    {
+      "country": "CA",
+      "jurisdiction": "Alberta",
+      "guide_type": "neurodivergent",
+      "name": "Alberta Homeschooling a Child with Special Needs Guide (Home Education Funding, IPPs & FSCD)",
+      "url": "https://homeschoolstartguide.com/ca/alberta/special-needs-homeschooling/"
+    },
+    {
+      "country": "CA",
+      "jurisdiction": "Alberta",
+      "guide_type": "withdrawal",
+      "name": "Alberta Legal Withdrawal Blueprint",
+      "url": "https://homeschoolstartguide.com/ca/alberta/withdrawal/"
+    },
+    {
+      "country": "CA",
+      "jurisdiction": "Alberta",
+      "guide_type": "portfolio",
+      "name": "Alberta Portfolio & Assessment Templates",
+      "url": "https://homeschoolstartguide.com/ca/alberta/portfolio/"
+    },
+    {
+      "country": "CA",
+      "jurisdiction": "British Columbia",
+      "guide_type": "neurodivergent",
+      "name": "British Columbia Homeschooling a Child with Special Needs Guide (Registration vs Distributed Learning)",
+      "url": "https://homeschoolstartguide.com/ca/british-columbia/special-needs-homeschooling/"
+    },
+    {
+      "country": "CA",
+      "jurisdiction": "British Columbia",
+      "guide_type": "withdrawal",
+      "name": "British Columbia Legal Withdrawal Blueprint",
+      "url": "https://homeschoolstartguide.com/ca/british-columbia/withdrawal/"
+    },
+    {
+      "country": "CA",
+      "jurisdiction": "Manitoba",
+      "guide_type": "withdrawal",
+      "name": "Manitoba Legal Withdrawal Blueprint",
+      "url": "https://homeschoolstartguide.com/ca/manitoba/withdrawal/"
+    },
+    {
+      "country": "CA",
+      "jurisdiction": "Manitoba",
+      "guide_type": "portfolio",
+      "name": "Manitoba Portfolio & Assessment Templates",
+      "url": "https://homeschoolstartguide.com/ca/manitoba/portfolio/"
+    },
+    {
+      "country": "CA",
+      "jurisdiction": "National",
+      "guide_type": "curriculum",
+      "name": "Canada Curriculum Matching Matrix",
+      "url": "https://homeschoolstartguide.com/ca/curriculum/"
+    },
+    {
+      "country": "CA",
+      "jurisdiction": "National",
+      "guide_type": "socialization",
+      "name": "Canada Socialization & Extracurricular Playbook",
+      "url": "https://homeschoolstartguide.com/ca/socialization/"
+    },
+    {
+      "country": "CA",
+      "jurisdiction": "National",
+      "guide_type": "university",
+      "name": "Canada University Admissions Framework",
+      "url": "https://homeschoolstartguide.com/ca/university/"
+    },
+    {
+      "country": "CA",
+      "jurisdiction": "New Brunswick",
+      "guide_type": "withdrawal",
+      "name": "New Brunswick Legal Withdrawal Blueprint",
+      "url": "https://homeschoolstartguide.com/ca/new-brunswick/withdrawal/"
+    },
+    {
+      "country": "CA",
+      "jurisdiction": "Newfoundland and Labrador",
+      "guide_type": "withdrawal",
+      "name": "Newfoundland and Labrador Legal Withdrawal Blueprint",
+      "url": "https://homeschoolstartguide.com/ca/newfoundland-and-labrador/withdrawal/"
+    },
+    {
+      "country": "CA",
+      "jurisdiction": "Newfoundland and Labrador",
+      "guide_type": "portfolio",
+      "name": "Newfoundland and Labrador Portfolio & Assessment Templates",
+      "url": "https://homeschoolstartguide.com/ca/newfoundland-and-labrador/portfolio/"
+    },
+    {
+      "country": "CA",
+      "jurisdiction": "Northwest Territories",
+      "guide_type": "withdrawal",
+      "name": "Northwest Territories Legal Withdrawal Blueprint",
+      "url": "https://homeschoolstartguide.com/ca/northwest-territories/withdrawal/"
+    },
+    {
+      "country": "CA",
+      "jurisdiction": "Northwest Territories",
+      "guide_type": "portfolio",
+      "name": "Northwest Territories Portfolio & Assessment Templates",
+      "url": "https://homeschoolstartguide.com/ca/northwest-territories/portfolio/"
+    },
+    {
+      "country": "CA",
+      "jurisdiction": "Nova Scotia",
+      "guide_type": "withdrawal",
+      "name": "Nova Scotia Legal Withdrawal Blueprint",
+      "url": "https://homeschoolstartguide.com/ca/nova-scotia/withdrawal/"
+    },
+    {
+      "country": "CA",
+      "jurisdiction": "Nova Scotia",
+      "guide_type": "portfolio",
+      "name": "Nova Scotia Portfolio & Assessment Templates",
+      "url": "https://homeschoolstartguide.com/ca/nova-scotia/portfolio/"
+    },
+    {
+      "country": "CA",
+      "jurisdiction": "Nunavut",
+      "guide_type": "withdrawal",
+      "name": "Nunavut Legal Withdrawal Blueprint",
+      "url": "https://homeschoolstartguide.com/ca/nunavut/withdrawal/"
+    },
+    {
+      "country": "CA",
+      "jurisdiction": "Nunavut",
+      "guide_type": "portfolio",
+      "name": "Nunavut Portfolio & Assessment Templates",
+      "url": "https://homeschoolstartguide.com/ca/nunavut/portfolio/"
+    },
+    {
+      "country": "CA",
+      "jurisdiction": "Ontario",
+      "guide_type": "neurodivergent",
+      "name": "Ontario Homeschooling a Child with Special Needs Guide (IEPs, IPRC & Ontario Autism Program)",
+      "url": "https://homeschoolstartguide.com/ca/ontario/special-needs-homeschooling/"
+    },
+    {
+      "country": "CA",
+      "jurisdiction": "Ontario",
+      "guide_type": "withdrawal",
+      "name": "Ontario Legal Withdrawal Blueprint",
+      "url": "https://homeschoolstartguide.com/ca/ontario/withdrawal/"
+    },
+    {
+      "country": "CA",
+      "jurisdiction": "Prince Edward Island",
+      "guide_type": "withdrawal",
+      "name": "Prince Edward Island Legal Withdrawal Blueprint",
+      "url": "https://homeschoolstartguide.com/ca/prince-edward-island/withdrawal/"
+    },
+    {
+      "country": "CA",
+      "jurisdiction": "Quebec",
+      "guide_type": "withdrawal",
+      "name": "Quebec Legal Withdrawal Blueprint",
+      "url": "https://homeschoolstartguide.com/ca/quebec/withdrawal/"
+    },
+    {
+      "country": "CA",
+      "jurisdiction": "Quebec",
+      "guide_type": "portfolio",
+      "name": "Quebec Portfolio & Assessment Templates",
+      "url": "https://homeschoolstartguide.com/ca/quebec/portfolio/"
+    },
+    {
+      "country": "CA",
+      "jurisdiction": "Saskatchewan",
+      "guide_type": "withdrawal",
+      "name": "Saskatchewan Legal Withdrawal Blueprint",
+      "url": "https://homeschoolstartguide.com/ca/saskatchewan/withdrawal/"
+    },
+    {
+      "country": "CA",
+      "jurisdiction": "Saskatchewan",
+      "guide_type": "portfolio",
+      "name": "Saskatchewan Portfolio & Assessment Templates",
+      "url": "https://homeschoolstartguide.com/ca/saskatchewan/portfolio/"
+    },
+    {
+      "country": "CA",
+      "jurisdiction": "Yukon",
+      "guide_type": "withdrawal",
+      "name": "Yukon Legal Withdrawal Blueprint",
+      "url": "https://homeschoolstartguide.com/ca/yukon/withdrawal/"
+    },
+    {
+      "country": "CA",
+      "jurisdiction": "Yukon",
+      "guide_type": "portfolio",
+      "name": "Yukon Portfolio & Assessment Templates",
+      "url": "https://homeschoolstartguide.com/ca/yukon/portfolio/"
+    },
+    {
+      "country": "IE",
+      "jurisdiction": "Ireland",
+      "guide_type": "neurodivergent",
+      "name": "Ireland Home Education for Children with Special Educational Needs Guide",
+      "url": "https://homeschoolstartguide.com/ie/ireland/sen-home-education/"
+    },
+    {
+      "country": "IE",
+      "jurisdiction": "Ireland",
+      "guide_type": "withdrawal",
+      "name": "Ireland Legal Withdrawal Blueprint",
+      "url": "https://homeschoolstartguide.com/ie/withdrawal/"
+    },
+    {
+      "country": "IE",
+      "jurisdiction": "Ireland",
+      "guide_type": "microschool",
+      "name": "Ireland Micro-School & Pod Kit",
+      "url": "https://homeschoolstartguide.com/ie/microschool/"
+    },
+    {
+      "country": "IE",
+      "jurisdiction": "Ireland",
+      "guide_type": "portfolio",
+      "name": "Ireland Portfolio & Assessment Templates",
+      "url": "https://homeschoolstartguide.com/ie/portfolio/"
+    },
+    {
+      "country": "IE",
+      "jurisdiction": "Ireland",
+      "guide_type": "attendance",
+      "name": "Ireland School Attendance & Tusla Enforcement Guide",
+      "url": "https://homeschoolstartguide.com/ie/ireland/attendance/"
+    },
+    {
+      "country": "IE",
+      "jurisdiction": "National",
+      "guide_type": "curriculum",
+      "name": "Ireland Curriculum Matching Matrix",
+      "url": "https://homeschoolstartguide.com/ie/curriculum/"
+    },
+    {
+      "country": "IE",
+      "jurisdiction": "National",
+      "guide_type": "socialization",
+      "name": "Ireland Socialization & Extracurricular Playbook",
+      "url": "https://homeschoolstartguide.com/ie/socialization/"
+    },
+    {
+      "country": "IE",
+      "jurisdiction": "National",
+      "guide_type": "university",
+      "name": "Ireland University Admissions Framework",
+      "url": "https://homeschoolstartguide.com/ie/university/"
+    },
+    {
+      "country": "NZ",
+      "jurisdiction": "National",
+      "guide_type": "university",
+      "name": "New Zealand University Admissions Framework",
+      "url": "https://homeschoolstartguide.com/nz/university/"
+    },
+    {
+      "country": "NZ",
+      "jurisdiction": "New Zealand",
+      "guide_type": "neurodivergent",
+      "name": "New Zealand Home Education Exemption with Learning Support Needs Guide",
+      "url": "https://homeschoolstartguide.com/nz/new-zealand/learning-support-home-education/"
+    },
+    {
+      "country": "NZ",
+      "jurisdiction": "New Zealand",
+      "guide_type": "withdrawal",
+      "name": "New Zealand Legal Withdrawal Blueprint",
+      "url": "https://homeschoolstartguide.com/nz/withdrawal/"
+    },
+    {
+      "country": "NZ",
+      "jurisdiction": "New Zealand",
+      "guide_type": "attendance",
+      "name": "New Zealand School Attendance Enforcement Guide",
+      "url": "https://homeschoolstartguide.com/nz/new-zealand/attendance/"
+    },
+    {
+      "country": "SG",
+      "jurisdiction": "National",
+      "guide_type": "curriculum",
+      "name": "Singapore Curriculum Matching Matrix",
+      "url": "https://homeschoolstartguide.com/sg/curriculum/"
+    },
+    {
+      "country": "SG",
+      "jurisdiction": "National",
+      "guide_type": "university",
+      "name": "Singapore University Admissions Framework",
+      "url": "https://homeschoolstartguide.com/sg/university/"
+    },
+    {
+      "country": "SG",
+      "jurisdiction": "Singapore",
+      "guide_type": "withdrawal",
+      "name": "Singapore Legal Withdrawal Blueprint",
+      "url": "https://homeschoolstartguide.com/sg/withdrawal/"
+    },
+    {
+      "country": "SG",
+      "jurisdiction": "Singapore",
+      "guide_type": "portfolio",
+      "name": "Singapore Portfolio & Assessment Templates",
+      "url": "https://homeschoolstartguide.com/sg/portfolio/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "England",
+      "guide_type": "neurodivergent",
+      "name": "England Flexi-Schooling Guide for SEN and Anxious Children",
+      "url": "https://homeschoolstartguide.com/uk/england/flexi-schooling/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "England",
+      "guide_type": "neurodivergent",
+      "name": "England Home Education Exams with SEN Guide (GCSEs, Functional Skills & Access Arrangements)",
+      "url": "https://homeschoolstartguide.com/uk/england/home-education-exams-sen/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "England",
+      "guide_type": "withdrawal",
+      "name": "England Legal Withdrawal Blueprint",
+      "url": "https://homeschoolstartguide.com/uk/england/withdrawal/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "England",
+      "guide_type": "microschool",
+      "name": "England Micro-School & Pod Kit",
+      "url": "https://homeschoolstartguide.com/uk/england/microschool/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "England",
+      "guide_type": "portfolio",
+      "name": "England Portfolio & Assessment Templates",
+      "url": "https://homeschoolstartguide.com/uk/england/portfolio/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "England",
+      "guide_type": "neurodivergent",
+      "name": "England SEND Home Education Guide (EHCPs, Deregistration & Council Duties)",
+      "url": "https://homeschoolstartguide.com/uk/england/send-home-education/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "England",
+      "guide_type": "attendance",
+      "name": "England School Attendance Fines & Prosecution Guide",
+      "url": "https://homeschoolstartguide.com/uk/england/attendance-fines/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "National",
+      "guide_type": "curriculum",
+      "name": "United Kingdom Curriculum Matching Matrix",
+      "url": "https://homeschoolstartguide.com/uk/curriculum/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "National",
+      "guide_type": "high-school",
+      "name": "United Kingdom Functional Skills, 14\u201316 College & Post-16 Home Education Pathways",
+      "url": "https://homeschoolstartguide.com/uk/functional-skills-post-16/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "National",
+      "guide_type": "high-school",
+      "name": "United Kingdom Private Candidate GCSE & IGCSE Guide (England, Wales & NI)",
+      "url": "https://homeschoolstartguide.com/uk/private-candidate-gcse/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "National",
+      "guide_type": "socialization",
+      "name": "United Kingdom Socialization & Extracurricular Playbook",
+      "url": "https://homeschoolstartguide.com/uk/socialization/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "National",
+      "guide_type": "university",
+      "name": "United Kingdom University Admissions Framework",
+      "url": "https://homeschoolstartguide.com/uk/university/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "Northern Ireland",
+      "guide_type": "withdrawal",
+      "name": "Northern Ireland Legal Withdrawal Blueprint",
+      "url": "https://homeschoolstartguide.com/uk/northern-ireland/withdrawal/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "Northern Ireland",
+      "guide_type": "microschool",
+      "name": "Northern Ireland Micro-School & Pod Kit",
+      "url": "https://homeschoolstartguide.com/uk/northern-ireland/microschool/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "Northern Ireland",
+      "guide_type": "portfolio",
+      "name": "Northern Ireland Portfolio & Assessment Templates",
+      "url": "https://homeschoolstartguide.com/uk/northern-ireland/portfolio/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "Northern Ireland",
+      "guide_type": "neurodivergent",
+      "name": "Northern Ireland SEN Home Education Guide (Statements, Special Schools & the EA)",
+      "url": "https://homeschoolstartguide.com/uk/northern-ireland/sen-home-education/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "Scotland",
+      "guide_type": "neurodivergent",
+      "name": "Scotland Home Education with Additional Support Needs Guide",
+      "url": "https://homeschoolstartguide.com/uk/scotland/asn-home-education/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "Scotland",
+      "guide_type": "withdrawal",
+      "name": "Scotland Legal Withdrawal Blueprint",
+      "url": "https://homeschoolstartguide.com/uk/scotland/withdrawal/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "Scotland",
+      "guide_type": "microschool",
+      "name": "Scotland Micro-School & Pod Kit",
+      "url": "https://homeschoolstartguide.com/uk/scotland/microschool/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "Scotland",
+      "guide_type": "portfolio",
+      "name": "Scotland Portfolio & Assessment Templates",
+      "url": "https://homeschoolstartguide.com/uk/scotland/portfolio/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "Scotland",
+      "guide_type": "attendance",
+      "name": "Scotland School Attendance Enforcement Guide",
+      "url": "https://homeschoolstartguide.com/uk/scotland/attendance/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "Wales",
+      "guide_type": "neurodivergent",
+      "name": "Wales Home Education with Additional Learning Needs Guide (IDPs & EHE)",
+      "url": "https://homeschoolstartguide.com/uk/wales/aln-home-education/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "Wales",
+      "guide_type": "withdrawal",
+      "name": "Wales Legal Withdrawal Blueprint",
+      "url": "https://homeschoolstartguide.com/uk/wales/withdrawal/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "Wales",
+      "guide_type": "microschool",
+      "name": "Wales Micro-School & Pod Kit",
+      "url": "https://homeschoolstartguide.com/uk/wales/microschool/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "Wales",
+      "guide_type": "portfolio",
+      "name": "Wales Portfolio & Assessment Templates",
+      "url": "https://homeschoolstartguide.com/uk/wales/portfolio/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "Wales",
+      "guide_type": "attendance",
+      "name": "Wales School Attendance Fines & Prosecution Guide",
+      "url": "https://homeschoolstartguide.com/uk/wales/attendance-fines/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Alabama",
+      "guide_type": "school-choice",
+      "name": "Alabama CHOOSE Act Education Savings Account Parent Guide",
+      "url": "https://homeschoolstartguide.com/us/alabama/school-choice/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Alabama",
+      "guide_type": "withdrawal",
+      "name": "Alabama Legal Withdrawal Blueprint",
+      "url": "https://homeschoolstartguide.com/us/alabama/withdrawal/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Alabama",
+      "guide_type": "microschool",
+      "name": "Alabama Micro-School & Pod Kit",
+      "url": "https://homeschoolstartguide.com/us/alabama/microschool/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Alaska",
+      "guide_type": "school-choice",
+      "name": "Alaska Correspondence School Allotment Parent Guide",
+      "url": "https://homeschoolstartguide.com/us/alaska/school-choice/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Alaska",
+      "guide_type": "withdrawal",
+      "name": "Alaska Legal Withdrawal Blueprint",
+      "url": "https://homeschoolstartguide.com/us/alaska/withdrawal/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Alaska",
+      "guide_type": "microschool",
+      "name": "Alaska Micro-School & Pod Kit",
+      "url": "https://homeschoolstartguide.com/us/alaska/microschool/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Arizona",
+      "guide_type": "school-choice",
+      "name": "Arizona Empowerment Scholarship Account (ESA) Parent Guide",
+      "url": "https://homeschoolstartguide.com/us/arizona/school-choice/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Arizona",
+      "guide_type": "withdrawal",
+      "name": "Arizona Legal Withdrawal Blueprint",
+      "url": "https://homeschoolstartguide.com/us/arizona/withdrawal/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Arizona",
+      "guide_type": "microschool",
+      "name": "Arizona Micro-School & Pod Kit",
+      "url": "https://homeschoolstartguide.com/us/arizona/microschool/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Arkansas",
+      "guide_type": "school-choice",
+      "name": "Arkansas Education Freedom Account (EFA) Parent Guide",
+      "url": "https://homeschoolstartguide.com/us/arkansas/school-choice/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Arkansas",
+      "guide_type": "withdrawal",
+      "name": "Arkansas Legal Withdrawal Blueprint",
+      "url": "https://homeschoolstartguide.com/us/arkansas/withdrawal/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Arkansas",
+      "guide_type": "microschool",
+      "name": "Arkansas Micro-School & Pod Kit",
+      "url": "https://homeschoolstartguide.com/us/arkansas/microschool/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "California",
+      "guide_type": "neurodivergent",
+      "name": "California Homeschooling a Child with Special Needs Guide (PSA, Charter IEPs & Regional Center)",
+      "url": "https://homeschoolstartguide.com/us/california/special-needs-homeschooling/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "California",
+      "guide_type": "withdrawal",
+      "name": "California Legal Withdrawal Blueprint",
+      "url": "https://homeschoolstartguide.com/us/california/withdrawal/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "California",
+      "guide_type": "microschool",
+      "name": "California Micro-School & Pod Kit",
+      "url": "https://homeschoolstartguide.com/us/california/microschool/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "California",
+      "guide_type": "portfolio",
+      "name": "California Portfolio & Assessment Templates",
+      "url": "https://homeschoolstartguide.com/us/california/portfolio/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "California",
+      "guide_type": "attendance",
+      "name": "California Truancy, SARB & Attendance Enforcement Guide",
+      "url": "https://homeschoolstartguide.com/us/california/truancy/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Colorado",
+      "guide_type": "withdrawal",
+      "name": "Colorado Legal Withdrawal Blueprint",
+      "url": "https://homeschoolstartguide.com/us/colorado/withdrawal/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Colorado",
+      "guide_type": "microschool",
+      "name": "Colorado Micro-School & Pod Kit",
+      "url": "https://homeschoolstartguide.com/us/colorado/microschool/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Colorado",
+      "guide_type": "portfolio",
+      "name": "Colorado Portfolio & Assessment Templates",
+      "url": "https://homeschoolstartguide.com/us/colorado/portfolio/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Connecticut",
+      "guide_type": "withdrawal",
+      "name": "Connecticut Legal Withdrawal Blueprint",
+      "url": "https://homeschoolstartguide.com/us/connecticut/withdrawal/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Connecticut",
+      "guide_type": "microschool",
+      "name": "Connecticut Micro-School & Pod Kit",
+      "url": "https://homeschoolstartguide.com/us/connecticut/microschool/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Connecticut",
+      "guide_type": "portfolio",
+      "name": "Connecticut Portfolio & Assessment Templates",
+      "url": "https://homeschoolstartguide.com/us/connecticut/portfolio/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Delaware",
+      "guide_type": "withdrawal",
+      "name": "Delaware Legal Withdrawal Blueprint",
+      "url": "https://homeschoolstartguide.com/us/delaware/withdrawal/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Delaware",
+      "guide_type": "microschool",
+      "name": "Delaware Micro-School & Pod Kit",
+      "url": "https://homeschoolstartguide.com/us/delaware/microschool/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "District of Columbia",
+      "guide_type": "withdrawal",
+      "name": "District of Columbia Legal Withdrawal Blueprint",
+      "url": "https://homeschoolstartguide.com/us/district-of-columbia/withdrawal/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "District of Columbia",
+      "guide_type": "microschool",
+      "name": "District of Columbia Micro-School & Pod Kit",
+      "url": "https://homeschoolstartguide.com/us/district-of-columbia/microschool/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "District of Columbia",
+      "guide_type": "portfolio",
+      "name": "District of Columbia Portfolio & Assessment Templates",
+      "url": "https://homeschoolstartguide.com/us/district-of-columbia/portfolio/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Florida",
+      "guide_type": "school-choice",
+      "name": "Florida FES-UA & PEP Scholarship Parent Guide",
+      "url": "https://homeschoolstartguide.com/us/florida/school-choice/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Florida",
+      "guide_type": "withdrawal",
+      "name": "Florida Legal Withdrawal Blueprint",
+      "url": "https://homeschoolstartguide.com/us/florida/withdrawal/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Florida",
+      "guide_type": "microschool",
+      "name": "Florida Micro-School & Pod Kit",
+      "url": "https://homeschoolstartguide.com/us/florida/microschool/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Florida",
+      "guide_type": "portfolio",
+      "name": "Florida Portfolio & Assessment Templates",
+      "url": "https://homeschoolstartguide.com/us/florida/portfolio/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Georgia",
+      "guide_type": "withdrawal",
+      "name": "Georgia Legal Withdrawal Blueprint",
+      "url": "https://homeschoolstartguide.com/us/georgia/withdrawal/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Georgia",
+      "guide_type": "microschool",
+      "name": "Georgia Micro-School & Pod Kit",
+      "url": "https://homeschoolstartguide.com/us/georgia/microschool/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Georgia",
+      "guide_type": "portfolio",
+      "name": "Georgia Portfolio & Assessment Templates",
+      "url": "https://homeschoolstartguide.com/us/georgia/portfolio/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Georgia",
+      "guide_type": "school-choice",
+      "name": "Georgia Promise Scholarship Parent Guide",
+      "url": "https://homeschoolstartguide.com/us/georgia/school-choice/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Hawaii",
+      "guide_type": "withdrawal",
+      "name": "Hawaii Legal Withdrawal Blueprint",
+      "url": "https://homeschoolstartguide.com/us/hawaii/withdrawal/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Hawaii",
+      "guide_type": "microschool",
+      "name": "Hawaii Micro-School & Pod Kit",
+      "url": "https://homeschoolstartguide.com/us/hawaii/microschool/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Hawaii",
+      "guide_type": "portfolio",
+      "name": "Hawaii Portfolio & Assessment Templates",
+      "url": "https://homeschoolstartguide.com/us/hawaii/portfolio/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Idaho",
+      "guide_type": "withdrawal",
+      "name": "Idaho Legal Withdrawal Blueprint",
+      "url": "https://homeschoolstartguide.com/us/idaho/withdrawal/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Idaho",
+      "guide_type": "microschool",
+      "name": "Idaho Micro-School & Pod Kit",
+      "url": "https://homeschoolstartguide.com/us/idaho/microschool/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Idaho",
+      "guide_type": "school-choice",
+      "name": "Idaho Parental Choice Tax Credit Parent Guide",
+      "url": "https://homeschoolstartguide.com/us/idaho/school-choice/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Illinois",
+      "guide_type": "neurodivergent",
+      "name": "Illinois Homeschooling a Child with Special Needs Guide (IEPs, Revoking Consent & Services)",
+      "url": "https://homeschoolstartguide.com/us/illinois/special-needs-homeschooling/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Illinois",
+      "guide_type": "withdrawal",
+      "name": "Illinois Legal Withdrawal Blueprint",
+      "url": "https://homeschoolstartguide.com/us/illinois/withdrawal/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Illinois",
+      "guide_type": "microschool",
+      "name": "Illinois Micro-School & Pod Kit",
+      "url": "https://homeschoolstartguide.com/us/illinois/microschool/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Indiana",
+      "guide_type": "school-choice",
+      "name": "Indiana Education Scholarship Account (INESA) & CSA Parent Guide",
+      "url": "https://homeschoolstartguide.com/us/indiana/school-choice/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Indiana",
+      "guide_type": "withdrawal",
+      "name": "Indiana Legal Withdrawal Blueprint",
+      "url": "https://homeschoolstartguide.com/us/indiana/withdrawal/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Indiana",
+      "guide_type": "microschool",
+      "name": "Indiana Micro-School & Pod Kit",
+      "url": "https://homeschoolstartguide.com/us/indiana/microschool/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Iowa",
+      "guide_type": "withdrawal",
+      "name": "Iowa Legal Withdrawal Blueprint",
+      "url": "https://homeschoolstartguide.com/us/iowa/withdrawal/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Iowa",
+      "guide_type": "microschool",
+      "name": "Iowa Micro-School & Pod Kit",
+      "url": "https://homeschoolstartguide.com/us/iowa/microschool/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Iowa",
+      "guide_type": "school-choice",
+      "name": "Iowa Students First ESA Parent Guide",
+      "url": "https://homeschoolstartguide.com/us/iowa/school-choice/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Kansas",
+      "guide_type": "withdrawal",
+      "name": "Kansas Legal Withdrawal Blueprint",
+      "url": "https://homeschoolstartguide.com/us/kansas/withdrawal/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Kansas",
+      "guide_type": "microschool",
+      "name": "Kansas Micro-School & Pod Kit",
+      "url": "https://homeschoolstartguide.com/us/kansas/microschool/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Kentucky",
+      "guide_type": "withdrawal",
+      "name": "Kentucky Legal Withdrawal Blueprint",
+      "url": "https://homeschoolstartguide.com/us/kentucky/withdrawal/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Kentucky",
+      "guide_type": "microschool",
+      "name": "Kentucky Micro-School & Pod Kit",
+      "url": "https://homeschoolstartguide.com/us/kentucky/microschool/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Kentucky",
+      "guide_type": "portfolio",
+      "name": "Kentucky Portfolio & Assessment Templates",
+      "url": "https://homeschoolstartguide.com/us/kentucky/portfolio/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Louisiana",
+      "guide_type": "school-choice",
+      "name": "Louisiana GATOR Scholarship Parent Guide",
+      "url": "https://homeschoolstartguide.com/us/louisiana/school-choice/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Louisiana",
+      "guide_type": "withdrawal",
+      "name": "Louisiana Legal Withdrawal Blueprint",
+      "url": "https://homeschoolstartguide.com/us/louisiana/withdrawal/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Louisiana",
+      "guide_type": "microschool",
+      "name": "Louisiana Micro-School & Pod Kit",
+      "url": "https://homeschoolstartguide.com/us/louisiana/microschool/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Louisiana",
+      "guide_type": "portfolio",
+      "name": "Louisiana Portfolio & Assessment Templates",
+      "url": "https://homeschoolstartguide.com/us/louisiana/portfolio/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Maine",
+      "guide_type": "withdrawal",
+      "name": "Maine Legal Withdrawal Blueprint",
+      "url": "https://homeschoolstartguide.com/us/maine/withdrawal/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Maine",
+      "guide_type": "microschool",
+      "name": "Maine Micro-School & Pod Kit",
+      "url": "https://homeschoolstartguide.com/us/maine/microschool/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Maine",
+      "guide_type": "portfolio",
+      "name": "Maine Portfolio & Assessment Templates",
+      "url": "https://homeschoolstartguide.com/us/maine/portfolio/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Maryland",
+      "guide_type": "withdrawal",
+      "name": "Maryland Legal Withdrawal Blueprint",
+      "url": "https://homeschoolstartguide.com/us/maryland/withdrawal/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Maryland",
+      "guide_type": "microschool",
+      "name": "Maryland Micro-School & Pod Kit",
+      "url": "https://homeschoolstartguide.com/us/maryland/microschool/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Maryland",
+      "guide_type": "portfolio",
+      "name": "Maryland Portfolio & Assessment Templates",
+      "url": "https://homeschoolstartguide.com/us/maryland/portfolio/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Massachusetts",
+      "guide_type": "withdrawal",
+      "name": "Massachusetts Legal Withdrawal Blueprint",
+      "url": "https://homeschoolstartguide.com/us/massachusetts/withdrawal/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Massachusetts",
+      "guide_type": "microschool",
+      "name": "Massachusetts Micro-School & Pod Kit",
+      "url": "https://homeschoolstartguide.com/us/massachusetts/microschool/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Massachusetts",
+      "guide_type": "portfolio",
+      "name": "Massachusetts Portfolio & Assessment Templates",
+      "url": "https://homeschoolstartguide.com/us/massachusetts/portfolio/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Michigan",
+      "guide_type": "withdrawal",
+      "name": "Michigan Legal Withdrawal Blueprint",
+      "url": "https://homeschoolstartguide.com/us/michigan/withdrawal/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Michigan",
+      "guide_type": "microschool",
+      "name": "Michigan Micro-School & Pod Kit",
+      "url": "https://homeschoolstartguide.com/us/michigan/microschool/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Minnesota",
+      "guide_type": "school-choice",
+      "name": "Minnesota K-12 Education Credit & Subtraction Guide for Homeschoolers",
+      "url": "https://homeschoolstartguide.com/us/minnesota/school-choice/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Minnesota",
+      "guide_type": "withdrawal",
+      "name": "Minnesota Legal Withdrawal Blueprint",
+      "url": "https://homeschoolstartguide.com/us/minnesota/withdrawal/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Minnesota",
+      "guide_type": "microschool",
+      "name": "Minnesota Micro-School & Pod Kit",
+      "url": "https://homeschoolstartguide.com/us/minnesota/microschool/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Minnesota",
+      "guide_type": "portfolio",
+      "name": "Minnesota Portfolio & Assessment Templates",
+      "url": "https://homeschoolstartguide.com/us/minnesota/portfolio/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Mississippi",
+      "guide_type": "withdrawal",
+      "name": "Mississippi Legal Withdrawal Blueprint",
+      "url": "https://homeschoolstartguide.com/us/mississippi/withdrawal/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Mississippi",
+      "guide_type": "microschool",
+      "name": "Mississippi Micro-School & Pod Kit",
+      "url": "https://homeschoolstartguide.com/us/mississippi/microschool/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Missouri",
+      "guide_type": "withdrawal",
+      "name": "Missouri Legal Withdrawal Blueprint",
+      "url": "https://homeschoolstartguide.com/us/missouri/withdrawal/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Missouri",
+      "guide_type": "school-choice",
+      "name": "Missouri MOScholars Scholarship Parent Guide",
+      "url": "https://homeschoolstartguide.com/us/missouri/school-choice/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Missouri",
+      "guide_type": "microschool",
+      "name": "Missouri Micro-School & Pod Kit",
+      "url": "https://homeschoolstartguide.com/us/missouri/microschool/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Missouri",
+      "guide_type": "portfolio",
+      "name": "Missouri Portfolio & Assessment Templates",
+      "url": "https://homeschoolstartguide.com/us/missouri/portfolio/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Montana",
+      "guide_type": "withdrawal",
+      "name": "Montana Legal Withdrawal Blueprint",
+      "url": "https://homeschoolstartguide.com/us/montana/withdrawal/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Montana",
+      "guide_type": "microschool",
+      "name": "Montana Micro-School & Pod Kit",
+      "url": "https://homeschoolstartguide.com/us/montana/microschool/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Montana",
+      "guide_type": "school-choice",
+      "name": "Montana Special Needs ESA & Tax-Credit Scholarship Parent Guide",
+      "url": "https://homeschoolstartguide.com/us/montana/school-choice/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "National",
+      "guide_type": "school-choice",
+      "name": "United States 529 Plans for Homeschool & K-12 Expenses Guide",
+      "url": "https://homeschoolstartguide.com/us/529-homeschool/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "National",
+      "guide_type": "curriculum",
+      "name": "United States Curriculum Matching Matrix",
+      "url": "https://homeschoolstartguide.com/us/curriculum/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "National",
+      "guide_type": "school-choice",
+      "name": "United States Federal Tax-Credit Scholarship Parent Guide",
+      "url": "https://homeschoolstartguide.com/us/federal-tax-credit-scholarship/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "National",
+      "guide_type": "high-school",
+      "name": "United States Homeschool Athletics & NCAA Eligibility Guide",
+      "url": "https://homeschoolstartguide.com/us/athletics-ncaa/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "National",
+      "guide_type": "high-school",
+      "name": "United States Homeschool College Application Kit",
+      "url": "https://homeschoolstartguide.com/us/college-applications/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "National",
+      "guide_type": "high-school",
+      "name": "United States Homeschool College Credit Guide (Dual Enrollment, CLEP & AP)",
+      "url": "https://homeschoolstartguide.com/us/college-credit/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "National",
+      "guide_type": "high-school",
+      "name": "United States Homeschool High School for Neurodivergent Teens (Accommodations, Transcripts & College)",
+      "url": "https://homeschoolstartguide.com/us/neurodivergent-high-school/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "National",
+      "guide_type": "high-school",
+      "name": "United States Homeschool Transcript & Diploma Kit",
+      "url": "https://homeschoolstartguide.com/us/transcript-diploma/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "National",
+      "guide_type": "socialization",
+      "name": "United States Socialization & Extracurricular Playbook",
+      "url": "https://homeschoolstartguide.com/us/socialization/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "National",
+      "guide_type": "university",
+      "name": "United States University Admissions Framework",
+      "url": "https://homeschoolstartguide.com/us/university/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Nebraska",
+      "guide_type": "withdrawal",
+      "name": "Nebraska Legal Withdrawal Blueprint",
+      "url": "https://homeschoolstartguide.com/us/nebraska/withdrawal/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Nebraska",
+      "guide_type": "microschool",
+      "name": "Nebraska Micro-School & Pod Kit",
+      "url": "https://homeschoolstartguide.com/us/nebraska/microschool/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Nevada",
+      "guide_type": "withdrawal",
+      "name": "Nevada Legal Withdrawal Blueprint",
+      "url": "https://homeschoolstartguide.com/us/nevada/withdrawal/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Nevada",
+      "guide_type": "microschool",
+      "name": "Nevada Micro-School & Pod Kit",
+      "url": "https://homeschoolstartguide.com/us/nevada/microschool/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "New Hampshire",
+      "guide_type": "school-choice",
+      "name": "New Hampshire Education Freedom Account (EFA) Parent Guide",
+      "url": "https://homeschoolstartguide.com/us/new-hampshire/school-choice/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "New Hampshire",
+      "guide_type": "withdrawal",
+      "name": "New Hampshire Legal Withdrawal Blueprint",
+      "url": "https://homeschoolstartguide.com/us/new-hampshire/withdrawal/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "New Hampshire",
+      "guide_type": "microschool",
+      "name": "New Hampshire Micro-School & Pod Kit",
+      "url": "https://homeschoolstartguide.com/us/new-hampshire/microschool/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "New Hampshire",
+      "guide_type": "portfolio",
+      "name": "New Hampshire Portfolio & Assessment Templates",
+      "url": "https://homeschoolstartguide.com/us/new-hampshire/portfolio/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "New Jersey",
+      "guide_type": "withdrawal",
+      "name": "New Jersey Legal Withdrawal Blueprint",
+      "url": "https://homeschoolstartguide.com/us/new-jersey/withdrawal/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "New Jersey",
+      "guide_type": "microschool",
+      "name": "New Jersey Micro-School & Pod Kit",
+      "url": "https://homeschoolstartguide.com/us/new-jersey/microschool/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "New Mexico",
+      "guide_type": "withdrawal",
+      "name": "New Mexico Legal Withdrawal Blueprint",
+      "url": "https://homeschoolstartguide.com/us/new-mexico/withdrawal/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "New Mexico",
+      "guide_type": "microschool",
+      "name": "New Mexico Micro-School & Pod Kit",
+      "url": "https://homeschoolstartguide.com/us/new-mexico/microschool/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "New York",
+      "guide_type": "neurodivergent",
+      "name": "New York Homeschooling a Child with Special Needs Guide (IEPs, IESPs & the June 1 Deadline)",
+      "url": "https://homeschoolstartguide.com/us/new-york/special-needs-homeschooling/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "New York",
+      "guide_type": "withdrawal",
+      "name": "New York Legal Withdrawal Blueprint",
+      "url": "https://homeschoolstartguide.com/us/new-york/withdrawal/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "New York",
+      "guide_type": "microschool",
+      "name": "New York Micro-School & Pod Kit",
+      "url": "https://homeschoolstartguide.com/us/new-york/microschool/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "New York",
+      "guide_type": "portfolio",
+      "name": "New York Portfolio & Assessment Templates",
+      "url": "https://homeschoolstartguide.com/us/new-york/portfolio/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "North Carolina",
+      "guide_type": "withdrawal",
+      "name": "North Carolina Legal Withdrawal Blueprint",
+      "url": "https://homeschoolstartguide.com/us/north-carolina/withdrawal/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "North Carolina",
+      "guide_type": "microschool",
+      "name": "North Carolina Micro-School & Pod Kit",
+      "url": "https://homeschoolstartguide.com/us/north-carolina/microschool/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "North Carolina",
+      "guide_type": "school-choice",
+      "name": "North Carolina Opportunity Scholarship & ESA+ Parent Guide",
+      "url": "https://homeschoolstartguide.com/us/north-carolina/school-choice/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "North Carolina",
+      "guide_type": "portfolio",
+      "name": "North Carolina Portfolio & Assessment Templates",
+      "url": "https://homeschoolstartguide.com/us/north-carolina/portfolio/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "North Dakota",
+      "guide_type": "withdrawal",
+      "name": "North Dakota Legal Withdrawal Blueprint",
+      "url": "https://homeschoolstartguide.com/us/north-dakota/withdrawal/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "North Dakota",
+      "guide_type": "microschool",
+      "name": "North Dakota Micro-School & Pod Kit",
+      "url": "https://homeschoolstartguide.com/us/north-dakota/microschool/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "North Dakota",
+      "guide_type": "portfolio",
+      "name": "North Dakota Portfolio & Assessment Templates",
+      "url": "https://homeschoolstartguide.com/us/north-dakota/portfolio/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Ohio",
+      "guide_type": "neurodivergent",
+      "name": "Ohio Homeschooling a Child with Special Needs Guide (IEPs, Autism & Jon Peterson Scholarships)",
+      "url": "https://homeschoolstartguide.com/us/ohio/special-needs-homeschooling/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Ohio",
+      "guide_type": "withdrawal",
+      "name": "Ohio Legal Withdrawal Blueprint",
+      "url": "https://homeschoolstartguide.com/us/ohio/withdrawal/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Ohio",
+      "guide_type": "microschool",
+      "name": "Ohio Micro-School & Pod Kit",
+      "url": "https://homeschoolstartguide.com/us/ohio/microschool/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Ohio",
+      "guide_type": "portfolio",
+      "name": "Ohio Portfolio & Assessment Templates",
+      "url": "https://homeschoolstartguide.com/us/ohio/portfolio/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Ohio",
+      "guide_type": "attendance",
+      "name": "Ohio Truancy & Attendance Enforcement Guide",
+      "url": "https://homeschoolstartguide.com/us/ohio/truancy/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Oklahoma",
+      "guide_type": "withdrawal",
+      "name": "Oklahoma Legal Withdrawal Blueprint",
+      "url": "https://homeschoolstartguide.com/us/oklahoma/withdrawal/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Oklahoma",
+      "guide_type": "microschool",
+      "name": "Oklahoma Micro-School & Pod Kit",
+      "url": "https://homeschoolstartguide.com/us/oklahoma/microschool/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Oklahoma",
+      "guide_type": "school-choice",
+      "name": "Oklahoma Parental Choice Tax Credit Parent Guide",
+      "url": "https://homeschoolstartguide.com/us/oklahoma/school-choice/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Oregon",
+      "guide_type": "withdrawal",
+      "name": "Oregon Legal Withdrawal Blueprint",
+      "url": "https://homeschoolstartguide.com/us/oregon/withdrawal/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Oregon",
+      "guide_type": "microschool",
+      "name": "Oregon Micro-School & Pod Kit",
+      "url": "https://homeschoolstartguide.com/us/oregon/microschool/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Pennsylvania",
+      "guide_type": "neurodivergent",
+      "name": "Pennsylvania Homeschooling a Child with Special Needs Guide (Affidavit Approval, Evaluators & Services)",
+      "url": "https://homeschoolstartguide.com/us/pennsylvania/special-needs-homeschooling/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Pennsylvania",
+      "guide_type": "withdrawal",
+      "name": "Pennsylvania Legal Withdrawal Blueprint",
+      "url": "https://homeschoolstartguide.com/us/pennsylvania/withdrawal/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Pennsylvania",
+      "guide_type": "microschool",
+      "name": "Pennsylvania Micro-School & Pod Kit",
+      "url": "https://homeschoolstartguide.com/us/pennsylvania/microschool/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Pennsylvania",
+      "guide_type": "portfolio",
+      "name": "Pennsylvania Portfolio & Assessment Templates",
+      "url": "https://homeschoolstartguide.com/us/pennsylvania/portfolio/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Pennsylvania",
+      "guide_type": "attendance",
+      "name": "Pennsylvania Truancy & Attendance Enforcement Guide",
+      "url": "https://homeschoolstartguide.com/us/pennsylvania/truancy/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Rhode Island",
+      "guide_type": "withdrawal",
+      "name": "Rhode Island Legal Withdrawal Blueprint",
+      "url": "https://homeschoolstartguide.com/us/rhode-island/withdrawal/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Rhode Island",
+      "guide_type": "microschool",
+      "name": "Rhode Island Micro-School & Pod Kit",
+      "url": "https://homeschoolstartguide.com/us/rhode-island/microschool/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Rhode Island",
+      "guide_type": "portfolio",
+      "name": "Rhode Island Portfolio & Assessment Templates",
+      "url": "https://homeschoolstartguide.com/us/rhode-island/portfolio/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "South Carolina",
+      "guide_type": "school-choice",
+      "name": "South Carolina Education Scholarship Trust Fund (ESTF) Parent Guide",
+      "url": "https://homeschoolstartguide.com/us/south-carolina/school-choice/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "South Carolina",
+      "guide_type": "withdrawal",
+      "name": "South Carolina Legal Withdrawal Blueprint",
+      "url": "https://homeschoolstartguide.com/us/south-carolina/withdrawal/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "South Carolina",
+      "guide_type": "microschool",
+      "name": "South Carolina Micro-School & Pod Kit",
+      "url": "https://homeschoolstartguide.com/us/south-carolina/microschool/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "South Carolina",
+      "guide_type": "portfolio",
+      "name": "South Carolina Portfolio & Assessment Templates",
+      "url": "https://homeschoolstartguide.com/us/south-carolina/portfolio/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "South Dakota",
+      "guide_type": "withdrawal",
+      "name": "South Dakota Legal Withdrawal Blueprint",
+      "url": "https://homeschoolstartguide.com/us/south-dakota/withdrawal/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "South Dakota",
+      "guide_type": "microschool",
+      "name": "South Dakota Micro-School & Pod Kit",
+      "url": "https://homeschoolstartguide.com/us/south-dakota/microschool/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Tennessee",
+      "guide_type": "school-choice",
+      "name": "Tennessee Education Freedom Scholarship (EFS) Parent Guide",
+      "url": "https://homeschoolstartguide.com/us/tennessee/school-choice/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Tennessee",
+      "guide_type": "withdrawal",
+      "name": "Tennessee Legal Withdrawal Blueprint",
+      "url": "https://homeschoolstartguide.com/us/tennessee/withdrawal/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Tennessee",
+      "guide_type": "microschool",
+      "name": "Tennessee Micro-School & Pod Kit",
+      "url": "https://homeschoolstartguide.com/us/tennessee/microschool/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Texas",
+      "guide_type": "school-choice",
+      "name": "Texas Education Freedom Accounts (TEFA) Parent Guide",
+      "url": "https://homeschoolstartguide.com/us/texas/school-choice/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Texas",
+      "guide_type": "neurodivergent",
+      "name": "Texas Homeschooling a Child with Special Needs Guide (IEPs, Services & TEFA Disability Funding)",
+      "url": "https://homeschoolstartguide.com/us/texas/special-needs-homeschooling/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Texas",
+      "guide_type": "withdrawal",
+      "name": "Texas Legal Withdrawal Blueprint",
+      "url": "https://homeschoolstartguide.com/us/texas/withdrawal/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Texas",
+      "guide_type": "microschool",
+      "name": "Texas Micro-School & Pod Kit",
+      "url": "https://homeschoolstartguide.com/us/texas/microschool/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Texas",
+      "guide_type": "school-choice",
+      "name": "Texas TEFA Waitlist, Renewal & Year-Two Guide",
+      "url": "https://homeschoolstartguide.com/us/texas/tefa-renewal/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Texas",
+      "guide_type": "attendance",
+      "name": "Texas Truancy & Attendance Enforcement Guide",
+      "url": "https://homeschoolstartguide.com/us/texas/truancy/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Utah",
+      "guide_type": "school-choice",
+      "name": "Utah Fits All Scholarship Parent Guide",
+      "url": "https://homeschoolstartguide.com/us/utah/school-choice/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Utah",
+      "guide_type": "withdrawal",
+      "name": "Utah Legal Withdrawal Blueprint",
+      "url": "https://homeschoolstartguide.com/us/utah/withdrawal/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Utah",
+      "guide_type": "microschool",
+      "name": "Utah Micro-School & Pod Kit",
+      "url": "https://homeschoolstartguide.com/us/utah/microschool/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Vermont",
+      "guide_type": "withdrawal",
+      "name": "Vermont Legal Withdrawal Blueprint",
+      "url": "https://homeschoolstartguide.com/us/vermont/withdrawal/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Vermont",
+      "guide_type": "microschool",
+      "name": "Vermont Micro-School & Pod Kit",
+      "url": "https://homeschoolstartguide.com/us/vermont/microschool/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Vermont",
+      "guide_type": "portfolio",
+      "name": "Vermont Portfolio & Assessment Templates",
+      "url": "https://homeschoolstartguide.com/us/vermont/portfolio/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Virginia",
+      "guide_type": "neurodivergent",
+      "name": "Virginia Homeschooling a Child with Special Needs Guide (Home Instruction, Religious Exemption & Services)",
+      "url": "https://homeschoolstartguide.com/us/virginia/special-needs-homeschooling/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Virginia",
+      "guide_type": "withdrawal",
+      "name": "Virginia Legal Withdrawal Blueprint",
+      "url": "https://homeschoolstartguide.com/us/virginia/withdrawal/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Virginia",
+      "guide_type": "microschool",
+      "name": "Virginia Micro-School & Pod Kit",
+      "url": "https://homeschoolstartguide.com/us/virginia/microschool/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Virginia",
+      "guide_type": "portfolio",
+      "name": "Virginia Portfolio & Assessment Templates",
+      "url": "https://homeschoolstartguide.com/us/virginia/portfolio/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Washington",
+      "guide_type": "neurodivergent",
+      "name": "Washington Homeschooling a Child with Special Needs Guide (Ancillary Services & Part-Time Enrollment)",
+      "url": "https://homeschoolstartguide.com/us/washington/special-needs-homeschooling/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Washington",
+      "guide_type": "withdrawal",
+      "name": "Washington Legal Withdrawal Blueprint",
+      "url": "https://homeschoolstartguide.com/us/washington/withdrawal/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Washington",
+      "guide_type": "microschool",
+      "name": "Washington Micro-School & Pod Kit",
+      "url": "https://homeschoolstartguide.com/us/washington/microschool/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Washington",
+      "guide_type": "portfolio",
+      "name": "Washington Portfolio & Assessment Templates",
+      "url": "https://homeschoolstartguide.com/us/washington/portfolio/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "West Virginia",
+      "guide_type": "school-choice",
+      "name": "West Virginia Hope Scholarship Parent Guide",
+      "url": "https://homeschoolstartguide.com/us/west-virginia/school-choice/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "West Virginia",
+      "guide_type": "withdrawal",
+      "name": "West Virginia Legal Withdrawal Blueprint",
+      "url": "https://homeschoolstartguide.com/us/west-virginia/withdrawal/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "West Virginia",
+      "guide_type": "microschool",
+      "name": "West Virginia Micro-School & Pod Kit",
+      "url": "https://homeschoolstartguide.com/us/west-virginia/microschool/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "West Virginia",
+      "guide_type": "portfolio",
+      "name": "West Virginia Portfolio & Assessment Templates",
+      "url": "https://homeschoolstartguide.com/us/west-virginia/portfolio/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Wisconsin",
+      "guide_type": "withdrawal",
+      "name": "Wisconsin Legal Withdrawal Blueprint",
+      "url": "https://homeschoolstartguide.com/us/wisconsin/withdrawal/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Wisconsin",
+      "guide_type": "microschool",
+      "name": "Wisconsin Micro-School & Pod Kit",
+      "url": "https://homeschoolstartguide.com/us/wisconsin/microschool/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Wyoming",
+      "guide_type": "withdrawal",
+      "name": "Wyoming Legal Withdrawal Blueprint",
+      "url": "https://homeschoolstartguide.com/us/wyoming/withdrawal/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Wyoming",
+      "guide_type": "microschool",
+      "name": "Wyoming Micro-School & Pod Kit",
+      "url": "https://homeschoolstartguide.com/us/wyoming/microschool/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Wyoming",
+      "guide_type": "school-choice",
+      "name": "Wyoming Steamboat Legacy Scholarship (ESA) Parent Guide",
+      "url": "https://homeschoolstartguide.com/us/wyoming/school-choice/"
+    },
+    {
+      "country": "ZA",
+      "jurisdiction": "National",
+      "guide_type": "curriculum",
+      "name": "South Africa Curriculum Matching Matrix",
+      "url": "https://homeschoolstartguide.com/za/curriculum/"
+    },
+    {
+      "country": "ZA",
+      "jurisdiction": "National",
+      "guide_type": "socialization",
+      "name": "South Africa Socialization & Extracurricular Playbook",
+      "url": "https://homeschoolstartguide.com/za/socialization/"
+    },
+    {
+      "country": "ZA",
+      "jurisdiction": "National",
+      "guide_type": "university",
+      "name": "South Africa University Admissions Framework",
+      "url": "https://homeschoolstartguide.com/za/university/"
+    },
+    {
+      "country": "ZA",
+      "jurisdiction": "South Africa",
+      "guide_type": "withdrawal",
+      "name": "South Africa Legal Withdrawal Blueprint",
+      "url": "https://homeschoolstartguide.com/za/withdrawal/"
+    },
+    {
+      "country": "ZA",
+      "jurisdiction": "South Africa",
+      "guide_type": "microschool",
+      "name": "South Africa Micro-School & Pod Kit",
+      "url": "https://homeschoolstartguide.com/za/microschool/"
+    },
+    {
+      "country": "ZA",
+      "jurisdiction": "South Africa",
+      "guide_type": "portfolio",
+      "name": "South Africa Portfolio & Assessment Templates",
+      "url": "https://homeschoolstartguide.com/za/portfolio/"
+    }
+  ]
+}

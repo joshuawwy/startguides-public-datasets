@@ -1,0 +1,697 @@
+{
+  "umbrella": "coverage",
+  "site_name": "Coverage Start Guide",
+  "domain": "coveragestartguide.com",
+  "canonical_directory": "https://coveragestartguide.com/blog/coverage-reference-directory-2026",
+  "updated": "2026-12-09",
+  "license": "CC-BY-4.0",
+  "record_count": 98,
+  "records": [
+    {
+      "country": "US",
+      "jurisdiction": "Alabama",
+      "guide_type": "renewal",
+      "name": "Alabama Medicaid Renewal: Lost Coverage, Reinstatement and Fair Hearings",
+      "url": "https://coveragestartguide.com/us/alabama/renewal/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Alaska",
+      "guide_type": "renewal",
+      "name": "Alaska Medicaid Renewal: Lost Coverage, Reinstatement and Fair Hearings",
+      "url": "https://coveragestartguide.com/us/alaska/renewal/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Alaska",
+      "guide_type": "work-requirement",
+      "name": "Alaska Medicaid Work Requirement: 80 Hours, Exemptions and Reporting",
+      "url": "https://coveragestartguide.com/us/alaska/work-requirement/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Arizona",
+      "guide_type": "renewal",
+      "name": "Arizona AHCCCS Renewal: Lost Coverage, Reinstatement and Fair Hearings",
+      "url": "https://coveragestartguide.com/us/arizona/renewal/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Arizona",
+      "guide_type": "work-requirement",
+      "name": "Arizona AHCCCS Work Requirement: 80 Hours, Exemptions and Reporting",
+      "url": "https://coveragestartguide.com/us/arizona/work-requirement/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Arkansas",
+      "guide_type": "renewal",
+      "name": "Arkansas Medicaid (ARHOME) Renewal: Lost Coverage, Reinstatement and Fair Hearings",
+      "url": "https://coveragestartguide.com/us/arkansas/renewal/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Arkansas",
+      "guide_type": "work-requirement",
+      "name": "Arkansas Medicaid (ARHOME) Work Requirement: 80 Hours, Exemptions and Reporting",
+      "url": "https://coveragestartguide.com/us/arkansas/work-requirement/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "California",
+      "guide_type": "renewal",
+      "name": "California Medi-Cal Renewal: Lost Coverage, Reinstatement and Fair Hearings",
+      "url": "https://coveragestartguide.com/us/california/renewal/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "California",
+      "guide_type": "work-requirement",
+      "name": "California Medi-Cal Work Requirement: 80 Hours, Exemptions and Reporting",
+      "url": "https://coveragestartguide.com/us/california/work-requirement/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Colorado",
+      "guide_type": "renewal",
+      "name": "Colorado Medicaid (Health First Colorado) Renewal: Lost Coverage, Reinstatement and Fair Hearings",
+      "url": "https://coveragestartguide.com/us/colorado/renewal/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Colorado",
+      "guide_type": "work-requirement",
+      "name": "Colorado Medicaid (Health First Colorado) Work Requirement: 80 Hours, Exemptions and Reporting",
+      "url": "https://coveragestartguide.com/us/colorado/work-requirement/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Connecticut",
+      "guide_type": "renewal",
+      "name": "Connecticut HUSKY Health Renewal: Lost Coverage, Reinstatement and Fair Hearings",
+      "url": "https://coveragestartguide.com/us/connecticut/renewal/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Connecticut",
+      "guide_type": "work-requirement",
+      "name": "Connecticut HUSKY Health Work Requirement: 80 Hours, Exemptions and Reporting",
+      "url": "https://coveragestartguide.com/us/connecticut/work-requirement/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Delaware",
+      "guide_type": "renewal",
+      "name": "Delaware Medicaid Renewal: Lost Coverage, Reinstatement and Fair Hearings",
+      "url": "https://coveragestartguide.com/us/delaware/renewal/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Delaware",
+      "guide_type": "work-requirement",
+      "name": "Delaware Medicaid Work Requirement: 80 Hours, Exemptions and Reporting",
+      "url": "https://coveragestartguide.com/us/delaware/work-requirement/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "District of Columbia",
+      "guide_type": "renewal",
+      "name": "DC Medicaid Renewal: Lost Coverage, Reinstatement and Fair Hearings",
+      "url": "https://coveragestartguide.com/us/district-of-columbia/renewal/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "District of Columbia",
+      "guide_type": "work-requirement",
+      "name": "DC Medicaid Work Requirement: 80 Hours, Exemptions and Reporting",
+      "url": "https://coveragestartguide.com/us/district-of-columbia/work-requirement/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Florida",
+      "guide_type": "renewal",
+      "name": "Florida Medicaid Renewal: Lost Coverage, Reinstatement and Fair Hearings",
+      "url": "https://coveragestartguide.com/us/florida/renewal/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Georgia",
+      "guide_type": "renewal",
+      "name": "Georgia Medicaid Renewal: Lost Coverage, Reinstatement and Fair Hearings",
+      "url": "https://coveragestartguide.com/us/georgia/renewal/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Georgia",
+      "guide_type": "work-requirement",
+      "name": "Georgia Pathways Work Requirement: 80 Hours, Exemptions and Reporting",
+      "url": "https://coveragestartguide.com/us/georgia/work-requirement/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Hawaii",
+      "guide_type": "renewal",
+      "name": "Hawaii Med-QUEST Renewal: Lost Coverage, Reinstatement and Fair Hearings",
+      "url": "https://coveragestartguide.com/us/hawaii/renewal/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Hawaii",
+      "guide_type": "work-requirement",
+      "name": "Hawaii Med-QUEST Work Requirement: 80 Hours, Exemptions and Reporting",
+      "url": "https://coveragestartguide.com/us/hawaii/work-requirement/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Idaho",
+      "guide_type": "renewal",
+      "name": "Idaho Medicaid Renewal: Lost Coverage, Reinstatement and Fair Hearings",
+      "url": "https://coveragestartguide.com/us/idaho/renewal/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Idaho",
+      "guide_type": "work-requirement",
+      "name": "Idaho Medicaid Work Requirement: 80 Hours, Exemptions and Reporting",
+      "url": "https://coveragestartguide.com/us/idaho/work-requirement/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Illinois",
+      "guide_type": "renewal",
+      "name": "Illinois Medicaid Renewal: Lost Coverage, Reinstatement and Fair Hearings",
+      "url": "https://coveragestartguide.com/us/illinois/renewal/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Illinois",
+      "guide_type": "work-requirement",
+      "name": "Illinois Medicaid Work Requirement: 80 Hours, Exemptions and Reporting",
+      "url": "https://coveragestartguide.com/us/illinois/work-requirement/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Indiana",
+      "guide_type": "work-requirement",
+      "name": "Healthy Indiana Plan (HIP) Work Requirement: 80 Hours, Exemptions and Reporting",
+      "url": "https://coveragestartguide.com/us/indiana/work-requirement/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Indiana",
+      "guide_type": "renewal",
+      "name": "Indiana Medicaid Renewal: Lost Coverage, Reinstatement and Fair Hearings",
+      "url": "https://coveragestartguide.com/us/indiana/renewal/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Iowa",
+      "guide_type": "renewal",
+      "name": "Iowa Medicaid Renewal: Lost Coverage, Reinstatement and Fair Hearings",
+      "url": "https://coveragestartguide.com/us/iowa/renewal/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Iowa",
+      "guide_type": "work-requirement",
+      "name": "Iowa Medicaid Work Requirement: 80 Hours, Exemptions and Reporting",
+      "url": "https://coveragestartguide.com/us/iowa/work-requirement/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Kansas",
+      "guide_type": "renewal",
+      "name": "KanCare (Kansas Medicaid) Renewal: Lost Coverage, Reinstatement and Fair Hearings",
+      "url": "https://coveragestartguide.com/us/kansas/renewal/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Kentucky",
+      "guide_type": "renewal",
+      "name": "Kentucky Medicaid Renewal: Lost Coverage, Reinstatement and Fair Hearings",
+      "url": "https://coveragestartguide.com/us/kentucky/renewal/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Kentucky",
+      "guide_type": "work-requirement",
+      "name": "Kentucky Medicaid Work Requirement: 80 Hours, Exemptions and Reporting",
+      "url": "https://coveragestartguide.com/us/kentucky/work-requirement/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Louisiana",
+      "guide_type": "renewal",
+      "name": "Louisiana Medicaid Renewal: Lost Coverage, Reinstatement and Fair Hearings",
+      "url": "https://coveragestartguide.com/us/louisiana/renewal/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Louisiana",
+      "guide_type": "work-requirement",
+      "name": "Louisiana Medicaid Work Requirement: 80 Hours, Exemptions and Reporting",
+      "url": "https://coveragestartguide.com/us/louisiana/work-requirement/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Maine",
+      "guide_type": "renewal",
+      "name": "MaineCare (Maine Medicaid) Renewal: Lost Coverage, Reinstatement and Fair Hearings",
+      "url": "https://coveragestartguide.com/us/maine/renewal/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Maine",
+      "guide_type": "work-requirement",
+      "name": "MaineCare (Maine Medicaid) Work Requirement: 80 Hours, Exemptions and Reporting",
+      "url": "https://coveragestartguide.com/us/maine/work-requirement/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Maryland",
+      "guide_type": "renewal",
+      "name": "Maryland Medicaid Renewal: Lost Coverage, Reinstatement and Fair Hearings",
+      "url": "https://coveragestartguide.com/us/maryland/renewal/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Maryland",
+      "guide_type": "work-requirement",
+      "name": "Maryland Medicaid Work Requirement: 80 Hours, Exemptions and Reporting",
+      "url": "https://coveragestartguide.com/us/maryland/work-requirement/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Massachusetts",
+      "guide_type": "renewal",
+      "name": "MassHealth (Massachusetts) Renewal: Lost Coverage, Reinstatement and Fair Hearings",
+      "url": "https://coveragestartguide.com/us/massachusetts/renewal/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Massachusetts",
+      "guide_type": "work-requirement",
+      "name": "MassHealth (Massachusetts) Work Requirement: 80 Hours, Exemptions and Reporting",
+      "url": "https://coveragestartguide.com/us/massachusetts/work-requirement/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Michigan",
+      "guide_type": "work-requirement",
+      "name": "Healthy Michigan Plan Work Requirement: 80 Hours, Exemptions and Reporting",
+      "url": "https://coveragestartguide.com/us/michigan/work-requirement/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Michigan",
+      "guide_type": "renewal",
+      "name": "Michigan Medicaid Renewal: Lost Coverage, Reinstatement and Fair Hearings",
+      "url": "https://coveragestartguide.com/us/michigan/renewal/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Minnesota",
+      "guide_type": "renewal",
+      "name": "Minnesota Medical Assistance Renewal: Lost Coverage, Reinstatement and Fair Hearings",
+      "url": "https://coveragestartguide.com/us/minnesota/renewal/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Minnesota",
+      "guide_type": "work-requirement",
+      "name": "Minnesota Medical Assistance Work Requirement: 80 Hours, Exemptions and Reporting",
+      "url": "https://coveragestartguide.com/us/minnesota/work-requirement/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Mississippi",
+      "guide_type": "renewal",
+      "name": "Mississippi Medicaid Renewal: Lost Coverage, Reinstatement and Fair Hearings",
+      "url": "https://coveragestartguide.com/us/mississippi/renewal/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Missouri",
+      "guide_type": "renewal",
+      "name": "Missouri MO HealthNet Renewal: Lost Coverage, Reinstatement and Fair Hearings",
+      "url": "https://coveragestartguide.com/us/missouri/renewal/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Missouri",
+      "guide_type": "work-requirement",
+      "name": "Missouri MO HealthNet Work Requirement: 80 Hours, Exemptions and Reporting",
+      "url": "https://coveragestartguide.com/us/missouri/work-requirement/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Montana",
+      "guide_type": "renewal",
+      "name": "Montana Medicaid Renewal: Lost Coverage, Reinstatement and Fair Hearings",
+      "url": "https://coveragestartguide.com/us/montana/renewal/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Montana",
+      "guide_type": "work-requirement",
+      "name": "Montana Medicaid Work Requirement: 80 Hours, Exemptions and Reporting",
+      "url": "https://coveragestartguide.com/us/montana/work-requirement/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Nebraska",
+      "guide_type": "renewal",
+      "name": "Nebraska Medicaid (Heritage Health Adult) Renewal: Lost Coverage, Reinstatement and Fair Hearings",
+      "url": "https://coveragestartguide.com/us/nebraska/renewal/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Nebraska",
+      "guide_type": "work-requirement",
+      "name": "Nebraska Medicaid (Heritage Health Adult) Work Requirement: 80 Hours, Exemptions and Reporting",
+      "url": "https://coveragestartguide.com/us/nebraska/work-requirement/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Nevada",
+      "guide_type": "renewal",
+      "name": "Nevada Medicaid Renewal: Lost Coverage, Reinstatement and Fair Hearings",
+      "url": "https://coveragestartguide.com/us/nevada/renewal/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Nevada",
+      "guide_type": "work-requirement",
+      "name": "Nevada Medicaid Work Requirement: 80 Hours, Exemptions and Reporting",
+      "url": "https://coveragestartguide.com/us/nevada/work-requirement/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "New Hampshire",
+      "guide_type": "renewal",
+      "name": "New Hampshire Medicaid (Granite Advantage) Renewal: Lost Coverage, Reinstatement and Fair Hearings",
+      "url": "https://coveragestartguide.com/us/new-hampshire/renewal/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "New Hampshire",
+      "guide_type": "work-requirement",
+      "name": "New Hampshire Medicaid (Granite Advantage) Work Requirement: 80 Hours, Exemptions and Reporting",
+      "url": "https://coveragestartguide.com/us/new-hampshire/work-requirement/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "New Jersey",
+      "guide_type": "renewal",
+      "name": "NJ FamilyCare Renewal: Lost Coverage, Reinstatement and Fair Hearings",
+      "url": "https://coveragestartguide.com/us/new-jersey/renewal/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "New Jersey",
+      "guide_type": "work-requirement",
+      "name": "NJ FamilyCare Work Requirement: 80 Hours, Exemptions and Reporting",
+      "url": "https://coveragestartguide.com/us/new-jersey/work-requirement/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "New Mexico",
+      "guide_type": "renewal",
+      "name": "New Mexico Medicaid (Turquoise Care) Renewal: Lost Coverage, Reinstatement and Fair Hearings",
+      "url": "https://coveragestartguide.com/us/new-mexico/renewal/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "New Mexico",
+      "guide_type": "work-requirement",
+      "name": "New Mexico Medicaid (Turquoise Care) Work Requirement: 80 Hours, Exemptions and Reporting",
+      "url": "https://coveragestartguide.com/us/new-mexico/work-requirement/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "New York",
+      "guide_type": "renewal",
+      "name": "New York Medicaid Renewal: Lost Coverage, Reinstatement and Fair Hearings",
+      "url": "https://coveragestartguide.com/us/new-york/renewal/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "New York",
+      "guide_type": "work-requirement",
+      "name": "New York Medicaid Work Requirement: 80 Hours, Exemptions and Reporting",
+      "url": "https://coveragestartguide.com/us/new-york/work-requirement/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "North Carolina",
+      "guide_type": "renewal",
+      "name": "NC Medicaid Renewal: Lost Coverage, Reinstatement and Fair Hearings",
+      "url": "https://coveragestartguide.com/us/north-carolina/renewal/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "North Carolina",
+      "guide_type": "work-requirement",
+      "name": "NC Medicaid Work Requirement: 80 Hours, Exemptions and Reporting",
+      "url": "https://coveragestartguide.com/us/north-carolina/work-requirement/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "North Dakota",
+      "guide_type": "renewal",
+      "name": "North Dakota Medicaid Renewal: Lost Coverage, Reinstatement and Fair Hearings",
+      "url": "https://coveragestartguide.com/us/north-dakota/renewal/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "North Dakota",
+      "guide_type": "work-requirement",
+      "name": "North Dakota Medicaid Work Requirement: 80 Hours, Exemptions and Reporting",
+      "url": "https://coveragestartguide.com/us/north-dakota/work-requirement/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Ohio",
+      "guide_type": "renewal",
+      "name": "Ohio Medicaid Renewal: Lost Coverage, Reinstatement and Fair Hearings",
+      "url": "https://coveragestartguide.com/us/ohio/renewal/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Ohio",
+      "guide_type": "work-requirement",
+      "name": "Ohio Medicaid Work Requirement: 80 Hours, Exemptions and Reporting",
+      "url": "https://coveragestartguide.com/us/ohio/work-requirement/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Oklahoma",
+      "guide_type": "renewal",
+      "name": "Oklahoma SoonerCare Renewal: Lost Coverage, Reinstatement and Fair Hearings",
+      "url": "https://coveragestartguide.com/us/oklahoma/renewal/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Oklahoma",
+      "guide_type": "work-requirement",
+      "name": "Oklahoma SoonerCare Work Requirement: 80 Hours, Exemptions and Reporting",
+      "url": "https://coveragestartguide.com/us/oklahoma/work-requirement/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Oregon",
+      "guide_type": "renewal",
+      "name": "Oregon Health Plan (OHP) Renewal: Lost Coverage, Reinstatement and Fair Hearings",
+      "url": "https://coveragestartguide.com/us/oregon/renewal/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Oregon",
+      "guide_type": "work-requirement",
+      "name": "Oregon Health Plan (OHP) Work Requirement: 80 Hours, Exemptions and Reporting",
+      "url": "https://coveragestartguide.com/us/oregon/work-requirement/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Pennsylvania",
+      "guide_type": "renewal",
+      "name": "Pennsylvania Medicaid (Medical Assistance) Renewal: Lost Coverage, Reinstatement and Fair Hearings",
+      "url": "https://coveragestartguide.com/us/pennsylvania/renewal/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Pennsylvania",
+      "guide_type": "work-requirement",
+      "name": "Pennsylvania Medicaid (Medical Assistance) Work Requirement: 80 Hours, Exemptions and Reporting",
+      "url": "https://coveragestartguide.com/us/pennsylvania/work-requirement/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Rhode Island",
+      "guide_type": "renewal",
+      "name": "Rhode Island Medicaid Renewal: Lost Coverage, Reinstatement and Fair Hearings",
+      "url": "https://coveragestartguide.com/us/rhode-island/renewal/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Rhode Island",
+      "guide_type": "work-requirement",
+      "name": "Rhode Island Medicaid Work Requirement: 80 Hours, Exemptions and Reporting",
+      "url": "https://coveragestartguide.com/us/rhode-island/work-requirement/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "South Carolina",
+      "guide_type": "renewal",
+      "name": "South Carolina Healthy Connections Medicaid Renewal: Lost Coverage, Reinstatement and Fair Hearings",
+      "url": "https://coveragestartguide.com/us/south-carolina/renewal/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "South Dakota",
+      "guide_type": "renewal",
+      "name": "South Dakota Medicaid Renewal: Lost Coverage, Reinstatement and Fair Hearings",
+      "url": "https://coveragestartguide.com/us/south-dakota/renewal/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "South Dakota",
+      "guide_type": "work-requirement",
+      "name": "South Dakota Medicaid Work Requirement: 80 Hours, Exemptions and Reporting",
+      "url": "https://coveragestartguide.com/us/south-dakota/work-requirement/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Tennessee",
+      "guide_type": "renewal",
+      "name": "TennCare (Tennessee) Renewal: Lost Coverage, Reinstatement and Fair Hearings",
+      "url": "https://coveragestartguide.com/us/tennessee/renewal/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Texas",
+      "guide_type": "renewal",
+      "name": "Texas Medicaid Renewal: Lost Coverage, Reinstatement and Fair Hearings",
+      "url": "https://coveragestartguide.com/us/texas/renewal/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "United States",
+      "guide_type": "work-requirement",
+      "name": "Medicaid Work Requirement Exemptions: Medically Frail, Caregivers, Students and More",
+      "url": "https://coveragestartguide.com/us/work-requirement-exemptions/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "United States",
+      "guide_type": "coverage-change",
+      "name": "Moving to Another State on Medicaid: Closing, Reapplying and Avoiding a Coverage Gap",
+      "url": "https://coveragestartguide.com/us/moving-states/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "United States",
+      "guide_type": "work-requirement",
+      "name": "Proving 80 Hours a Month for Medicaid: What Counts and How to Report It",
+      "url": "https://coveragestartguide.com/us/proving-work-hours/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "United States",
+      "guide_type": "coverage-change",
+      "name": "When One Adult Loses Medicaid: What Happens to the Rest of the Family",
+      "url": "https://coveragestartguide.com/us/family-coverage-loss/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Utah",
+      "guide_type": "renewal",
+      "name": "Utah Medicaid Renewal: Lost Coverage, Reinstatement and Fair Hearings",
+      "url": "https://coveragestartguide.com/us/utah/renewal/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Utah",
+      "guide_type": "work-requirement",
+      "name": "Utah Medicaid Work Requirement: 80 Hours, Exemptions and Reporting",
+      "url": "https://coveragestartguide.com/us/utah/work-requirement/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Vermont",
+      "guide_type": "renewal",
+      "name": "Vermont Medicaid (Green Mountain Care) Renewal: Lost Coverage, Reinstatement and Fair Hearings",
+      "url": "https://coveragestartguide.com/us/vermont/renewal/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Vermont",
+      "guide_type": "work-requirement",
+      "name": "Vermont Medicaid (Green Mountain Care) Work Requirement: 80 Hours, Exemptions and Reporting",
+      "url": "https://coveragestartguide.com/us/vermont/work-requirement/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Virginia",
+      "guide_type": "renewal",
+      "name": "Virginia Medicaid (Cardinal Care) Renewal: Lost Coverage, Reinstatement and Fair Hearings",
+      "url": "https://coveragestartguide.com/us/virginia/renewal/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Virginia",
+      "guide_type": "work-requirement",
+      "name": "Virginia Medicaid (Cardinal Care) Work Requirement: 80 Hours, Exemptions and Reporting",
+      "url": "https://coveragestartguide.com/us/virginia/work-requirement/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Washington",
+      "guide_type": "renewal",
+      "name": "Washington Apple Health Renewal: Lost Coverage, Reinstatement and Fair Hearings",
+      "url": "https://coveragestartguide.com/us/washington/renewal/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Washington",
+      "guide_type": "work-requirement",
+      "name": "Washington Apple Health Work Requirement: 80 Hours, Exemptions and Reporting",
+      "url": "https://coveragestartguide.com/us/washington/work-requirement/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "West Virginia",
+      "guide_type": "renewal",
+      "name": "West Virginia Medicaid Renewal: Lost Coverage, Reinstatement and Fair Hearings",
+      "url": "https://coveragestartguide.com/us/west-virginia/renewal/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "West Virginia",
+      "guide_type": "work-requirement",
+      "name": "West Virginia Medicaid Work Requirement: 80 Hours, Exemptions and Reporting",
+      "url": "https://coveragestartguide.com/us/west-virginia/work-requirement/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Wisconsin",
+      "guide_type": "renewal",
+      "name": "Wisconsin BadgerCare Plus Renewal: Lost Coverage, Reinstatement and Fair Hearings",
+      "url": "https://coveragestartguide.com/us/wisconsin/renewal/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Wisconsin",
+      "guide_type": "work-requirement",
+      "name": "Wisconsin BadgerCare Plus Work Requirement: 80 Hours, Exemptions and Reporting",
+      "url": "https://coveragestartguide.com/us/wisconsin/work-requirement/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Wyoming",
+      "guide_type": "renewal",
+      "name": "Wyoming Medicaid Renewal: Lost Coverage, Reinstatement and Fair Hearings",
+      "url": "https://coveragestartguide.com/us/wyoming/renewal/"
+    }
+  ]
+}

@@ -1,0 +1,774 @@
+{
+  "umbrella": "financial-aid",
+  "site_name": "Financial Aid Start Guide",
+  "domain": "financialaidstartguide.com",
+  "canonical_directory": "https://financialaidstartguide.com/blog/financial-aid-reference-directory-2026",
+  "updated": "2026-12-09",
+  "license": "CC-BY-4.0",
+  "record_count": 109,
+  "records": [
+    {
+      "country": "AU",
+      "jurisdiction": "Australia",
+      "guide_type": "student-finance",
+      "name": "ABSTUDY: Support for Aboriginal and Torres Strait Islander Students",
+      "url": "https://financialaidstartguide.com/au/abstudy/"
+    },
+    {
+      "country": "AU",
+      "jurisdiction": "Australia",
+      "guide_type": "student-finance",
+      "name": "Austudy for Students 25 and Over: Eligibility, Income Tests and Claiming",
+      "url": "https://financialaidstartguide.com/au/austudy/"
+    },
+    {
+      "country": "AU",
+      "jurisdiction": "Australia",
+      "guide_type": "student-finance",
+      "name": "Centrelink Student Payment Debts and Reviews: Youth Allowance, Austudy and ABSTUDY",
+      "url": "https://financialaidstartguide.com/au/student-payment-debts-reviews/"
+    },
+    {
+      "country": "AU",
+      "jurisdiction": "Australia",
+      "guide_type": "student-finance",
+      "name": "Commonwealth Prac Payment: Support During Mandatory Teaching, Nursing and Social Work Placements",
+      "url": "https://financialaidstartguide.com/au/commonwealth-prac-payment/"
+    },
+    {
+      "country": "AU",
+      "jurisdiction": "Australia",
+      "guide_type": "student-finance",
+      "name": "HECS-HELP and FEE-HELP: How HELP Loans, Indexation and Repayments Work",
+      "url": "https://financialaidstartguide.com/au/help-loans/"
+    },
+    {
+      "country": "AU",
+      "jurisdiction": "Australia",
+      "guide_type": "student-finance",
+      "name": "Youth Allowance Independence Tests: Qualifying as an Independent Student",
+      "url": "https://financialaidstartguide.com/au/youth-allowance-independence/"
+    },
+    {
+      "country": "AU",
+      "jurisdiction": "Australia",
+      "guide_type": "student-finance",
+      "name": "Youth Allowance for Dependent Students: The Parental Income and Assets Tests",
+      "url": "https://financialaidstartguide.com/au/youth-allowance-parental-income-test/"
+    },
+    {
+      "country": "CA",
+      "jurisdiction": "Alberta",
+      "guide_type": "student-finance",
+      "name": "Alberta Student Aid: Loans, Grants and Appeals",
+      "url": "https://financialaidstartguide.com/ca/alberta/alberta-student-aid/"
+    },
+    {
+      "country": "CA",
+      "jurisdiction": "British Columbia",
+      "guide_type": "student-finance",
+      "name": "StudentAid BC: Applying for Loans and Grants in British Columbia",
+      "url": "https://financialaidstartguide.com/ca/british-columbia/studentaid-bc/"
+    },
+    {
+      "country": "CA",
+      "jurisdiction": "Canada",
+      "guide_type": "student-finance",
+      "name": "Canada Student Grants and Loans: Federal Aid, Independent Status and Repayment Help",
+      "url": "https://financialaidstartguide.com/ca/canada-student-grants-loans/"
+    },
+    {
+      "country": "CA",
+      "jurisdiction": "Manitoba",
+      "guide_type": "student-finance",
+      "name": "Manitoba Student Aid: Loans, Grants and Appeals",
+      "url": "https://financialaidstartguide.com/ca/manitoba/manitoba-student-aid/"
+    },
+    {
+      "country": "CA",
+      "jurisdiction": "Ontario",
+      "guide_type": "student-finance",
+      "name": "OSAP Reviews and Appeals: Independent Status, Income Changes and Restrictions",
+      "url": "https://financialaidstartguide.com/ca/ontario/osap-reviews-appeals/"
+    },
+    {
+      "country": "CA",
+      "jurisdiction": "Ontario",
+      "guide_type": "student-finance",
+      "name": "OSAP in Ontario: Applying, Grants and Loans After the 2026 Changes",
+      "url": "https://financialaidstartguide.com/ca/ontario/osap/"
+    },
+    {
+      "country": "CA",
+      "jurisdiction": "Quebec",
+      "guide_type": "student-finance",
+      "name": "Quebec Aide financi\u00e8re aux \u00e9tudes: Loans and Bursaries Explained in English",
+      "url": "https://financialaidstartguide.com/ca/quebec/aide-financiere-aux-etudes/"
+    },
+    {
+      "country": "CA",
+      "jurisdiction": "Saskatchewan",
+      "guide_type": "student-finance",
+      "name": "Saskatchewan Student Loans and Grants: Applying and Appeals",
+      "url": "https://financialaidstartguide.com/ca/saskatchewan/student-loans/"
+    },
+    {
+      "country": "NZ",
+      "jurisdiction": "New Zealand",
+      "guide_type": "student-finance",
+      "name": "New Zealand Student Loans and Fees Free: Course Fees, Living Costs and Eligibility",
+      "url": "https://financialaidstartguide.com/nz/student-loan-fees-free/"
+    },
+    {
+      "country": "NZ",
+      "jurisdiction": "New Zealand",
+      "guide_type": "student-finance",
+      "name": "StudyLink Independent Circumstances Allowance: Applying Without Your Parents",
+      "url": "https://financialaidstartguide.com/nz/independent-circumstances/"
+    },
+    {
+      "country": "NZ",
+      "jurisdiction": "New Zealand",
+      "guide_type": "student-finance",
+      "name": "StudyLink Student Allowance: The Parental Income Test and Applying",
+      "url": "https://financialaidstartguide.com/nz/student-allowance/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "England",
+      "guide_type": "student-finance",
+      "name": "Applying to Student Finance England: Loans, Household Income and Evidence",
+      "url": "https://financialaidstartguide.com/uk/england/student-finance-application/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "England",
+      "guide_type": "student-finance",
+      "name": "Disabled Students' Allowance in England: Applying, Evidence and the Needs Assessment",
+      "url": "https://financialaidstartguide.com/uk/england/disabled-students-allowance/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "England",
+      "guide_type": "student-finance",
+      "name": "Estranged From Your Parents: Applying to Student Finance England as an Estranged Student",
+      "url": "https://financialaidstartguide.com/uk/england/estranged-student-finance/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "England",
+      "guide_type": "student-finance",
+      "name": "Independent Student Status for Student Finance England: Age, Self-Support and Care Leavers",
+      "url": "https://financialaidstartguide.com/uk/england/independent-student-finance/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "England",
+      "guide_type": "student-finance",
+      "name": "NHS Learning Support Fund: Grants for Nursing, Midwifery and Allied Health Students",
+      "url": "https://financialaidstartguide.com/uk/england/nhs-learning-support-fund/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "England",
+      "guide_type": "student-finance",
+      "name": "Postgraduate Master's and Doctoral Loans in England: Eligibility and Applying",
+      "url": "https://financialaidstartguide.com/uk/england/postgraduate-loans/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "England",
+      "guide_type": "student-finance",
+      "name": "Student Finance England Current Year Income Assessment: When Household Income Falls",
+      "url": "https://financialaidstartguide.com/uk/england/current-year-income-assessment/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "England",
+      "guide_type": "student-finance",
+      "name": "Student Finance England Overpayments: Why They Happen and How Repayment Works",
+      "url": "https://financialaidstartguide.com/uk/england/student-finance-overpayment/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "England",
+      "guide_type": "student-finance",
+      "name": "Student Finance England for Repeat Years, Previous Study and Changing Course",
+      "url": "https://financialaidstartguide.com/uk/england/repeat-year-previous-study/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "England",
+      "guide_type": "student-finance",
+      "name": "Student Parents in England: Parents' Learning Allowance, Childcare Grant and Adult Dependants' Grant",
+      "url": "https://financialaidstartguide.com/uk/england/student-parents-grants/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "Northern Ireland",
+      "guide_type": "student-finance",
+      "name": "Student Finance NI: Loans, Grants and Household Income in Northern Ireland",
+      "url": "https://financialaidstartguide.com/uk/northern-ireland/student-finance-ni/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "Scotland",
+      "guide_type": "student-finance",
+      "name": "SAAS Disabled Students' Allowance and Support for Student Parents in Scotland",
+      "url": "https://financialaidstartguide.com/uk/scotland/saas-dsa-dependants/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "Scotland",
+      "guide_type": "student-finance",
+      "name": "SAAS Student Funding in Scotland: Bursaries, Loans and Household Income",
+      "url": "https://financialaidstartguide.com/uk/scotland/saas-student-funding/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "Scotland",
+      "guide_type": "student-finance",
+      "name": "SAAS for Independent, Estranged and Care-Experienced Students in Scotland",
+      "url": "https://financialaidstartguide.com/uk/scotland/saas-independent-estranged/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "Wales",
+      "guide_type": "student-finance",
+      "name": "Student Finance Wales for Estranged and Independent Students",
+      "url": "https://financialaidstartguide.com/uk/wales/estranged-independent-student-finance/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "Wales",
+      "guide_type": "student-finance",
+      "name": "Student Finance Wales: Grants, Loans and Household Income",
+      "url": "https://financialaidstartguide.com/uk/wales/student-finance-wales/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Alabama",
+      "guide_type": "state-aid",
+      "name": "College Financial Aid in Alabama: State Grants, Deadlines and Appeals",
+      "url": "https://financialaidstartguide.com/us/alabama/state-financial-aid/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Alaska",
+      "guide_type": "state-aid",
+      "name": "College Financial Aid in Alaska: State Grants, Deadlines and Appeals",
+      "url": "https://financialaidstartguide.com/us/alaska/state-financial-aid/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Arizona",
+      "guide_type": "state-aid",
+      "name": "College Financial Aid in Arizona: State Grants, Deadlines and Appeals",
+      "url": "https://financialaidstartguide.com/us/arizona/state-financial-aid/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Arkansas",
+      "guide_type": "state-aid",
+      "name": "College Financial Aid in Arkansas: State Grants, Deadlines and Appeals",
+      "url": "https://financialaidstartguide.com/us/arkansas/state-financial-aid/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "California",
+      "guide_type": "state-aid",
+      "name": "California Dream Act Application: Cal Grant and State Aid for AB 540 Students",
+      "url": "https://financialaidstartguide.com/us/california/dream-act-application/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "California",
+      "guide_type": "state-aid",
+      "name": "College Financial Aid in California: State Grants, Deadlines and Appeals",
+      "url": "https://financialaidstartguide.com/us/california/state-financial-aid/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Colorado",
+      "guide_type": "state-aid",
+      "name": "College Financial Aid in Colorado: State Grants, Deadlines and Appeals",
+      "url": "https://financialaidstartguide.com/us/colorado/state-financial-aid/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Connecticut",
+      "guide_type": "state-aid",
+      "name": "College Financial Aid in Connecticut: State Grants, Deadlines and Appeals",
+      "url": "https://financialaidstartguide.com/us/connecticut/state-financial-aid/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Delaware",
+      "guide_type": "state-aid",
+      "name": "College Financial Aid in Delaware: State Grants, Deadlines and Appeals",
+      "url": "https://financialaidstartguide.com/us/delaware/state-financial-aid/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "District of Columbia",
+      "guide_type": "state-aid",
+      "name": "College Financial Aid in the District of Columbia: State Grants, Deadlines and Appeals",
+      "url": "https://financialaidstartguide.com/us/district-of-columbia/state-financial-aid/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Florida",
+      "guide_type": "state-aid",
+      "name": "College Financial Aid in Florida: State Grants, Deadlines and Appeals",
+      "url": "https://financialaidstartguide.com/us/florida/state-financial-aid/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Florida",
+      "guide_type": "state-aid",
+      "name": "Florida Bright Futures: Qualifying, Keeping and Restoring the Scholarship",
+      "url": "https://financialaidstartguide.com/us/florida/bright-futures/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Georgia",
+      "guide_type": "state-aid",
+      "name": "College Financial Aid in Georgia: State Grants, Deadlines and Appeals",
+      "url": "https://financialaidstartguide.com/us/georgia/state-financial-aid/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Georgia",
+      "guide_type": "state-aid",
+      "name": "Georgia HOPE and Zell Miller: Qualifying, Checkpoints and Regaining the Scholarship",
+      "url": "https://financialaidstartguide.com/us/georgia/hope-zell-miller/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Hawaii",
+      "guide_type": "state-aid",
+      "name": "College Financial Aid in Hawaii: State Grants, Deadlines and Appeals",
+      "url": "https://financialaidstartguide.com/us/hawaii/state-financial-aid/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Idaho",
+      "guide_type": "state-aid",
+      "name": "College Financial Aid in Idaho: State Grants, Deadlines and Appeals",
+      "url": "https://financialaidstartguide.com/us/idaho/state-financial-aid/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Illinois",
+      "guide_type": "state-aid",
+      "name": "College Financial Aid in Illinois: State Grants, Deadlines and Appeals",
+      "url": "https://financialaidstartguide.com/us/illinois/state-financial-aid/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Indiana",
+      "guide_type": "state-aid",
+      "name": "College Financial Aid in Indiana: State Grants, Deadlines and Appeals",
+      "url": "https://financialaidstartguide.com/us/indiana/state-financial-aid/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Iowa",
+      "guide_type": "state-aid",
+      "name": "College Financial Aid in Iowa: State Grants, Deadlines and Appeals",
+      "url": "https://financialaidstartguide.com/us/iowa/state-financial-aid/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Kansas",
+      "guide_type": "state-aid",
+      "name": "College Financial Aid in Kansas: State Grants, Deadlines and Appeals",
+      "url": "https://financialaidstartguide.com/us/kansas/state-financial-aid/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Kentucky",
+      "guide_type": "state-aid",
+      "name": "College Financial Aid in Kentucky: State Grants, Deadlines and Appeals",
+      "url": "https://financialaidstartguide.com/us/kentucky/state-financial-aid/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Louisiana",
+      "guide_type": "state-aid",
+      "name": "College Financial Aid in Louisiana: State Grants, Deadlines and Appeals",
+      "url": "https://financialaidstartguide.com/us/louisiana/state-financial-aid/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Maine",
+      "guide_type": "state-aid",
+      "name": "College Financial Aid in Maine: State Grants, Deadlines and Appeals",
+      "url": "https://financialaidstartguide.com/us/maine/state-financial-aid/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Maryland",
+      "guide_type": "state-aid",
+      "name": "College Financial Aid in Maryland: State Grants, Deadlines and Appeals",
+      "url": "https://financialaidstartguide.com/us/maryland/state-financial-aid/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Massachusetts",
+      "guide_type": "state-aid",
+      "name": "College Financial Aid in Massachusetts: State Grants, Deadlines and Appeals",
+      "url": "https://financialaidstartguide.com/us/massachusetts/state-financial-aid/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Michigan",
+      "guide_type": "state-aid",
+      "name": "College Financial Aid in Michigan: State Grants, Deadlines and Appeals",
+      "url": "https://financialaidstartguide.com/us/michigan/state-financial-aid/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Minnesota",
+      "guide_type": "state-aid",
+      "name": "College Financial Aid in Minnesota: State Grants, Deadlines and Appeals",
+      "url": "https://financialaidstartguide.com/us/minnesota/state-financial-aid/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Mississippi",
+      "guide_type": "state-aid",
+      "name": "College Financial Aid in Mississippi: State Grants, Deadlines and Appeals",
+      "url": "https://financialaidstartguide.com/us/mississippi/state-financial-aid/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Missouri",
+      "guide_type": "state-aid",
+      "name": "College Financial Aid in Missouri: State Grants, Deadlines and Appeals",
+      "url": "https://financialaidstartguide.com/us/missouri/state-financial-aid/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Montana",
+      "guide_type": "state-aid",
+      "name": "College Financial Aid in Montana: State Grants, Deadlines and Appeals",
+      "url": "https://financialaidstartguide.com/us/montana/state-financial-aid/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Nebraska",
+      "guide_type": "state-aid",
+      "name": "College Financial Aid in Nebraska: State Grants, Deadlines and Appeals",
+      "url": "https://financialaidstartguide.com/us/nebraska/state-financial-aid/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Nevada",
+      "guide_type": "state-aid",
+      "name": "College Financial Aid in Nevada: State Grants, Deadlines and Appeals",
+      "url": "https://financialaidstartguide.com/us/nevada/state-financial-aid/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "New Hampshire",
+      "guide_type": "state-aid",
+      "name": "College Financial Aid in New Hampshire: State Grants, Deadlines and Appeals",
+      "url": "https://financialaidstartguide.com/us/new-hampshire/state-financial-aid/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "New Jersey",
+      "guide_type": "state-aid",
+      "name": "College Financial Aid in New Jersey: State Grants, Deadlines and Appeals",
+      "url": "https://financialaidstartguide.com/us/new-jersey/state-financial-aid/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "New Mexico",
+      "guide_type": "state-aid",
+      "name": "College Financial Aid in New Mexico: State Grants, Deadlines and Appeals",
+      "url": "https://financialaidstartguide.com/us/new-mexico/state-financial-aid/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "New York",
+      "guide_type": "state-aid",
+      "name": "College Financial Aid in New York: State Grants, Deadlines and Appeals",
+      "url": "https://financialaidstartguide.com/us/new-york/state-financial-aid/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "North Carolina",
+      "guide_type": "state-aid",
+      "name": "College Financial Aid in North Carolina: State Grants, Deadlines and Appeals",
+      "url": "https://financialaidstartguide.com/us/north-carolina/state-financial-aid/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "North Dakota",
+      "guide_type": "state-aid",
+      "name": "College Financial Aid in North Dakota: State Grants, Deadlines and Appeals",
+      "url": "https://financialaidstartguide.com/us/north-dakota/state-financial-aid/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Ohio",
+      "guide_type": "state-aid",
+      "name": "College Financial Aid in Ohio: State Grants, Deadlines and Appeals",
+      "url": "https://financialaidstartguide.com/us/ohio/state-financial-aid/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Oklahoma",
+      "guide_type": "state-aid",
+      "name": "College Financial Aid in Oklahoma: State Grants, Deadlines and Appeals",
+      "url": "https://financialaidstartguide.com/us/oklahoma/state-financial-aid/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Oregon",
+      "guide_type": "state-aid",
+      "name": "College Financial Aid in Oregon: State Grants, Deadlines and Appeals",
+      "url": "https://financialaidstartguide.com/us/oregon/state-financial-aid/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Pennsylvania",
+      "guide_type": "state-aid",
+      "name": "College Financial Aid in Pennsylvania: State Grants, Deadlines and Appeals",
+      "url": "https://financialaidstartguide.com/us/pennsylvania/state-financial-aid/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Rhode Island",
+      "guide_type": "state-aid",
+      "name": "College Financial Aid in Rhode Island: State Grants, Deadlines and Appeals",
+      "url": "https://financialaidstartguide.com/us/rhode-island/state-financial-aid/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "South Carolina",
+      "guide_type": "state-aid",
+      "name": "College Financial Aid in South Carolina: State Grants, Deadlines and Appeals",
+      "url": "https://financialaidstartguide.com/us/south-carolina/state-financial-aid/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "South Dakota",
+      "guide_type": "state-aid",
+      "name": "College Financial Aid in South Dakota: State Grants, Deadlines and Appeals",
+      "url": "https://financialaidstartguide.com/us/south-dakota/state-financial-aid/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Tennessee",
+      "guide_type": "state-aid",
+      "name": "College Financial Aid in Tennessee: State Grants, Deadlines and Appeals",
+      "url": "https://financialaidstartguide.com/us/tennessee/state-financial-aid/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Texas",
+      "guide_type": "state-aid",
+      "name": "College Financial Aid in Texas: State Grants, Deadlines and Appeals",
+      "url": "https://financialaidstartguide.com/us/texas/state-financial-aid/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Texas",
+      "guide_type": "state-aid",
+      "name": "TASFA: The Texas Application for State Financial Aid, Step by Step",
+      "url": "https://financialaidstartguide.com/us/texas/tasfa/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "United States",
+      "guide_type": "federal-aid",
+      "name": "CSS Profile Corrections, Noncustodial Parent Waivers and Aid Appeals",
+      "url": "https://financialaidstartguide.com/us/css-profile-corrections-appeals/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "United States",
+      "guide_type": "federal-aid",
+      "name": "FAFSA Dependency Override: Applying as an Independent Student Without Your Parents",
+      "url": "https://financialaidstartguide.com/us/fafsa-dependency-override/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "United States",
+      "guide_type": "federal-aid",
+      "name": "FAFSA Special Circumstances Appeal: Asking for a Professional Judgment Review",
+      "url": "https://financialaidstartguide.com/us/fafsa-special-circumstances-appeal/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "United States",
+      "guide_type": "federal-aid",
+      "name": "FAFSA Verification: What the Financial Aid Office Needs and How to Send It",
+      "url": "https://financialaidstartguide.com/us/fafsa-verification/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "United States",
+      "guide_type": "federal-aid",
+      "name": "FAFSA When a Parent Has No Social Security Number: Contributor Steps and Identity Checks",
+      "url": "https://financialaidstartguide.com/us/fafsa-parent-without-ssn/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "United States",
+      "guide_type": "federal-aid",
+      "name": "FAFSA With Divorced or Separated Parents: Which Parent Is the Contributor",
+      "url": "https://financialaidstartguide.com/us/fafsa-divorced-separated-parents/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "United States",
+      "guide_type": "federal-aid",
+      "name": "FAFSA With a Family Farm or Small Business: Assets, the 2026 Exclusion and Appeals",
+      "url": "https://financialaidstartguide.com/us/fafsa-family-farm-small-business/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "United States",
+      "guide_type": "federal-aid",
+      "name": "Federal Aid for Graduate Students After July 2026: Loan Limits and the End of Grad PLUS",
+      "url": "https://financialaidstartguide.com/us/graduate-student-federal-loans-2026/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "United States",
+      "guide_type": "federal-aid",
+      "name": "Financial Aid After a Parent Dies: FAFSA Changes, Appeals and Survivor Benefits",
+      "url": "https://financialaidstartguide.com/us/financial-aid-after-parent-death/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "United States",
+      "guide_type": "federal-aid",
+      "name": "Financial Aid After a Parent Loses a Job: Recalculating Aid for a Drop in Income",
+      "url": "https://financialaidstartguide.com/us/financial-aid-parent-job-loss/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "United States",
+      "guide_type": "federal-aid",
+      "name": "Financial Aid for Adults Going Back to College: Independent Status, Pell and Part-Time Study",
+      "url": "https://financialaidstartguide.com/us/financial-aid-adult-returning-students/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "United States",
+      "guide_type": "federal-aid",
+      "name": "Financial Aid for Student Parents: Independent Status, Childcare Costs and Professional Judgment",
+      "url": "https://financialaidstartguide.com/us/financial-aid-student-parents/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "United States",
+      "guide_type": "federal-aid",
+      "name": "Fixing FAFSA Mistakes: Corrections, Contributor Invitations and Consent Problems",
+      "url": "https://financialaidstartguide.com/us/fafsa-corrections-contributors-consent/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "United States",
+      "guide_type": "federal-aid",
+      "name": "Getting Financial Aid Back After a Student Loan Default: Rehabilitation and Consolidation",
+      "url": "https://financialaidstartguide.com/us/financial-aid-after-student-loan-default/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "United States",
+      "guide_type": "federal-aid",
+      "name": "Parent PLUS Loans: The 2026 Limits, Credit Denials and the Extra Unsubsidized Loan",
+      "url": "https://financialaidstartguide.com/us/parent-plus-loan-limits-denial/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "United States",
+      "guide_type": "federal-aid",
+      "name": "Pell Grant Eligibility and Limits: Lifetime Use, Year-Round Pell and Workforce Pell",
+      "url": "https://financialaidstartguide.com/us/pell-grant-eligibility-limits/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "United States",
+      "guide_type": "federal-aid",
+      "name": "Reading and Comparing College Financial Aid Offers: Cost of Attendance, Net Price and Gaps",
+      "url": "https://financialaidstartguide.com/us/comparing-financial-aid-offers/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "United States",
+      "guide_type": "federal-aid",
+      "name": "Satisfactory Academic Progress (SAP) Appeal: Getting Your Financial Aid Back",
+      "url": "https://financialaidstartguide.com/us/sap-appeal/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "United States",
+      "guide_type": "federal-aid",
+      "name": "Unaccompanied Homeless Youth and the FAFSA: Getting an Independent Determination",
+      "url": "https://financialaidstartguide.com/us/unaccompanied-homeless-youth-fafsa/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "United States",
+      "guide_type": "federal-aid",
+      "name": "Withdrawing From College and Financial Aid: Return of Title IV Funds and Pell Overpayments",
+      "url": "https://financialaidstartguide.com/us/return-of-title-iv-withdrawal/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Utah",
+      "guide_type": "state-aid",
+      "name": "College Financial Aid in Utah: State Grants, Deadlines and Appeals",
+      "url": "https://financialaidstartguide.com/us/utah/state-financial-aid/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Vermont",
+      "guide_type": "state-aid",
+      "name": "College Financial Aid in Vermont: State Grants, Deadlines and Appeals",
+      "url": "https://financialaidstartguide.com/us/vermont/state-financial-aid/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Virginia",
+      "guide_type": "state-aid",
+      "name": "College Financial Aid in Virginia: State Grants, Deadlines and Appeals",
+      "url": "https://financialaidstartguide.com/us/virginia/state-financial-aid/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Washington",
+      "guide_type": "state-aid",
+      "name": "College Financial Aid in Washington: State Grants, Deadlines and Appeals",
+      "url": "https://financialaidstartguide.com/us/washington/state-financial-aid/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "West Virginia",
+      "guide_type": "state-aid",
+      "name": "College Financial Aid in West Virginia: State Grants, Deadlines and Appeals",
+      "url": "https://financialaidstartguide.com/us/west-virginia/state-financial-aid/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Wisconsin",
+      "guide_type": "state-aid",
+      "name": "College Financial Aid in Wisconsin: State Grants, Deadlines and Appeals",
+      "url": "https://financialaidstartguide.com/us/wisconsin/state-financial-aid/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Wyoming",
+      "guide_type": "state-aid",
+      "name": "College Financial Aid in Wyoming: State Grants, Deadlines and Appeals",
+      "url": "https://financialaidstartguide.com/us/wyoming/state-financial-aid/"
+    }
+  ]
+}

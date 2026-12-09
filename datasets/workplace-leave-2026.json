@@ -1,0 +1,39 @@
+{
+  "umbrella": "workplace-leave",
+  "site_name": "Work Leave Start Guide",
+  "domain": "workleavestartguide.com",
+  "canonical_directory": "https://workleavestartguide.com/blog/workplace-leave-reference-directory-2026",
+  "updated": "2026-12-09",
+  "license": "CC-BY-4.0",
+  "record_count": 4,
+  "records": [
+    {
+      "country": "UK",
+      "jurisdiction": "United Kingdom",
+      "guide_type": "access-to-work",
+      "name": "UK Access to Work Application & Workplace Assessment: Avoiding Refusal",
+      "url": "https://workleavestartguide.com/uk/access-to-work-application/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "United Kingdom",
+      "guide_type": "access-to-work",
+      "name": "UK Access to Work Mental Health Support Service (MHSS) & Grants Guide",
+      "url": "https://workleavestartguide.com/uk/access-to-work-mental-health/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "United Kingdom",
+      "guide_type": "access-to-work",
+      "name": "UK Access to Work Refusal & Reconsideration Guide: The 28-Day Review",
+      "url": "https://workleavestartguide.com/uk/access-to-work-reconsideration/"
+    },
+    {
+      "country": "UK",
+      "jurisdiction": "United Kingdom",
+      "guide_type": "access-to-work",
+      "name": "UK Access to Work for ADHD & Autism: Coaching, Tech and Avoiding Refusal",
+      "url": "https://workleavestartguide.com/uk/access-to-work-adhd-autism/"
+    }
+  ]
+}

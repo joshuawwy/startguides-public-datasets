@@ -1,0 +1,991 @@
+{
+  "umbrella": "medical-bills",
+  "site_name": "Medical Bill Start Guide",
+  "domain": "medicalbillstartguide.com",
+  "canonical_directory": "https://medicalbillstartguide.com/blog/medical-bills-reference-directory-2026",
+  "updated": "2026-12-09",
+  "license": "CC-BY-4.0",
+  "record_count": 140,
+  "records": [
+    {
+      "country": "ALL",
+      "jurisdiction": "AdventHealth",
+      "guide_type": "hospital-system",
+      "name": "AdventHealth Financial Assistance: How to Apply, Deadlines and Appeals",
+      "url": "https://medicalbillstartguide.com/hospitals/adventhealth/"
+    },
+    {
+      "country": "ALL",
+      "jurisdiction": "Advocate Health",
+      "guide_type": "hospital-system",
+      "name": "Advocate Health Financial Assistance: How to Apply, Deadlines and Appeals",
+      "url": "https://medicalbillstartguide.com/hospitals/advocate-health/"
+    },
+    {
+      "country": "ALL",
+      "jurisdiction": "Allina Health",
+      "guide_type": "hospital-system",
+      "name": "Allina Health Financial Assistance: How to Apply, Deadlines and Appeals",
+      "url": "https://medicalbillstartguide.com/hospitals/allina-health/"
+    },
+    {
+      "country": "ALL",
+      "jurisdiction": "Ascension",
+      "guide_type": "hospital-system",
+      "name": "Ascension Financial Assistance: How to Apply, Deadlines and Appeals",
+      "url": "https://medicalbillstartguide.com/hospitals/ascension/"
+    },
+    {
+      "country": "ALL",
+      "jurisdiction": "Banner Health",
+      "guide_type": "hospital-system",
+      "name": "Banner Health Financial Assistance: How to Apply, Deadlines and Appeals",
+      "url": "https://medicalbillstartguide.com/hospitals/banner-health/"
+    },
+    {
+      "country": "ALL",
+      "jurisdiction": "Baylor Scott & White Health",
+      "guide_type": "hospital-system",
+      "name": "Baylor Scott & White Health Financial Assistance: How to Apply, Deadlines and Appeals",
+      "url": "https://medicalbillstartguide.com/hospitals/baylor-scott-white-health/"
+    },
+    {
+      "country": "ALL",
+      "jurisdiction": "Bon Secours Mercy Health",
+      "guide_type": "hospital-system",
+      "name": "Bon Secours Mercy Health Financial Assistance: How to Apply, Deadlines and Appeals",
+      "url": "https://medicalbillstartguide.com/hospitals/bon-secours-mercy-health/"
+    },
+    {
+      "country": "ALL",
+      "jurisdiction": "Cleveland Clinic",
+      "guide_type": "hospital-system",
+      "name": "Cleveland Clinic Financial Assistance: How to Apply, Deadlines and Appeals",
+      "url": "https://medicalbillstartguide.com/hospitals/cleveland-clinic/"
+    },
+    {
+      "country": "ALL",
+      "jurisdiction": "CommonSpirit Health",
+      "guide_type": "hospital-system",
+      "name": "CommonSpirit Health Financial Assistance: How to Apply, Deadlines and Appeals",
+      "url": "https://medicalbillstartguide.com/hospitals/commonspirit-health/"
+    },
+    {
+      "country": "ALL",
+      "jurisdiction": "Community Health Systems",
+      "guide_type": "hospital-system",
+      "name": "Community Health Systems Financial Assistance: How to Apply, Deadlines and Appeals",
+      "url": "https://medicalbillstartguide.com/hospitals/community-health-systems/"
+    },
+    {
+      "country": "ALL",
+      "jurisdiction": "Corewell Health",
+      "guide_type": "hospital-system",
+      "name": "Corewell Health Financial Assistance: How to Apply, Deadlines and Appeals",
+      "url": "https://medicalbillstartguide.com/hospitals/corewell-health/"
+    },
+    {
+      "country": "ALL",
+      "jurisdiction": "Geisinger",
+      "guide_type": "hospital-system",
+      "name": "Geisinger Financial Assistance: How to Apply, Deadlines and Appeals",
+      "url": "https://medicalbillstartguide.com/hospitals/geisinger/"
+    },
+    {
+      "country": "ALL",
+      "jurisdiction": "HCA Healthcare",
+      "guide_type": "hospital-system",
+      "name": "HCA Healthcare Financial Assistance: How to Apply, Deadlines and Appeals",
+      "url": "https://medicalbillstartguide.com/hospitals/hca-healthcare/"
+    },
+    {
+      "country": "ALL",
+      "jurisdiction": "Hackensack Meridian Health",
+      "guide_type": "hospital-system",
+      "name": "Hackensack Meridian Health Financial Assistance: How to Apply, Deadlines and Appeals",
+      "url": "https://medicalbillstartguide.com/hospitals/hackensack-meridian-health/"
+    },
+    {
+      "country": "ALL",
+      "jurisdiction": "Harris Health",
+      "guide_type": "hospital-system",
+      "name": "Harris Health Financial Assistance: How to Apply, Deadlines and Appeals",
+      "url": "https://medicalbillstartguide.com/hospitals/harris-health/"
+    },
+    {
+      "country": "ALL",
+      "jurisdiction": "Henry Ford Health",
+      "guide_type": "hospital-system",
+      "name": "Henry Ford Health Financial Assistance: How to Apply, Deadlines and Appeals",
+      "url": "https://medicalbillstartguide.com/hospitals/henry-ford-health/"
+    },
+    {
+      "country": "ALL",
+      "jurisdiction": "Intermountain Health",
+      "guide_type": "hospital-system",
+      "name": "Intermountain Health Financial Assistance: How to Apply, Deadlines and Appeals",
+      "url": "https://medicalbillstartguide.com/hospitals/intermountain-health/"
+    },
+    {
+      "country": "ALL",
+      "jurisdiction": "Jefferson Health",
+      "guide_type": "hospital-system",
+      "name": "Jefferson Health Financial Assistance: How to Apply, Deadlines and Appeals",
+      "url": "https://medicalbillstartguide.com/hospitals/jefferson-health/"
+    },
+    {
+      "country": "ALL",
+      "jurisdiction": "Johns Hopkins Medicine",
+      "guide_type": "hospital-system",
+      "name": "Johns Hopkins Medicine Financial Assistance: How to Apply, Deadlines and Appeals",
+      "url": "https://medicalbillstartguide.com/hospitals/johns-hopkins-medicine/"
+    },
+    {
+      "country": "ALL",
+      "jurisdiction": "Kaiser Permanente",
+      "guide_type": "hospital-system",
+      "name": "Kaiser Permanente Financial Assistance: How to Apply, Deadlines and Appeals",
+      "url": "https://medicalbillstartguide.com/hospitals/kaiser-permanente/"
+    },
+    {
+      "country": "ALL",
+      "jurisdiction": "M Health Fairview",
+      "guide_type": "hospital-system",
+      "name": "M Health Fairview Financial Assistance: How to Apply, Deadlines and Appeals",
+      "url": "https://medicalbillstartguide.com/hospitals/m-health-fairview/"
+    },
+    {
+      "country": "ALL",
+      "jurisdiction": "Mass General Brigham",
+      "guide_type": "hospital-system",
+      "name": "Mass General Brigham Financial Assistance: How to Apply, Deadlines and Appeals",
+      "url": "https://medicalbillstartguide.com/hospitals/mass-general-brigham/"
+    },
+    {
+      "country": "ALL",
+      "jurisdiction": "Mayo Clinic",
+      "guide_type": "hospital-system",
+      "name": "Mayo Clinic Financial Assistance: How to Apply, Deadlines and Appeals",
+      "url": "https://medicalbillstartguide.com/hospitals/mayo-clinic/"
+    },
+    {
+      "country": "ALL",
+      "jurisdiction": "MedStar Health",
+      "guide_type": "hospital-system",
+      "name": "MedStar Health Financial Assistance: How to Apply, Deadlines and Appeals",
+      "url": "https://medicalbillstartguide.com/hospitals/medstar-health/"
+    },
+    {
+      "country": "ALL",
+      "jurisdiction": "Memorial Hermann Health System",
+      "guide_type": "hospital-system",
+      "name": "Memorial Hermann Health System Financial Assistance: How to Apply, Deadlines and Appeals",
+      "url": "https://medicalbillstartguide.com/hospitals/memorial-hermann/"
+    },
+    {
+      "country": "ALL",
+      "jurisdiction": "Mount Sinai Health System",
+      "guide_type": "hospital-system",
+      "name": "Mount Sinai Health System Financial Assistance: How to Apply, Deadlines and Appeals",
+      "url": "https://medicalbillstartguide.com/hospitals/mount-sinai-health-system/"
+    },
+    {
+      "country": "ALL",
+      "jurisdiction": "MultiCare Health System",
+      "guide_type": "hospital-system",
+      "name": "MultiCare Health System Financial Assistance: How to Apply, Deadlines and Appeals",
+      "url": "https://medicalbillstartguide.com/hospitals/multicare-health-system/"
+    },
+    {
+      "country": "ALL",
+      "jurisdiction": "NYC Health + Hospitals",
+      "guide_type": "hospital-system",
+      "name": "NYC Health + Hospitals Financial Assistance: How to Apply, Deadlines and Appeals",
+      "url": "https://medicalbillstartguide.com/hospitals/nyc-health-hospitals/"
+    },
+    {
+      "country": "ALL",
+      "jurisdiction": "NYU Langone Health",
+      "guide_type": "hospital-system",
+      "name": "NYU Langone Health Financial Assistance: How to Apply, Deadlines and Appeals",
+      "url": "https://medicalbillstartguide.com/hospitals/nyu-langone-health/"
+    },
+    {
+      "country": "ALL",
+      "jurisdiction": "Northwell Health",
+      "guide_type": "hospital-system",
+      "name": "Northwell Health Financial Assistance: How to Apply, Deadlines and Appeals",
+      "url": "https://medicalbillstartguide.com/hospitals/northwell-health/"
+    },
+    {
+      "country": "ALL",
+      "jurisdiction": "Northwestern Medicine",
+      "guide_type": "hospital-system",
+      "name": "Northwestern Medicine Financial Assistance: How to Apply, Deadlines and Appeals",
+      "url": "https://medicalbillstartguide.com/hospitals/northwestern-medicine/"
+    },
+    {
+      "country": "ALL",
+      "jurisdiction": "Novant Health",
+      "guide_type": "hospital-system",
+      "name": "Novant Health Financial Assistance: How to Apply, Deadlines and Appeals",
+      "url": "https://medicalbillstartguide.com/hospitals/novant-health/"
+    },
+    {
+      "country": "ALL",
+      "jurisdiction": "Ochsner Health",
+      "guide_type": "hospital-system",
+      "name": "Ochsner Health Financial Assistance: How to Apply, Deadlines and Appeals",
+      "url": "https://medicalbillstartguide.com/hospitals/ochsner-health/"
+    },
+    {
+      "country": "ALL",
+      "jurisdiction": "OhioHealth",
+      "guide_type": "hospital-system",
+      "name": "OhioHealth Financial Assistance: How to Apply, Deadlines and Appeals",
+      "url": "https://medicalbillstartguide.com/hospitals/ohiohealth/"
+    },
+    {
+      "country": "ALL",
+      "jurisdiction": "Parkland Health",
+      "guide_type": "hospital-system",
+      "name": "Parkland Health Financial Assistance: How to Apply, Deadlines and Appeals",
+      "url": "https://medicalbillstartguide.com/hospitals/parkland-health/"
+    },
+    {
+      "country": "ALL",
+      "jurisdiction": "Penn Medicine",
+      "guide_type": "hospital-system",
+      "name": "Penn Medicine Financial Assistance: How to Apply, Deadlines and Appeals",
+      "url": "https://medicalbillstartguide.com/hospitals/penn-medicine/"
+    },
+    {
+      "country": "ALL",
+      "jurisdiction": "Prisma Health",
+      "guide_type": "hospital-system",
+      "name": "Prisma Health Financial Assistance: How to Apply, Deadlines and Appeals",
+      "url": "https://medicalbillstartguide.com/hospitals/prisma-health/"
+    },
+    {
+      "country": "ALL",
+      "jurisdiction": "Providence",
+      "guide_type": "hospital-system",
+      "name": "Providence Financial Assistance: How to Apply, Deadlines and Appeals",
+      "url": "https://medicalbillstartguide.com/hospitals/providence/"
+    },
+    {
+      "country": "ALL",
+      "jurisdiction": "SSM Health",
+      "guide_type": "hospital-system",
+      "name": "SSM Health Financial Assistance: How to Apply, Deadlines and Appeals",
+      "url": "https://medicalbillstartguide.com/hospitals/ssm-health/"
+    },
+    {
+      "country": "ALL",
+      "jurisdiction": "Sanford Health",
+      "guide_type": "hospital-system",
+      "name": "Sanford Health Financial Assistance: How to Apply, Deadlines and Appeals",
+      "url": "https://medicalbillstartguide.com/hospitals/sanford-health/"
+    },
+    {
+      "country": "ALL",
+      "jurisdiction": "Sutter Health",
+      "guide_type": "hospital-system",
+      "name": "Sutter Health Financial Assistance: How to Apply, Deadlines and Appeals",
+      "url": "https://medicalbillstartguide.com/hospitals/sutter-health/"
+    },
+    {
+      "country": "ALL",
+      "jurisdiction": "Tenet Healthcare",
+      "guide_type": "hospital-system",
+      "name": "Tenet Healthcare Financial Assistance: How to Apply, Deadlines and Appeals",
+      "url": "https://medicalbillstartguide.com/hospitals/tenet-healthcare/"
+    },
+    {
+      "country": "ALL",
+      "jurisdiction": "Trinity Health",
+      "guide_type": "hospital-system",
+      "name": "Trinity Health Financial Assistance: How to Apply, Deadlines and Appeals",
+      "url": "https://medicalbillstartguide.com/hospitals/trinity-health/"
+    },
+    {
+      "country": "ALL",
+      "jurisdiction": "UPMC",
+      "guide_type": "hospital-system",
+      "name": "UPMC Financial Assistance: How to Apply, Deadlines and Appeals",
+      "url": "https://medicalbillstartguide.com/hospitals/upmc/"
+    },
+    {
+      "country": "ALL",
+      "jurisdiction": "United States",
+      "guide_type": "billing-dispute",
+      "name": "Billed for Preventive Care That Should Be Free: How to Get It Corrected",
+      "url": "https://medicalbillstartguide.com/bills/preventive-care-billed/"
+    },
+    {
+      "country": "ALL",
+      "jurisdiction": "United States",
+      "guide_type": "billing-dispute",
+      "name": "Childbirth and Newborn Hospital Bills: Checking, Disputing and Getting Help",
+      "url": "https://medicalbillstartguide.com/bills/childbirth-hospital-bills/"
+    },
+    {
+      "country": "ALL",
+      "jurisdiction": "United States",
+      "guide_type": "billing-dispute",
+      "name": "Emergency Room Bills: Facility Fees, Levels of Care and How to Dispute Them",
+      "url": "https://medicalbillstartguide.com/bills/emergency-room-bills/"
+    },
+    {
+      "country": "ALL",
+      "jurisdiction": "United States",
+      "guide_type": "marketplace",
+      "name": "Failure to Reconcile (FTR): Getting Your Marketplace Subsidy Back",
+      "url": "https://medicalbillstartguide.com/marketplace/failure-to-reconcile-ftr/"
+    },
+    {
+      "country": "ALL",
+      "jurisdiction": "United States",
+      "guide_type": "marketplace",
+      "name": "Form 1095-A Wrong or Missing: Getting a Corrected Form from HealthCare.gov",
+      "url": "https://medicalbillstartguide.com/marketplace/form-1095-a-wrong-or-missing/"
+    },
+    {
+      "country": "ALL",
+      "jurisdiction": "United States",
+      "guide_type": "marketplace",
+      "name": "Form 8962 After Divorce, Separation or Marriage: Shared Policy Allocation and the Marriage-Year Calculation",
+      "url": "https://medicalbillstartguide.com/marketplace/form-8962-shared-policy-allocation-marriage/"
+    },
+    {
+      "country": "ALL",
+      "jurisdiction": "United States",
+      "guide_type": "billing-dispute",
+      "name": "Good Faith Estimates and the Patient-Provider Dispute Process for Uninsured Patients",
+      "url": "https://medicalbillstartguide.com/bills/good-faith-estimate-dispute/"
+    },
+    {
+      "country": "ALL",
+      "jurisdiction": "United States",
+      "guide_type": "billing-dispute",
+      "name": "Ground and Air Ambulance Bills: Your Protections and How to Dispute Them",
+      "url": "https://medicalbillstartguide.com/bills/ambulance-bills/"
+    },
+    {
+      "country": "ALL",
+      "jurisdiction": "United States",
+      "guide_type": "marketplace",
+      "name": "HealthCare.gov Citizenship and Immigration Verification Notice: Documents and the 95-Day Deadline",
+      "url": "https://medicalbillstartguide.com/marketplace/citizenship-immigration-verification/"
+    },
+    {
+      "country": "ALL",
+      "jurisdiction": "United States",
+      "guide_type": "marketplace",
+      "name": "HealthCare.gov Eligibility Appeal: The Marketplace Appeals Center Step by Step",
+      "url": "https://medicalbillstartguide.com/marketplace/healthcare-gov-eligibility-appeal/"
+    },
+    {
+      "country": "ALL",
+      "jurisdiction": "United States",
+      "guide_type": "marketplace",
+      "name": "HealthCare.gov Income Verification Notice: Documents, the 90-Day Deadline and Keeping Your Subsidy",
+      "url": "https://medicalbillstartguide.com/marketplace/income-verification-notice/"
+    },
+    {
+      "country": "ALL",
+      "jurisdiction": "United States",
+      "guide_type": "billing-dispute",
+      "name": "Hospital Bills When You Are Uninsured: Discounts, Charity Care and Medicaid",
+      "url": "https://medicalbillstartguide.com/bills/uninsured-hospital-bill/"
+    },
+    {
+      "country": "ALL",
+      "jurisdiction": "United States",
+      "guide_type": "billing-dispute",
+      "name": "Hospital Facility Fees on Clinic and Outpatient Bills: What They Are and What to Do",
+      "url": "https://medicalbillstartguide.com/bills/hospital-facility-fees/"
+    },
+    {
+      "country": "ALL",
+      "jurisdiction": "United States",
+      "guide_type": "billing-dispute",
+      "name": "Hospital Payment Plans and Asking for a Lower Bill: A Step-by-Step Guide",
+      "url": "https://medicalbillstartguide.com/bills/hospital-payment-plans/"
+    },
+    {
+      "country": "ALL",
+      "jurisdiction": "United States",
+      "guide_type": "billing-dispute",
+      "name": "How to Check an Itemized Hospital Bill for Errors and Dispute the Charges",
+      "url": "https://medicalbillstartguide.com/bills/itemized-hospital-bill-errors/"
+    },
+    {
+      "country": "ALL",
+      "jurisdiction": "United States",
+      "guide_type": "marketplace",
+      "name": "IRS Letter 12C: Sending the Missing Form 8962 and Getting Your Refund Released",
+      "url": "https://medicalbillstartguide.com/marketplace/irs-letter-12c-form-8962/"
+    },
+    {
+      "country": "ALL",
+      "jurisdiction": "United States",
+      "guide_type": "marketplace",
+      "name": "Lawfully Present Immigrants and Marketplace Subsidies: The 2026 and 2027 Changes",
+      "url": "https://medicalbillstartguide.com/marketplace/lawfully-present-immigrants-subsidy-changes/"
+    },
+    {
+      "country": "ALL",
+      "jurisdiction": "United States",
+      "guide_type": "marketplace",
+      "name": "Marketplace Coverage Ended: The 90-Day Grace Period, Terminations and Getting Coverage Back",
+      "url": "https://medicalbillstartguide.com/marketplace/coverage-ended-grace-period/"
+    },
+    {
+      "country": "ALL",
+      "jurisdiction": "United States",
+      "guide_type": "billing-dispute",
+      "name": "Medicaid Retroactive Coverage for an Unpaid Hospital Bill: How It Works and How to Apply",
+      "url": "https://medicalbillstartguide.com/bills/medicaid-retroactive-coverage/"
+    },
+    {
+      "country": "ALL",
+      "jurisdiction": "United States",
+      "guide_type": "billing-dispute",
+      "name": "Medical Bills in Collections: Your Rights and the Steps to Take",
+      "url": "https://medicalbillstartguide.com/bills/medical-bills-in-collections/"
+    },
+    {
+      "country": "ALL",
+      "jurisdiction": "United States",
+      "guide_type": "billing-dispute",
+      "name": "Medical Debt Relief Programs: Undue Medical Debt and State and Local Debt Cancellation",
+      "url": "https://medicalbillstartguide.com/bills/medical-debt-relief-programs/"
+    },
+    {
+      "country": "ALL",
+      "jurisdiction": "United States",
+      "guide_type": "billing-dispute",
+      "name": "Medicare Hospital Bills: Reading the Bill, Billing Errors and Appeals",
+      "url": "https://medicalbillstartguide.com/bills/medicare-hospital-bills/"
+    },
+    {
+      "country": "ALL",
+      "jurisdiction": "United States",
+      "guide_type": "billing-dispute",
+      "name": "Nonprofit Hospital Financial Assistance: Your Rights Under the Federal 501(r) Rules",
+      "url": "https://medicalbillstartguide.com/bills/nonprofit-hospital-financial-assistance-501r/"
+    },
+    {
+      "country": "ALL",
+      "jurisdiction": "United States",
+      "guide_type": "marketplace",
+      "name": "Owing a Large Premium Tax Credit Repayment: IRS Payment Plans, Offsets and What Happens Next",
+      "url": "https://medicalbillstartguide.com/marketplace/premium-tax-credit-repayment-payment-plans/"
+    },
+    {
+      "country": "ALL",
+      "jurisdiction": "United States",
+      "guide_type": "marketplace",
+      "name": "Repaying Excess Premium Tax Credit for 2026: Form 8962 Without the Repayment Cap",
+      "url": "https://medicalbillstartguide.com/marketplace/excess-premium-tax-credit-repayment-2026/"
+    },
+    {
+      "country": "ALL",
+      "jurisdiction": "United States",
+      "guide_type": "marketplace",
+      "name": "Special Enrollment After Losing Job-Based Coverage: The 60 Days, Documents and COBRA",
+      "url": "https://medicalbillstartguide.com/marketplace/special-enrollment-losing-job-coverage/"
+    },
+    {
+      "country": "ALL",
+      "jurisdiction": "United States",
+      "guide_type": "marketplace",
+      "name": "Special Enrollment After Losing Medicaid or CHIP: Getting Marketplace Coverage in Time",
+      "url": "https://medicalbillstartguide.com/marketplace/special-enrollment-after-losing-medicaid/"
+    },
+    {
+      "country": "ALL",
+      "jurisdiction": "United States",
+      "guide_type": "billing-dispute",
+      "name": "Surprise Medical Bills and the No Surprises Act: Protections, Complaints and Disputes",
+      "url": "https://medicalbillstartguide.com/bills/no-surprises-act-surprise-bills/"
+    },
+    {
+      "country": "ALL",
+      "jurisdiction": "United States",
+      "guide_type": "marketplace",
+      "name": "Unauthorized Marketplace Plan Switch or Enrollment: Getting Coverage and Tax Forms Fixed",
+      "url": "https://medicalbillstartguide.com/marketplace/unauthorized-broker-switch/"
+    },
+    {
+      "country": "ALL",
+      "jurisdiction": "United States",
+      "guide_type": "billing-dispute",
+      "name": "Using Hospital Price Transparency to Check an Estimate or a Bill",
+      "url": "https://medicalbillstartguide.com/bills/hospital-price-transparency-bills/"
+    },
+    {
+      "country": "ALL",
+      "jurisdiction": "United States",
+      "guide_type": "billing-dispute",
+      "name": "VA Community Care Bills: What to Do When a Veteran Gets a Bill",
+      "url": "https://medicalbillstartguide.com/bills/va-community-care-bills/"
+    },
+    {
+      "country": "ALL",
+      "jurisdiction": "United States",
+      "guide_type": "billing-dispute",
+      "name": "When Insurance Denies a Hospital Claim: Appeals, External Review and the Bill Meanwhile",
+      "url": "https://medicalbillstartguide.com/bills/insurance-denial-hospital-bill/"
+    },
+    {
+      "country": "ALL",
+      "jurisdiction": "Wellstar Health System",
+      "guide_type": "hospital-system",
+      "name": "Wellstar Health System Financial Assistance: How to Apply, Deadlines and Appeals",
+      "url": "https://medicalbillstartguide.com/hospitals/wellstar-health-system/"
+    },
+    {
+      "country": "ALL",
+      "jurisdiction": "Yale New Haven Health",
+      "guide_type": "hospital-system",
+      "name": "Yale New Haven Health Financial Assistance: How to Apply, Deadlines and Appeals",
+      "url": "https://medicalbillstartguide.com/hospitals/yale-new-haven-health/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Alabama",
+      "guide_type": "state-law",
+      "name": "Hospital Financial Assistance and Medical Bill Rights in Alabama",
+      "url": "https://medicalbillstartguide.com/us/alabama/hospital-financial-assistance/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Alaska",
+      "guide_type": "state-law",
+      "name": "Hospital Financial Assistance and Medical Bill Rights in Alaska",
+      "url": "https://medicalbillstartguide.com/us/alaska/hospital-financial-assistance/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Arizona",
+      "guide_type": "state-law",
+      "name": "Hospital Financial Assistance and Medical Bill Rights in Arizona",
+      "url": "https://medicalbillstartguide.com/us/arizona/hospital-financial-assistance/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Arkansas",
+      "guide_type": "state-law",
+      "name": "Hospital Financial Assistance and Medical Bill Rights in Arkansas",
+      "url": "https://medicalbillstartguide.com/us/arkansas/hospital-financial-assistance/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "California",
+      "guide_type": "marketplace",
+      "name": "Covered California Form 1095-A Corrections and the California Health Coverage Penalty",
+      "url": "https://medicalbillstartguide.com/us/california/covered-california-1095-a/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "California",
+      "guide_type": "marketplace",
+      "name": "Covered California Verification Requests, Eligibility Appeals and Terminations",
+      "url": "https://medicalbillstartguide.com/us/california/covered-california-appeal/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "California",
+      "guide_type": "state-law",
+      "name": "Hospital Financial Assistance and Medical Bill Rights in California",
+      "url": "https://medicalbillstartguide.com/us/california/hospital-financial-assistance/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Colorado",
+      "guide_type": "state-law",
+      "name": "Hospital Financial Assistance and Medical Bill Rights in Colorado",
+      "url": "https://medicalbillstartguide.com/us/colorado/hospital-financial-assistance/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Connecticut",
+      "guide_type": "state-law",
+      "name": "Hospital Financial Assistance and Medical Bill Rights in Connecticut",
+      "url": "https://medicalbillstartguide.com/us/connecticut/hospital-financial-assistance/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Delaware",
+      "guide_type": "state-law",
+      "name": "Hospital Financial Assistance and Medical Bill Rights in Delaware",
+      "url": "https://medicalbillstartguide.com/us/delaware/hospital-financial-assistance/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "District of Columbia",
+      "guide_type": "state-law",
+      "name": "Hospital Financial Assistance and Medical Bill Rights in District of Columbia",
+      "url": "https://medicalbillstartguide.com/us/district-of-columbia/hospital-financial-assistance/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Florida",
+      "guide_type": "state-law",
+      "name": "Hospital Financial Assistance and Medical Bill Rights in Florida",
+      "url": "https://medicalbillstartguide.com/us/florida/hospital-financial-assistance/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Georgia",
+      "guide_type": "marketplace",
+      "name": "Georgia Access Appeals, Verification Requests and Enrolment Problems",
+      "url": "https://medicalbillstartguide.com/us/georgia/georgia-access-appeal/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Georgia",
+      "guide_type": "state-law",
+      "name": "Hospital Financial Assistance and Medical Bill Rights in Georgia",
+      "url": "https://medicalbillstartguide.com/us/georgia/hospital-financial-assistance/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Hawaii",
+      "guide_type": "state-law",
+      "name": "Hospital Financial Assistance and Medical Bill Rights in Hawaii",
+      "url": "https://medicalbillstartguide.com/us/hawaii/hospital-financial-assistance/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Idaho",
+      "guide_type": "state-law",
+      "name": "Hospital Financial Assistance and Medical Bill Rights in Idaho",
+      "url": "https://medicalbillstartguide.com/us/idaho/hospital-financial-assistance/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Illinois",
+      "guide_type": "marketplace",
+      "name": "Get Covered Illinois Appeals and Verification Requests: Deadlines, Documents and Hearings",
+      "url": "https://medicalbillstartguide.com/us/illinois/get-covered-illinois-appeal/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Illinois",
+      "guide_type": "state-law",
+      "name": "Hospital Financial Assistance and Medical Bill Rights in Illinois",
+      "url": "https://medicalbillstartguide.com/us/illinois/hospital-financial-assistance/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Indiana",
+      "guide_type": "state-law",
+      "name": "Hospital Financial Assistance and Medical Bill Rights in Indiana",
+      "url": "https://medicalbillstartguide.com/us/indiana/hospital-financial-assistance/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Iowa",
+      "guide_type": "state-law",
+      "name": "Hospital Financial Assistance and Medical Bill Rights in Iowa",
+      "url": "https://medicalbillstartguide.com/us/iowa/hospital-financial-assistance/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Kansas",
+      "guide_type": "state-law",
+      "name": "Hospital Financial Assistance and Medical Bill Rights in Kansas",
+      "url": "https://medicalbillstartguide.com/us/kansas/hospital-financial-assistance/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Kentucky",
+      "guide_type": "state-law",
+      "name": "Hospital Financial Assistance and Medical Bill Rights in Kentucky",
+      "url": "https://medicalbillstartguide.com/us/kentucky/hospital-financial-assistance/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Louisiana",
+      "guide_type": "state-law",
+      "name": "Hospital Financial Assistance and Medical Bill Rights in Louisiana",
+      "url": "https://medicalbillstartguide.com/us/louisiana/hospital-financial-assistance/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Maine",
+      "guide_type": "state-law",
+      "name": "Hospital Financial Assistance and Medical Bill Rights in Maine",
+      "url": "https://medicalbillstartguide.com/us/maine/hospital-financial-assistance/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Maryland",
+      "guide_type": "state-law",
+      "name": "Hospital Financial Assistance and Medical Bill Rights in Maryland",
+      "url": "https://medicalbillstartguide.com/us/maryland/hospital-financial-assistance/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Massachusetts",
+      "guide_type": "state-law",
+      "name": "Hospital Financial Assistance and Medical Bill Rights in Massachusetts",
+      "url": "https://medicalbillstartguide.com/us/massachusetts/hospital-financial-assistance/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Massachusetts",
+      "guide_type": "marketplace",
+      "name": "Massachusetts Health Connector Appeals, Verification Requests and ConnectorCare Decisions",
+      "url": "https://medicalbillstartguide.com/us/massachusetts/health-connector-appeal/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Michigan",
+      "guide_type": "state-law",
+      "name": "Hospital Financial Assistance and Medical Bill Rights in Michigan",
+      "url": "https://medicalbillstartguide.com/us/michigan/hospital-financial-assistance/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Minnesota",
+      "guide_type": "state-law",
+      "name": "Hospital Financial Assistance and Medical Bill Rights in Minnesota",
+      "url": "https://medicalbillstartguide.com/us/minnesota/hospital-financial-assistance/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Minnesota",
+      "guide_type": "marketplace",
+      "name": "MNsure Appeals and Verification Requests: Deadlines, Documents and Hearings",
+      "url": "https://medicalbillstartguide.com/us/minnesota/mnsure-appeal/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Mississippi",
+      "guide_type": "state-law",
+      "name": "Hospital Financial Assistance and Medical Bill Rights in Mississippi",
+      "url": "https://medicalbillstartguide.com/us/mississippi/hospital-financial-assistance/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Missouri",
+      "guide_type": "state-law",
+      "name": "Hospital Financial Assistance and Medical Bill Rights in Missouri",
+      "url": "https://medicalbillstartguide.com/us/missouri/hospital-financial-assistance/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Montana",
+      "guide_type": "state-law",
+      "name": "Hospital Financial Assistance and Medical Bill Rights in Montana",
+      "url": "https://medicalbillstartguide.com/us/montana/hospital-financial-assistance/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Nebraska",
+      "guide_type": "state-law",
+      "name": "Hospital Financial Assistance and Medical Bill Rights in Nebraska",
+      "url": "https://medicalbillstartguide.com/us/nebraska/hospital-financial-assistance/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Nevada",
+      "guide_type": "state-law",
+      "name": "Hospital Financial Assistance and Medical Bill Rights in Nevada",
+      "url": "https://medicalbillstartguide.com/us/nevada/hospital-financial-assistance/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "New Hampshire",
+      "guide_type": "state-law",
+      "name": "Hospital Financial Assistance and Medical Bill Rights in New Hampshire",
+      "url": "https://medicalbillstartguide.com/us/new-hampshire/hospital-financial-assistance/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "New Jersey",
+      "guide_type": "marketplace",
+      "name": "Get Covered New Jersey Appeals, Verification Requests and Subsidy Decisions",
+      "url": "https://medicalbillstartguide.com/us/new-jersey/get-covered-nj-appeal/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "New Jersey",
+      "guide_type": "state-law",
+      "name": "Hospital Financial Assistance and Medical Bill Rights in New Jersey",
+      "url": "https://medicalbillstartguide.com/us/new-jersey/hospital-financial-assistance/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "New Mexico",
+      "guide_type": "state-law",
+      "name": "Hospital Financial Assistance and Medical Bill Rights in New Mexico",
+      "url": "https://medicalbillstartguide.com/us/new-mexico/hospital-financial-assistance/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "New York",
+      "guide_type": "state-law",
+      "name": "Hospital Financial Assistance and Medical Bill Rights in New York",
+      "url": "https://medicalbillstartguide.com/us/new-york/hospital-financial-assistance/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "New York",
+      "guide_type": "marketplace",
+      "name": "NY State of Health Fair Hearings, Verification Requests and Essential Plan Changes",
+      "url": "https://medicalbillstartguide.com/us/new-york/ny-state-of-health-appeal/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "North Carolina",
+      "guide_type": "state-law",
+      "name": "Hospital Financial Assistance and Medical Bill Rights in North Carolina",
+      "url": "https://medicalbillstartguide.com/us/north-carolina/hospital-financial-assistance/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "North Dakota",
+      "guide_type": "state-law",
+      "name": "Hospital Financial Assistance and Medical Bill Rights in North Dakota",
+      "url": "https://medicalbillstartguide.com/us/north-dakota/hospital-financial-assistance/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Ohio",
+      "guide_type": "state-law",
+      "name": "Hospital Financial Assistance and Medical Bill Rights in Ohio",
+      "url": "https://medicalbillstartguide.com/us/ohio/hospital-financial-assistance/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Oklahoma",
+      "guide_type": "state-law",
+      "name": "Hospital Financial Assistance and Medical Bill Rights in Oklahoma",
+      "url": "https://medicalbillstartguide.com/us/oklahoma/hospital-financial-assistance/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Oregon",
+      "guide_type": "state-law",
+      "name": "Hospital Financial Assistance and Medical Bill Rights in Oregon",
+      "url": "https://medicalbillstartguide.com/us/oregon/hospital-financial-assistance/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Pennsylvania",
+      "guide_type": "state-law",
+      "name": "Hospital Financial Assistance and Medical Bill Rights in Pennsylvania",
+      "url": "https://medicalbillstartguide.com/us/pennsylvania/hospital-financial-assistance/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Pennsylvania",
+      "guide_type": "marketplace",
+      "name": "Pennie Appeals, Verification Requests and Special Enrollment Documents",
+      "url": "https://medicalbillstartguide.com/us/pennsylvania/pennie-appeal/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Rhode Island",
+      "guide_type": "state-law",
+      "name": "Hospital Financial Assistance and Medical Bill Rights in Rhode Island",
+      "url": "https://medicalbillstartguide.com/us/rhode-island/hospital-financial-assistance/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "South Carolina",
+      "guide_type": "state-law",
+      "name": "Hospital Financial Assistance and Medical Bill Rights in South Carolina",
+      "url": "https://medicalbillstartguide.com/us/south-carolina/hospital-financial-assistance/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "South Dakota",
+      "guide_type": "state-law",
+      "name": "Hospital Financial Assistance and Medical Bill Rights in South Dakota",
+      "url": "https://medicalbillstartguide.com/us/south-dakota/hospital-financial-assistance/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Tennessee",
+      "guide_type": "state-law",
+      "name": "Hospital Financial Assistance and Medical Bill Rights in Tennessee",
+      "url": "https://medicalbillstartguide.com/us/tennessee/hospital-financial-assistance/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Texas",
+      "guide_type": "state-law",
+      "name": "Hospital Financial Assistance and Medical Bill Rights in Texas",
+      "url": "https://medicalbillstartguide.com/us/texas/hospital-financial-assistance/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Utah",
+      "guide_type": "state-law",
+      "name": "Hospital Financial Assistance and Medical Bill Rights in Utah",
+      "url": "https://medicalbillstartguide.com/us/utah/hospital-financial-assistance/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Vermont",
+      "guide_type": "state-law",
+      "name": "Hospital Financial Assistance and Medical Bill Rights in Vermont",
+      "url": "https://medicalbillstartguide.com/us/vermont/hospital-financial-assistance/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Virginia",
+      "guide_type": "state-law",
+      "name": "Hospital Financial Assistance and Medical Bill Rights in Virginia",
+      "url": "https://medicalbillstartguide.com/us/virginia/hospital-financial-assistance/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Virginia",
+      "guide_type": "marketplace",
+      "name": "Virginia's Insurance Marketplace Appeals and Verification Requests",
+      "url": "https://medicalbillstartguide.com/us/virginia/insurance-marketplace-appeal/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Washington",
+      "guide_type": "state-law",
+      "name": "Hospital Financial Assistance and Medical Bill Rights in Washington",
+      "url": "https://medicalbillstartguide.com/us/washington/hospital-financial-assistance/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Washington",
+      "guide_type": "marketplace",
+      "name": "Washington Healthplanfinder Appeals, Verification Requests and Cascade Care Savings",
+      "url": "https://medicalbillstartguide.com/us/washington/healthplanfinder-appeal/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "West Virginia",
+      "guide_type": "state-law",
+      "name": "Hospital Financial Assistance and Medical Bill Rights in West Virginia",
+      "url": "https://medicalbillstartguide.com/us/west-virginia/hospital-financial-assistance/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Wisconsin",
+      "guide_type": "state-law",
+      "name": "Hospital Financial Assistance and Medical Bill Rights in Wisconsin",
+      "url": "https://medicalbillstartguide.com/us/wisconsin/hospital-financial-assistance/"
+    },
+    {
+      "country": "US",
+      "jurisdiction": "Wyoming",
+      "guide_type": "state-law",
+      "name": "Hospital Financial Assistance and Medical Bill Rights in Wyoming",
+      "url": "https://medicalbillstartguide.com/us/wyoming/hospital-financial-assistance/"
+    }
+  ]
+}
